@@ -1,0 +1,153 @@
+{
+  "id": "a1-u04",
+  "number": 4,
+  "title": "Familia y personas",
+  "subtitle": "La familia, descripciones, género y posesivos",
+  "icon": "👨‍👩‍👧",
+  "intro": "La familia es muy importante en la cultura serbia y es un tema de conversación habitual. En esta unidad aprenderás los miembros de la familia, a describir a personas por su aspecto y su carácter, a reconocer el género de los sustantivos y a usar los posesivos (mi, tu, su…).",
+  "goals": [
+    "Nombrar a los miembros de la familia",
+    "Describir a una persona físicamente y por su carácter",
+    "Reconocer el género masculino, femenino y neutro",
+    "Usar los posesivos y hacer concordar los adjetivos"
+  ],
+  "grammarRefs": ["genero", "adjetivos", "posesivos"],
+  "vocab": [
+    { "id": "porodica", "sr": "porodica", "es": "familia", "g": "f", "cat": "Familia", "img": "👨‍👩‍👧‍👦", "ex": { "sr": "Moja porodica je velika.", "es": "Mi familia es grande." } },
+    { "id": "majka", "sr": "majka", "es": "madre", "g": "f", "cat": "Familia", "img": "👩", "ex": { "sr": "Moja majka je profesorka.", "es": "Mi madre es profesora." }, "note": "En el día a día se dice mucho mama (mamá)." },
+    { "id": "otac", "sr": "otac", "es": "padre", "g": "m", "cat": "Familia", "img": "👨", "ex": { "sr": "Moj otac je inženjer.", "es": "Mi padre es ingeniero." }, "note": "Coloquial: tata (papá), que es masculino aunque termine en -a." },
+    { "id": "roditelji", "sr": "roditelji", "es": "padres", "g": "pl", "cat": "Familia", "img": "👫", "ex": { "sr": "Moji roditelji žive u Španiji.", "es": "Mis padres viven en España." } },
+    { "id": "brat", "sr": "brat", "es": "hermano", "g": "m", "cat": "Familia", "img": "👦", "ex": { "sr": "Imam jednog brata.", "es": "Tengo un hermano." } },
+    { "id": "sestra", "sr": "sestra", "es": "hermana", "g": "f", "cat": "Familia", "img": "👧", "ex": { "sr": "Moja sestra ima dvadeset godina.", "es": "Mi hermana tiene veinte años." } },
+    { "id": "sin", "sr": "sin", "es": "hijo", "g": "m", "cat": "Familia", "ex": { "sr": "Njihov sin je student.", "es": "Su hijo es estudiante." } },
+    { "id": "cerka", "sr": "ćerka", "es": "hija", "g": "f", "cat": "Familia", "ex": { "sr": "Ana ima jednu ćerku.", "es": "Ana tiene una hija." } },
+    { "id": "muz", "sr": "muž", "es": "marido", "g": "m", "cat": "Familia", "ex": { "sr": "Njen muž je Srbin.", "es": "Su marido es serbio." } },
+    { "id": "zena", "sr": "žena", "es": "mujer / esposa", "g": "f", "cat": "Familia", "ex": { "sr": "Njegova žena je lekarka.", "es": "Su mujer es médica." } },
+    { "id": "deda", "sr": "deda", "es": "abuelo", "g": "m", "cat": "Familia", "img": "👴", "ex": { "sr": "Moj deda ima osamdeset godina.", "es": "Mi abuelo tiene ochenta años." }, "note": "Masculino aunque termine en -a." },
+    { "id": "baka", "sr": "baka", "es": "abuela", "g": "f", "cat": "Familia", "img": "👵", "ex": { "sr": "Baka pravi najbolje kolače.", "es": "La abuela hace los mejores pasteles." } },
+    { "id": "dete", "sr": "dete", "es": "niño / niña / hijo", "g": "n", "cat": "Familia", "img": "👶", "ex": { "sr": "Ovo dete je veoma pametno.", "es": "Este niño es muy listo." } },
+    { "id": "deca", "sr": "deca", "es": "niños / hijos", "g": "pl", "cat": "Familia", "img": "🧒", "ex": { "sr": "Deca su u školi.", "es": "Los niños están en el colegio." }, "note": "Es el plural irregular de dete." },
+    { "id": "visok", "sr": "visok", "es": "alto", "cat": "Descripción", "ex": { "sr": "Moj brat je visok.", "es": "Mi hermano es alto." } },
+    { "id": "nizak", "sr": "nizak", "es": "bajo", "cat": "Descripción", "ex": { "sr": "Ona je niska.", "es": "Ella es baja." }, "note": "Femenino: niska; neutro: nisko." },
+    { "id": "mlad", "sr": "mlad", "es": "joven", "cat": "Descripción", "ex": { "sr": "Moja majka je mlada.", "es": "Mi madre es joven." } },
+    { "id": "star", "sr": "star", "es": "viejo / mayor", "cat": "Descripción", "ex": { "sr": "Naša kuća je stara.", "es": "Nuestra casa es vieja." } },
+    { "id": "lep", "sr": "lep", "es": "guapo / bonito", "cat": "Descripción", "ex": { "sr": "Ona je veoma lepa.", "es": "Ella es muy guapa." } },
+    { "id": "kosa", "sr": "kosa", "es": "pelo", "g": "f", "cat": "Descripción", "img": "💇", "ex": { "sr": "Ona ima dugu kosu.", "es": "Ella tiene el pelo largo." } },
+    { "id": "ljubazan", "sr": "ljubazan", "es": "amable", "cat": "Carácter", "ex": { "sr": "Konobar je veoma ljubazan.", "es": "El camarero es muy amable." }, "note": "Femenino: ljubazna (la -a- desaparece)." },
+    { "id": "pametan", "sr": "pametan", "es": "inteligente / listo", "cat": "Carácter", "ex": { "sr": "Moja ćerka je pametna.", "es": "Mi hija es lista." } },
+    { "id": "vredan", "sr": "vredan", "es": "trabajador", "cat": "Carácter", "ex": { "sr": "Moj otac je vredan.", "es": "Mi padre es trabajador." } },
+    { "id": "lenj", "sr": "lenj", "es": "vago / perezoso", "cat": "Carácter", "ex": { "sr": "Moj brat je malo lenj.", "es": "Mi hermano es un poco vago." } },
+    { "id": "zabavan", "sr": "zabavan", "es": "divertido", "cat": "Carácter", "ex": { "sr": "Marko je zabavan.", "es": "Marko es divertido." } },
+    { "id": "stidljiv", "sr": "stidljiv", "es": "tímido", "cat": "Carácter", "ex": { "sr": "Moj sin je malo stidljiv.", "es": "Mi hijo es un poco tímido." } },
+    { "id": "veseo", "sr": "veseo", "es": "alegre", "cat": "Carácter", "ex": { "sr": "Baka je uvek vesela.", "es": "La abuela siempre está alegre." }, "note": "Femenino: vesela; neutro: veselo." }
+  ],
+  "expressions": [
+    { "sr": "Ovo je moja porodica.", "es": "Esta es mi familia." },
+    { "sr": "Imaš li brata ili sestru?", "es": "¿Tienes hermanos?" },
+    { "sr": "Imam jednog brata i jednu sestru.", "es": "Tengo un hermano y una hermana." },
+    { "sr": "Ja sam jedinac.", "es": "Soy hijo único.", "note": "Una mujer dice: Ja sam jedinica." },
+    { "sr": "Kako izgleda tvoja sestra?", "es": "¿Cómo es tu hermana? (físicamente)" },
+    { "sr": "Ona je visoka i ima dugu kosu.", "es": "Es alta y tiene el pelo largo." },
+    { "sr": "Kakav je tvoj otac?", "es": "¿Cómo es tu padre? (de carácter)", "note": "Kakav (m), kakva (f), kakvo (n)." },
+    { "sr": "On je veoma ljubazan.", "es": "Es muy amable." },
+    { "sr": "Ličiš na mamu.", "es": "Te pareces a tu madre." }
+  ],
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "Una foto de familia",
+      "setting": "Lucía le enseña a Jelena una foto en el móvil.",
+      "lines": [
+        { "who": "Jelena", "sr": "Ko je ovo na slici?", "es": "¿Quién es este de la foto?" },
+        { "who": "Lucía", "sr": "Ovo je moja porodica. Ovo je moj otac, a ovo je moja majka.", "es": "Esta es mi familia. Este es mi padre y esta es mi madre." },
+        { "who": "Jelena", "sr": "Tvoja majka je veoma lepa! Ličiš na nju.", "es": "¡Tu madre es muy guapa! Te pareces a ella." },
+        { "who": "Lucía", "sr": "Hvala! A ovo je moj brat Pablo.", "es": "¡Gracias! Y este es mi hermano Pablo." },
+        { "who": "Jelena", "sr": "Kakav je tvoj brat?", "es": "¿Cómo es tu hermano?" },
+        { "who": "Lucía", "sr": "Visok je i zabavan, ali malo lenj!", "es": "Es alto y divertido, ¡pero un poco vago!" },
+        { "who": "Jelena", "sr": "Haha, i moj brat je lenj!", "es": "¡Jaja, mi hermano también es vago!" }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "El género de los sustantivos",
+      "topic": "genero",
+      "blocks": [
+        { "p": "El serbio tiene tres géneros. Casi siempre se reconocen por la terminación:" },
+        { "table": { "head": ["Género", "Terminación", "Ejemplos"], "rows": [["Masculino", "consonante", "brat, grad, otac, posao"], ["Femenino", "-a", "sestra, majka, kuća, porodica"], ["Neutro", "-o / -e", "selo, pivo, more, dete"]] } },
+        { "tip": "Excepciones útiles: **tata** y **deda** son masculinos (son hombres) aunque terminen en -a. Algunas palabras femeninas terminan en consonante: **noć** (noche), **stvar** (cosa), **ljubav** (amor)." }
+      ]
+    },
+    {
+      "title": "Los adjetivos concuerdan",
+      "topic": "adjetivos",
+      "blocks": [
+        { "p": "El adjetivo toma el género del sustantivo: masculino sin terminación, femenino en **-a**, neutro en **-o** (o -e)." },
+        { "table": { "head": ["Masculino", "Femenino", "Neutro"], "rows": [["visok brat", "visok**a** sestra", "visok**o** dete"], ["mlad otac", "mlad**a** majka", "mlad**o** dete"], ["pametan sin", "pametn**a** ćerka", "pametn**o** dete"]] } },
+        { "tip": "Muchos adjetivos en **-an** pierden la a: pametan → pametna, ljubazan → ljubazna, vredan → vredna." }
+      ]
+    },
+    {
+      "title": "Los posesivos",
+      "topic": "posesivos",
+      "blocks": [
+        { "p": "Los posesivos también concuerdan con la cosa poseída, igual que un adjetivo:" },
+        { "table": { "head": ["", "Masculino", "Femenino", "Neutro"], "rows": [["mi", "moj", "moja", "moje"], ["tu", "tvoj", "tvoja", "tvoje"], ["su (de él)", "njegov", "njegova", "njegovo"], ["su (de ella)", "njen", "njena", "njeno"], ["nuestro", "naš", "naša", "naše"], ["vuestro / su (de usted)", "vaš", "vaša", "vaše"], ["su (de ellos)", "njihov", "njihova", "njihovo"]] } },
+        { "examples": [ { "sr": "**Njegova** sestra je lekarka.", "es": "Su hermana (de él) es médica." }, { "sr": "**Njen** muž je Srbin.", "es": "Su marido (de ella) es serbio." } ] },
+        { "tip": "A diferencia del español, el serbio distingue «su» de él (njegov) y «su» de ella (njen)." }
+      ]
+    }
+  ],
+  "lessons": [
+    { "id": "l1", "type": "vocab", "title": "La familia", "words": ["porodica", "majka", "otac", "roditelji", "brat", "sestra", "sin", "cerka", "muz", "zena", "deda", "baka", "dete", "deca"] },
+    { "id": "l2", "type": "vocab", "title": "Describir a las personas", "words": ["visok", "nizak", "mlad", "star", "lep", "kosa", "ljubazan", "pametan", "vredan", "lenj", "zabavan", "stidljiv", "veseo"] },
+    {
+      "id": "l3",
+      "type": "expressions",
+      "title": "Hablar de tu familia",
+      "dialogue": "d1",
+      "exercises": [
+        { "type": "dialogue", "lines": [ { "who": "Nikola", "sr": "Imaš li brata ili sestru?", "es": "¿Tienes hermanos?" }, { "who": "Milica", "sr": "Imam jednog brata.", "es": "Tengo un hermano." } ], "blank": 1, "options": ["Imam jednog brata.", "Moj otac je inženjer.", "Ličiš na mamu."], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Jelena", "sr": "Kakav je tvoj brat?", "es": "¿Cómo es tu hermano?" }, { "who": "Lucía", "sr": "Visok je i zabavan, ali malo lenj!", "es": "Es alto y divertido, ¡pero un poco vago!" } ], "ask": "¿Cómo es el hermano de Lucía?", "options": ["Alto y divertido", "Bajo y tímido", "Mayor y serio"], "answer": 0 },
+        { "type": "choice", "question": "Quieres saber cómo es físicamente la hermana de alguien. Preguntas…", "options": ["Kako izgleda tvoja sestra?", "Kakav je tvoj otac?", "Koliko imaš godina?"], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "¿Qué significa?", "text": "Ja sam jedinac.", "textLang": "sr", "options": ["Soy hijo único.", "Tengo un hermano.", "Soy el mayor."], "answer": 0 }
+      ]
+    },
+    {
+      "id": "l4",
+      "type": "grammar",
+      "title": "Género, adjetivos y posesivos",
+      "exercises": [
+        { "type": "fill", "text": "___ sestra je lekarka.", "es": "Mi hermana es médica.", "options": ["Moja", "Moj", "Moje"], "answer": "Moja" },
+        { "type": "fill", "text": "___ brat je visok.", "es": "Mi hermano es alto.", "options": ["Moj", "Moja", "Moje"], "answer": "Moj" },
+        { "type": "fill", "text": "___ dete je malo.", "es": "Su hijo (de él) es pequeño.", "options": ["Njegovo", "Njegov", "Njegova"], "answer": "Njegovo" },
+        { "type": "fill", "text": "Moja majka je ___.", "es": "Mi madre es joven.", "options": ["mlada", "mlad", "mlado"], "answer": "mlada" },
+        { "type": "fill", "text": "Moj otac je ___.", "es": "Mi padre es trabajador.", "options": ["vredan", "vredna", "vredno"], "answer": "vredan" },
+        { "type": "fill", "text": "Ovo dete je ___.", "es": "Este niño es listo.", "options": ["pametno", "pametan", "pametna"], "answer": "pametno" },
+        { "type": "choice", "question": "¿Qué género tiene more (mar)?", "options": ["neutro", "masculino", "femenino"], "answer": 0, "explain": "Los sustantivos en -o y -e suelen ser neutros: more, selo, pivo." },
+        { "type": "choice", "question": "¿Qué género tiene tata (papá)?", "options": ["masculino", "femenino", "neutro"], "answer": 0, "explain": "Tata y deda terminan en -a, pero son masculinos porque se refieren a hombres." },
+        { "type": "choice", "question": "Hablas de la madre de Ana. Dices…", "options": ["Njena majka", "Njegova majka", "Njen majka"], "optionsLang": "sr", "answer": 0, "explain": "Njen = de ella; njegov = de él. Y como majka es femenino: njena." },
+        { "type": "order", "es": "Mi familia es grande.", "answers": ["Moja porodica je velika."], "distractors": ["moj", "veliki"] },
+        { "type": "order", "es": "Su marido (de ella) es serbio.", "answers": ["Njen muž je Srbin."], "distractors": ["njegov", "Srpkinja"] }
+      ]
+    },
+    {
+      "id": "l5",
+      "type": "practice",
+      "title": "Práctica: describir a tu familia",
+      "exercises": [
+        { "type": "translate", "from": "sr", "text": "Moj brat je visok.", "answers": ["Mi hermano es alto."], "distractors": ["hermana", "alta"] },
+        { "type": "translate", "from": "sr", "text": "Njena majka je lekarka.", "answers": ["Su madre es médica."], "distractors": ["médico", "mi"] },
+        { "type": "translate", "from": "es", "text": "Mi padre es amable.", "answers": ["Moj otac je ljubazan.", "Moj tata je ljubazan."] },
+        { "type": "translate", "from": "es", "text": "Tengo una hermana.", "answers": ["Imam sestru.", "Imam jednu sestru.", "Ja imam sestru.", "Ja imam jednu sestru."] },
+        { "type": "listen", "sr": "Ovo je moja porodica.", "es": "Esta es mi familia.", "options": ["Ovo je moja porodica.", "Ovo je moj prijatelj.", "Ovo je moja sestra."], "answer": 0 },
+        { "type": "listen", "sr": "Moja baka je vesela.", "es": "Mi abuela es alegre.", "options": ["Moja baka je vesela.", "Moja baka je stara.", "Moj deda je veseo."], "answer": 0 },
+        { "type": "listen", "mode": "type", "sr": "Imam brata.", "es": "Tengo un hermano." },
+        { "type": "write", "es": "abuela", "answers": ["baka"] },
+        { "type": "write", "es": "padres", "answers": ["roditelji"] },
+        { "type": "write", "es": "Mi hermana es inteligente.", "answers": ["Moja sestra je pametna."] }
+      ]
+    },
+    { "id": "test", "type": "test", "title": "Evaluación: Unidad 4" }
+  ]
+}

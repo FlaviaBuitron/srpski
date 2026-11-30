@@ -1,0 +1,1076 @@
+{
+ "id": "a1-u03",
+ "number": 3,
+ "title": "Números, fechas y horas",
+ "subtitle": "Contar, los días, los meses y la hora",
+ "icon": "🕗",
+ "intro": "Los números están en todas partes: precios, horarios, teléfonos y fechas. En esta unidad aprenderás a contar, a decir los días de la semana y los meses, a preguntar la hora y a quedar a una hora concreta. Atención: «pola osam» no significa «las ocho y media».",
+ "goals": [
+  "Contar del 0 al 1000",
+  "Decir los días de la semana y los meses",
+  "Preguntar y decir la hora",
+  "Usar u + día (u sredu) y u + mes (u maju)"
+ ],
+ "grammarRefs": [
+  "numeros",
+  "acusativo",
+  "locativo"
+ ],
+ "vocab": [
+  {
+   "id": "nula",
+   "sr": "nula",
+   "es": "cero",
+   "cat": "Números",
+   "img": "0️⃣",
+   "ex": {
+    "sr": "Napolju je nula stepeni.",
+    "es": "Fuera hace cero grados."
+   }
+  },
+  {
+   "id": "jedan",
+   "sr": "jedan",
+   "es": "uno",
+   "cat": "Números",
+   "img": "1️⃣",
+   "ex": {
+    "sr": "Jedan čaj, molim.",
+    "es": "Un té, por favor."
+   },
+   "note": "Concuerda con el género: jedan (m), jedna (f), jedno (n)."
+  },
+  {
+   "id": "dva",
+   "sr": "dva",
+   "es": "dos",
+   "cat": "Números",
+   "img": "2️⃣",
+   "ex": {
+    "sr": "Dva piva, molim.",
+    "es": "Dos cervezas, por favor."
+   },
+   "note": "Con sustantivos femeninos se dice dve: dve kafe."
+  },
+  {
+   "id": "tri",
+   "sr": "tri",
+   "es": "tres",
+   "cat": "Números",
+   "img": "3️⃣",
+   "ex": {
+    "sr": "Imam tri sestre.",
+    "es": "Tengo tres hermanas."
+   }
+  },
+  {
+   "id": "cetiri",
+   "sr": "četiri",
+   "es": "cuatro",
+   "cat": "Números",
+   "img": "4️⃣",
+   "ex": {
+    "sr": "Stan ima četiri sobe.",
+    "es": "El piso tiene cuatro habitaciones."
+   }
+  },
+  {
+   "id": "pet",
+   "sr": "pet",
+   "es": "cinco",
+   "cat": "Números",
+   "img": "5️⃣",
+   "ex": {
+    "sr": "Imam pet minuta.",
+    "es": "Tengo cinco minutos."
+   }
+  },
+  {
+   "id": "sest",
+   "sr": "šest",
+   "es": "seis",
+   "cat": "Números",
+   "img": "6️⃣",
+   "ex": {
+    "sr": "Radim šest dana nedeljno.",
+    "es": "Trabajo seis días a la semana."
+   }
+  },
+  {
+   "id": "sedam",
+   "sr": "sedam",
+   "es": "siete",
+   "cat": "Números",
+   "img": "7️⃣",
+   "ex": {
+    "sr": "Nedelja ima sedam dana.",
+    "es": "La semana tiene siete días."
+   }
+  },
+  {
+   "id": "osam",
+   "sr": "osam",
+   "es": "ocho",
+   "cat": "Números",
+   "img": "8️⃣",
+   "ex": {
+    "sr": "Ustajem u osam.",
+    "es": "Me levanto a las ocho."
+   }
+  },
+  {
+   "id": "devet",
+   "sr": "devet",
+   "es": "nueve",
+   "cat": "Números",
+   "img": "9️⃣",
+   "ex": {
+    "sr": "Prodavnica radi do devet.",
+    "es": "La tienda abre hasta las nueve."
+   }
+  },
+  {
+   "id": "deset",
+   "sr": "deset",
+   "es": "diez",
+   "cat": "Números",
+   "img": "🔟",
+   "ex": {
+    "sr": "Imam deset evra.",
+    "es": "Tengo diez euros."
+   }
+  },
+  {
+   "id": "dvadeset",
+   "sr": "dvadeset",
+   "es": "veinte",
+   "cat": "Números",
+   "ex": {
+    "sr": "Imam dvadeset godina.",
+    "es": "Tengo veinte años."
+   }
+  },
+  {
+   "id": "sto",
+   "sr": "sto",
+   "es": "cien",
+   "cat": "Números",
+   "img": "💯",
+   "ex": {
+    "sr": "To košta sto dinara.",
+    "es": "Eso cuesta cien dinares."
+   }
+  },
+  {
+   "id": "hiljada",
+   "sr": "hiljada",
+   "es": "mil",
+   "g": "f",
+   "cat": "Números",
+   "ex": {
+    "sr": "To košta hiljadu dinara.",
+    "es": "Eso cuesta mil dinares."
+   },
+   "note": "Tras un verbo como koštati se usa la forma hiljadu."
+  },
+  {
+   "id": "ponedeljak",
+   "sr": "ponedeljak",
+   "es": "lunes",
+   "g": "m",
+   "cat": "Días",
+   "ex": {
+    "sr": "U ponedeljak radim.",
+    "es": "El lunes trabajo."
+   }
+  },
+  {
+   "id": "utorak",
+   "sr": "utorak",
+   "es": "martes",
+   "g": "m",
+   "cat": "Días",
+   "ex": {
+    "sr": "U utorak imam čas srpskog.",
+    "es": "El martes tengo clase de serbio."
+   }
+  },
+  {
+   "id": "sreda",
+   "sr": "sreda",
+   "es": "miércoles",
+   "g": "f",
+   "cat": "Días",
+   "ex": {
+    "sr": "Vidimo se u sredu!",
+    "es": "¡Nos vemos el miércoles!"
+   }
+  },
+  {
+   "id": "cetvrtak",
+   "sr": "četvrtak",
+   "es": "jueves",
+   "g": "m",
+   "cat": "Días",
+   "ex": {
+    "sr": "U četvrtak idem u bioskop.",
+    "es": "El jueves voy al cine."
+   }
+  },
+  {
+   "id": "petak",
+   "sr": "petak",
+   "es": "viernes",
+   "g": "m",
+   "cat": "Días",
+   "ex": {
+    "sr": "Petak je moj omiljeni dan.",
+    "es": "El viernes es mi día favorito."
+   }
+  },
+  {
+   "id": "subota",
+   "sr": "subota",
+   "es": "sábado",
+   "g": "f",
+   "cat": "Días",
+   "ex": {
+    "sr": "U subotu ne radim.",
+    "es": "El sábado no trabajo."
+   }
+  },
+  {
+   "id": "nedelja",
+   "sr": "nedelja",
+   "es": "domingo / semana",
+   "g": "f",
+   "cat": "Días",
+   "ex": {
+    "sr": "U nedelju spavam dugo.",
+    "es": "El domingo duermo hasta tarde."
+   },
+   "note": "Nedelja significa «domingo» y también «semana»."
+  },
+  {
+   "id": "danas",
+   "sr": "danas",
+   "es": "hoy",
+   "cat": "Tiempo",
+   "ex": {
+    "sr": "Danas je ponedeljak.",
+    "es": "Hoy es lunes."
+   }
+  },
+  {
+   "id": "sutra",
+   "sr": "sutra",
+   "es": "mañana",
+   "cat": "Tiempo",
+   "ex": {
+    "sr": "Sutra je utorak.",
+    "es": "Mañana es martes."
+   }
+  },
+  {
+   "id": "juce",
+   "sr": "juče",
+   "es": "ayer",
+   "cat": "Tiempo",
+   "ex": {
+    "sr": "Juče je bila nedelja.",
+    "es": "Ayer fue domingo."
+   }
+  },
+  {
+   "id": "vikend",
+   "sr": "vikend",
+   "es": "fin de semana",
+   "g": "m",
+   "cat": "Tiempo",
+   "ex": {
+    "sr": "Šta radiš za vikend?",
+    "es": "¿Qué haces el fin de semana?"
+   }
+  },
+  {
+   "id": "sat",
+   "sr": "sat",
+   "es": "hora / reloj",
+   "g": "m",
+   "cat": "Tiempo",
+   "img": "⌚",
+   "ex": {
+    "sr": "Koliko je sati?",
+    "es": "¿Qué hora es?"
+   }
+  },
+  {
+   "id": "januar",
+   "sr": "januar",
+   "es": "enero",
+   "g": "m",
+   "cat": "Meses",
+   "img": "❄️",
+   "ex": {
+    "sr": "U januaru je hladno.",
+    "es": "En enero hace frío."
+   }
+  },
+  {
+   "id": "februar",
+   "sr": "februar",
+   "es": "febrero",
+   "g": "m",
+   "cat": "Meses",
+   "ex": {
+    "sr": "Februar je kratak mesec.",
+    "es": "Febrero es un mes corto."
+   }
+  },
+  {
+   "id": "mart",
+   "sr": "mart",
+   "es": "marzo",
+   "g": "m",
+   "cat": "Meses",
+   "ex": {
+    "sr": "U martu počinje proleće.",
+    "es": "En marzo empieza la primavera."
+   }
+  },
+  {
+   "id": "april",
+   "sr": "april",
+   "es": "abril",
+   "g": "m",
+   "cat": "Meses",
+   "ex": {
+    "sr": "Vidimo se u aprilu.",
+    "es": "Nos vemos en abril."
+   }
+  },
+  {
+   "id": "maj",
+   "sr": "maj",
+   "es": "mayo",
+   "g": "m",
+   "cat": "Meses",
+   "ex": {
+    "sr": "Moj rođendan je u maju.",
+    "es": "Mi cumpleaños es en mayo."
+   }
+  },
+  {
+   "id": "jun",
+   "sr": "jun",
+   "es": "junio",
+   "g": "m",
+   "cat": "Meses",
+   "ex": {
+    "sr": "U junu idem na more.",
+    "es": "En junio voy a la playa."
+   }
+  },
+  {
+   "id": "jul",
+   "sr": "jul",
+   "es": "julio",
+   "g": "m",
+   "cat": "Meses",
+   "img": "☀️",
+   "ex": {
+    "sr": "U julu je vruće.",
+    "es": "En julio hace calor."
+   }
+  },
+  {
+   "id": "avgust",
+   "sr": "avgust",
+   "es": "agosto",
+   "g": "m",
+   "cat": "Meses",
+   "ex": {
+    "sr": "U avgustu sam na odmoru.",
+    "es": "En agosto estoy de vacaciones."
+   }
+  },
+  {
+   "id": "septembar",
+   "sr": "septembar",
+   "es": "septiembre",
+   "g": "m",
+   "cat": "Meses",
+   "ex": {
+    "sr": "U septembru počinje škola.",
+    "es": "En septiembre empieza el colegio."
+   }
+  },
+  {
+   "id": "oktobar",
+   "sr": "oktobar",
+   "es": "octubre",
+   "g": "m",
+   "cat": "Meses",
+   "img": "🍂",
+   "ex": {
+    "sr": "U oktobru često pada kiša.",
+    "es": "En octubre llueve a menudo."
+   }
+  },
+  {
+   "id": "novembar",
+   "sr": "novembar",
+   "es": "noviembre",
+   "g": "m",
+   "cat": "Meses",
+   "ex": {
+    "sr": "Novembar je hladan mesec.",
+    "es": "Noviembre es un mes frío."
+   }
+  },
+  {
+   "id": "decembar",
+   "sr": "decembar",
+   "es": "diciembre",
+   "g": "m",
+   "cat": "Meses",
+   "img": "🎄",
+   "ex": {
+    "sr": "Decembar je poslednji mesec u godini.",
+    "es": "Diciembre es el último mes del año."
+   }
+  },
+  {
+   "id": "mesec",
+   "sr": "mesec",
+   "es": "mes",
+   "g": "m",
+   "cat": "Meses",
+   "ex": {
+    "sr": "Godina ima dvanaest meseci.",
+    "es": "El año tiene doce meses."
+   }
+  },
+  {
+   "id": "rodjendan",
+   "sr": "rođendan",
+   "es": "cumpleaños",
+   "g": "m",
+   "cat": "Meses",
+   "img": "🎂",
+   "ex": {
+    "sr": "Kada je tvoj rođendan?",
+    "es": "¿Cuándo es tu cumpleaños?"
+   }
+  }
+ ],
+ "expressions": [
+  {
+   "sr": "Koliko je sati?",
+   "es": "¿Qué hora es?"
+  },
+  {
+   "sr": "Sada je osam sati.",
+   "es": "Son las ocho."
+  },
+  {
+   "sr": "U koliko sati?",
+   "es": "¿A qué hora?"
+  },
+  {
+   "sr": "U pola devet.",
+   "es": "A las ocho y media.",
+   "note": "¡Cuidado! «Pola devet» significa literalmente «media (hora) hacia las nueve», es decir, las 8:30."
+  },
+  {
+   "sr": "Petnaest do devet.",
+   "es": "Las nueve menos cuarto."
+  },
+  {
+   "sr": "Koji je danas dan?",
+   "es": "¿Qué día es hoy?"
+  },
+  {
+   "sr": "Danas je petak.",
+   "es": "Hoy es viernes."
+  },
+  {
+   "sr": "Koji je danas datum?",
+   "es": "¿Qué fecha es hoy?"
+  },
+  {
+   "sr": "Srećan rođendan!",
+   "es": "¡Feliz cumpleaños!"
+  },
+  {
+   "sr": "Kasnim!",
+   "es": "¡Llego tarde!"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "d1",
+   "title": "¡Llego tarde!",
+   "setting": "Ana va a clase de serbio y le pregunta la hora a Marko.",
+   "lines": [
+    {
+     "who": "Ana",
+     "sr": "Marko, koji je danas dan?",
+     "es": "Marko, ¿qué día es hoy?"
+    },
+    {
+     "who": "Marko",
+     "sr": "Danas je četvrtak.",
+     "es": "Hoy es jueves."
+    },
+    {
+     "who": "Ana",
+     "sr": "A koliko je sati?",
+     "es": "¿Y qué hora es?"
+    },
+    {
+     "who": "Marko",
+     "sr": "Sada je pola osam.",
+     "es": "Son las siete y media."
+    },
+    {
+     "who": "Ana",
+     "sr": "Kasnim! Čas srpskog počinje u osam.",
+     "es": "¡Llego tarde! La clase de serbio empieza a las ocho."
+    },
+    {
+     "who": "Marko",
+     "sr": "Polako! Imaš još pola sata.",
+     "es": "¡Tranquila! Todavía tienes media hora."
+    }
+   ]
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Los números",
+   "topic": "numeros",
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "rows": [
+       [
+        "1 jedan",
+        "11 jedanaest",
+        "21 dvadeset jedan",
+        "100 sto"
+       ],
+       [
+        "2 dva",
+        "12 dvanaest",
+        "30 trideset",
+        "200 dvesta"
+       ],
+       [
+        "3 tri",
+        "13 trinaest",
+        "40 četrdeset",
+        "300 trista"
+       ],
+       [
+        "4 četiri",
+        "14 četrnaest",
+        "50 pedeset",
+        "1000 hiljada"
+       ],
+       [
+        "5 pet",
+        "15 petnaest",
+        "60 šezdeset",
+        ""
+       ],
+       [
+        "6 šest",
+        "16 šesnaest",
+        "70 sedamdeset",
+        ""
+       ],
+       [
+        "7 sedam",
+        "17 sedamnaest",
+        "80 osamdeset",
+        ""
+       ],
+       [
+        "8 osam",
+        "18 osamnaest",
+        "90 devedeset",
+        ""
+       ],
+       [
+        "9 devet",
+        "19 devetnaest",
+        "",
+        ""
+       ],
+       [
+        "10 deset",
+        "20 dvadeset",
+        "",
+        ""
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Las decenas y unidades se dicen seguidas, sin «y»: 35 = **trideset pet**, 48 = **četrdeset osam**."
+    }
+   ]
+  },
+  {
+   "title": "Números + sustantivos",
+   "topic": "numeros",
+   "blocks": [
+    {
+     "p": "Después de un número, el sustantivo cambia de forma. Es una de las particularidades del serbio:"
+    },
+    {
+     "table": {
+      "head": [
+       "Número",
+       "sat (hora)",
+       "dinar",
+       "kafa (café)"
+      ],
+      "rows": [
+       [
+        "1",
+        "jedan **sat**",
+        "jedan **dinar**",
+        "jedna **kafa**"
+       ],
+       [
+        "2, 3, 4",
+        "dva **sata**",
+        "dva **dinara**",
+        "dve **kafe**"
+       ],
+       [
+        "5 o más",
+        "pet **sati**",
+        "pet **dinara**",
+        "pet **kafa**"
+       ]
+      ]
+     }
+    },
+    {
+     "tip": "Lo que cuenta es la última cifra: 22, 23, 24 se comportan como 2, 3, 4 (dvadeset dva sata), pero 12, 13 y 14 van con la forma de 5 (dvanaest sati)."
+    }
+   ]
+  },
+  {
+   "title": "La hora, los días y los meses",
+   "topic": "numeros",
+   "blocks": [
+    {
+     "examples": [
+      {
+       "sr": "Sada je **jedan sat**.",
+       "es": "Es la una."
+      },
+      {
+       "sr": "Sada je **tri sata**.",
+       "es": "Son las tres."
+      },
+      {
+       "sr": "Sada je **osam sati**.",
+       "es": "Son las ocho."
+      },
+      {
+       "sr": "Sada je **osam i petnaest**.",
+       "es": "Son las ocho y cuarto."
+      },
+      {
+       "sr": "Sada je **pola devet**.",
+       "es": "Son las ocho y media."
+      },
+      {
+       "sr": "Sada je **petnaest do devet**.",
+       "es": "Son las nueve menos cuarto."
+      }
+     ]
+    },
+    {
+     "p": "«El lunes, el martes…» se dice con **u** + acusativo: **u ponedeljak**, **u sredu**, **u subotu**, **u nedelju**. «En mayo, en junio…» se dice con **u** + locativo: **u maju**, **u junu**, **u decembru**."
+    },
+    {
+     "tip": "Los días y los meses se escriben con minúscula, como en español."
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "l1",
+   "type": "vocab",
+   "title": "Los números",
+   "words": [
+    "nula",
+    "jedan",
+    "dva",
+    "tri",
+    "cetiri",
+    "pet",
+    "sest",
+    "sedam",
+    "osam",
+    "devet",
+    "deset",
+    "dvadeset",
+    "sto",
+    "hiljada"
+   ]
+  },
+  {
+   "id": "l2",
+   "type": "vocab",
+   "title": "Días de la semana",
+   "words": [
+    "ponedeljak",
+    "utorak",
+    "sreda",
+    "cetvrtak",
+    "petak",
+    "subota",
+    "nedelja",
+    "danas",
+    "sutra",
+    "juce",
+    "vikend",
+    "sat"
+   ]
+  },
+  {
+   "id": "l3",
+   "type": "vocab",
+   "title": "Meses y cumpleaños",
+   "words": [
+    "januar",
+    "februar",
+    "mart",
+    "april",
+    "maj",
+    "jun",
+    "jul",
+    "avgust",
+    "septembar",
+    "oktobar",
+    "novembar",
+    "decembar",
+    "mesec",
+    "rodjendan"
+   ]
+  },
+  {
+   "id": "l4",
+   "type": "expressions",
+   "title": "¿Qué hora es?",
+   "dialogue": "d1",
+   "exercises": [
+    {
+     "type": "choice",
+     "question": "Son las 7:30. ¿Cómo se dice?",
+     "options": [
+      "pola osam",
+      "pola sedam",
+      "osam i pola"
+     ],
+     "optionsLang": "sr",
+     "answer": 0,
+     "explain": "En serbio la media hora se dice mirando a la hora siguiente: 7:30 = pola osam."
+    },
+    {
+     "type": "dialogue",
+     "lines": [
+      {
+       "who": "Stefan",
+       "sr": "Izvinite, koliko je sati?",
+       "es": "Perdone, ¿qué hora es?"
+      },
+      {
+       "who": "Milica",
+       "sr": "Sada je deset sati.",
+       "es": "Son las diez."
+      }
+     ],
+     "blank": 1,
+     "options": [
+      "Sada je deset sati.",
+      "Danas je petak.",
+      "U maju."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "dialogue",
+     "lines": [
+      {
+       "who": "Ana",
+       "sr": "Kasnim! Čas srpskog počinje u osam.",
+       "es": "¡Llego tarde! La clase de serbio empieza a las ocho."
+      },
+      {
+       "who": "Marko",
+       "sr": "Polako! Sada je pola osam.",
+       "es": "¡Tranquila! Son las siete y media."
+      }
+     ],
+     "ask": "¿A qué hora empieza la clase de Ana?",
+     "options": [
+      "A las ocho",
+      "A las siete y media",
+      "A las nueve"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choice",
+     "question": "Hoy es el cumpleaños de tu amiga. Le dices…",
+     "options": [
+      "Srećan rođendan!",
+      "Laku noć!",
+      "Kasnim!"
+     ],
+     "optionsLang": "sr",
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "type": "grammar",
+   "title": "Números, horas y fechas",
+   "exercises": [
+    {
+     "type": "fill",
+     "text": "Sada je pet ___.",
+     "es": "Son las cinco.",
+     "options": [
+      "sati",
+      "sata",
+      "sat"
+     ],
+     "answer": "sati"
+    },
+    {
+     "type": "fill",
+     "text": "Sada je tri ___.",
+     "es": "Son las tres.",
+     "options": [
+      "sata",
+      "sati",
+      "sat"
+     ],
+     "answer": "sata"
+    },
+    {
+     "type": "fill",
+     "text": "Sada je jedan ___.",
+     "es": "Es la una.",
+     "options": [
+      "sat",
+      "sata",
+      "sati"
+     ],
+     "answer": "sat"
+    },
+    {
+     "type": "fill",
+     "text": "Vidimo se u ___.",
+     "es": "Nos vemos el miércoles.",
+     "options": [
+      "sredu",
+      "sreda",
+      "sredi"
+     ],
+     "answer": "sredu",
+     "explain": "Con los días: u + acusativo (u sredu, u subotu, u nedelju)."
+    },
+    {
+     "type": "fill",
+     "text": "Moj rođendan je u ___.",
+     "es": "Mi cumpleaños es en mayo.",
+     "options": [
+      "maju",
+      "maj",
+      "maja"
+     ],
+     "answer": "maju",
+     "explain": "Con los meses: u + locativo (u maju, u januaru)."
+    },
+    {
+     "type": "choice",
+     "question": "¿Cómo se dice «dos cafés»?",
+     "options": [
+      "dve kafe",
+      "dva kafe",
+      "dve kafa"
+     ],
+     "optionsLang": "sr",
+     "answer": 0,
+     "explain": "Kafa es femenino, así que se usa dve; con 2, 3 y 4 la forma es kafe."
+    },
+    {
+     "type": "choice",
+     "question": "¿Cómo se dice «cinco dinares»?",
+     "options": [
+      "pet dinara",
+      "pet dinar",
+      "pet dinari"
+     ],
+     "optionsLang": "sr",
+     "answer": 0
+    },
+    {
+     "type": "write",
+     "es": "quince (15)",
+     "answers": [
+      "petnaest"
+     ]
+    },
+    {
+     "type": "write",
+     "es": "veintitrés (23)",
+     "answers": [
+      "dvadeset tri"
+     ]
+    },
+    {
+     "type": "write",
+     "es": "doce (12)",
+     "answers": [
+      "dvanaest"
+     ]
+    },
+    {
+     "type": "order",
+     "es": "Hoy es lunes.",
+     "answers": [
+      "Danas je ponedeljak."
+     ],
+     "distractors": [
+      "sutra",
+      "utorak"
+     ]
+    },
+    {
+     "type": "order",
+     "es": "¿A qué hora?",
+     "answers": [
+      "U koliko sati?"
+     ],
+     "distractors": [
+      "je",
+      "sat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "type": "practice",
+   "title": "Práctica: horarios y fechas",
+   "exercises": [
+    {
+     "type": "listen",
+     "sr": "Sada je devet sati.",
+     "es": "Son las nueve.",
+     "options": [
+      "Sada je devet sati.",
+      "Sada je deset sati.",
+      "Sada je dva sata."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "sr": "Danas je subota.",
+     "es": "Hoy es sábado.",
+     "options": [
+      "Danas je subota.",
+      "Danas je sreda.",
+      "Sutra je subota."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen",
+     "mode": "type",
+     "sr": "U pola osam.",
+     "es": "A las siete y media."
+    },
+    {
+     "type": "translate",
+     "from": "sr",
+     "text": "Sutra je petak.",
+     "answers": [
+      "Mañana es viernes."
+     ],
+     "distractors": [
+      "hoy",
+      "sábado"
+     ]
+    },
+    {
+     "type": "translate",
+     "from": "sr",
+     "text": "Koliko je sati?",
+     "answers": [
+      "¿Qué hora es?"
+     ],
+     "distractors": [
+      "cuántos",
+      "son"
+     ]
+    },
+    {
+     "type": "translate",
+     "from": "es",
+     "text": "Hoy es domingo.",
+     "answers": [
+      "Danas je nedelja."
+     ]
+    },
+    {
+     "type": "translate",
+     "from": "es",
+     "text": "¡Feliz cumpleaños!",
+     "answers": [
+      "Srećan rođendan!"
+     ]
+    },
+    {
+     "type": "write",
+     "es": "tres",
+     "answers": [
+      "tri"
+     ]
+    },
+    {
+     "type": "write",
+     "es": "miércoles",
+     "answers": [
+      "sreda"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "test",
+   "type": "test",
+   "title": "Evaluación: Unidad 3"
+  }
+ ]
+}

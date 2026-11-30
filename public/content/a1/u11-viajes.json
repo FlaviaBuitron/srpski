@@ -1,0 +1,165 @@
+{
+  "id": "a1-u11",
+  "number": 11,
+  "title": "Viajes y vacaciones",
+  "subtitle": "Aeropuerto, hotel, billetes y el pasado",
+  "icon": "✈️",
+  "intro": "Llegar al aeropuerto Nikola Tesla, comprar un billete de tren a Novi Sad, registrarte en un hotel… En esta unidad aprenderás a desenvolverte en un viaje y a contar lo que has hecho. Verás el pasado (perfekat), que es muy regular, y una primera idea del aspecto verbal, una característica clave de los verbos serbios.",
+  "goals": [
+    "Desenvolverte en el aeropuerto, la estación y el hotel",
+    "Comprar billetes y hacer una reserva",
+    "Contar lo que hiciste con el pasado (perfekat)",
+    "Entender la diferencia básica entre verbos imperfectivos y perfectivos"
+  ],
+  "grammarRefs": ["pasado", "aspecto"],
+  "vocab": [
+    { "id": "avion", "sr": "avion", "es": "avión", "g": "m", "cat": "Viaje", "img": "✈️", "ex": { "sr": "Putujem avionom.", "es": "Viajo en avión." } },
+    { "id": "aerodrom", "sr": "aerodrom", "es": "aeropuerto", "g": "m", "cat": "Viaje", "img": "🛫", "ex": { "sr": "Aerodrom „Nikola Tesla” je blizu Beograda.", "es": "El aeropuerto Nikola Tesla está cerca de Belgrado." } },
+    { "id": "let", "sr": "let", "es": "vuelo", "g": "m", "cat": "Viaje", "ex": { "sr": "Let kasni sat vremena.", "es": "El vuelo se retrasa una hora." } },
+    { "id": "pasos", "sr": "pasoš", "es": "pasaporte", "g": "m", "cat": "Viaje", "img": "🛂", "ex": { "sr": "Vaš pasoš, molim.", "es": "Su pasaporte, por favor." } },
+    { "id": "kofer", "sr": "kofer", "es": "maleta", "g": "m", "cat": "Viaje", "img": "🧳", "ex": { "sr": "Moj kofer je težak.", "es": "Mi maleta pesa mucho." } },
+    { "id": "karta", "sr": "karta", "es": "billete / entrada", "g": "f", "cat": "Viaje", "img": "🎫", "ex": { "sr": "Jednu kartu za Novi Sad, molim.", "es": "Un billete a Novi Sad, por favor." } },
+    { "id": "povratna-karta", "sr": "povratna karta", "es": "billete de ida y vuelta", "g": "f", "cat": "Viaje", "ex": { "sr": "Povratna karta je jeftinija.", "es": "El billete de ida y vuelta es más barato." } },
+    { "id": "polazak", "sr": "polazak", "es": "salida", "g": "m", "cat": "Viaje", "ex": { "sr": "Polazak je u devet.", "es": "La salida es a las nueve." } },
+    { "id": "dolazak", "sr": "dolazak", "es": "llegada", "g": "m", "cat": "Viaje", "ex": { "sr": "Dolazak je u podne.", "es": "La llegada es a mediodía." } },
+    { "id": "kasniti", "sr": "kasniti", "es": "retrasarse / llegar tarde", "cat": "Viaje", "ex": { "sr": "Voz kasni.", "es": "El tren va con retraso." } },
+    { "id": "putovati", "sr": "putovati", "es": "viajar", "cat": "Viaje", "img": "🌍", "ex": { "sr": "Volim da putujem.", "es": "Me gusta viajar." }, "note": "Presente: putujem, putuješ, putuje…" },
+    { "id": "turista", "sr": "turista", "es": "turista", "g": "m", "cat": "Viaje", "ex": { "sr": "Ja sam turista.", "es": "Soy turista." }, "note": "Masculino aunque termine en -a. Una mujer: turistkinja." },
+    { "id": "hotel", "sr": "hotel", "es": "hotel", "g": "m", "cat": "Alojamiento", "img": "🏨", "ex": { "sr": "Hotel je blizu plaže.", "es": "El hotel está cerca de la playa." } },
+    { "id": "recepcija", "sr": "recepcija", "es": "recepción", "g": "f", "cat": "Alojamiento", "img": "🛎️", "ex": { "sr": "Ključ je na recepciji.", "es": "La llave está en recepción." } },
+    { "id": "rezervacija", "sr": "rezervacija", "es": "reserva", "g": "f", "cat": "Alojamiento", "ex": { "sr": "Imam rezervaciju.", "es": "Tengo una reserva." } },
+    { "id": "jednokrevetna", "sr": "jednokrevetna soba", "es": "habitación individual", "g": "f", "cat": "Alojamiento", "ex": { "sr": "Želim jednokrevetnu sobu.", "es": "Quiero una habitación individual." } },
+    { "id": "dvokrevetna", "sr": "dvokrevetna soba", "es": "habitación doble", "g": "f", "cat": "Alojamiento", "ex": { "sr": "Imate li slobodnu dvokrevetnu sobu?", "es": "¿Tiene una habitación doble libre?" } },
+    { "id": "rezervisati", "sr": "rezervisati", "es": "reservar", "cat": "Alojamiento", "ex": { "sr": "Rezervisala sam sobu preko interneta.", "es": "Reservé la habitación por internet." }, "note": "Presente: rezervišem, rezervišeš…" },
+    { "id": "odmor", "sr": "odmor", "es": "vacaciones / descanso", "g": "m", "cat": "Vacaciones", "ex": { "sr": "Idem na odmor u avgustu.", "es": "Me voy de vacaciones en agosto." } },
+    { "id": "more", "sr": "more", "es": "mar / playa (de vacaciones)", "g": "n", "cat": "Vacaciones", "img": "🌊", "ex": { "sr": "Leti idemo na more.", "es": "En verano vamos a la playa." } },
+    { "id": "plaza", "sr": "plaža", "es": "playa", "g": "f", "cat": "Vacaciones", "img": "🏖️", "ex": { "sr": "Ležimo na plaži.", "es": "Estamos tumbados en la playa." } },
+    { "id": "planina", "sr": "planina", "es": "montaña", "g": "f", "cat": "Vacaciones", "img": "⛰️", "ex": { "sr": "Zlatibor je lepa planina.", "es": "Zlatibor es una montaña bonita." } },
+    { "id": "razglednica", "sr": "razglednica", "es": "postal", "g": "f", "cat": "Vacaciones", "img": "📮", "ex": { "sr": "Šaljem razglednicu baki.", "es": "Le envío una postal a la abuela." } }
+  ],
+  "expressions": [
+    { "sr": "Srećan put!", "es": "¡Buen viaje!" },
+    { "sr": "Imam rezervaciju na ime Lucía García.", "es": "Tengo una reserva a nombre de Lucía García." },
+    { "sr": "Za koliko noći?", "es": "¿Para cuántas noches?" },
+    { "sr": "Za dve noći.", "es": "Para dos noches." },
+    { "sr": "Da li je doručak uključen?", "es": "¿Está incluido el desayuno?" },
+    { "sr": "Kada polazi voz za Niš?", "es": "¿Cuándo sale el tren a Niš?" },
+    { "sr": "Kako je bilo na moru?", "es": "¿Qué tal en la playa?" },
+    { "sr": "Bilo je super!", "es": "¡Estuvo genial!" },
+    { "sr": "Prijatan boravak!", "es": "¡Feliz estancia!" }
+  ],
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "En la recepción del hotel",
+      "setting": "Lucía llega a un hotel de Novi Sad.",
+      "lines": [
+        { "who": "Recepcionar", "sr": "Dobro veče, izvolite.", "es": "Buenas noches, dígame." },
+        { "who": "Lucía", "sr": "Dobro veče. Imam rezervaciju na ime Lucía García.", "es": "Buenas noches. Tengo una reserva a nombre de Lucía García." },
+        { "who": "Recepcionar", "sr": "Trenutak… Da, jednokrevetna soba za tri noći.", "es": "Un momento… Sí, habitación individual para tres noches." },
+        { "who": "Lucía", "sr": "Tako je. Da li je doručak uključen?", "es": "Así es. ¿Está incluido el desayuno?" },
+        { "who": "Recepcionar", "sr": "Jeste. Doručak je od sedam do deset, u restoranu.", "es": "Sí. El desayuno es de siete a diez, en el restaurante." },
+        { "who": "Lucía", "sr": "Odlično. A gde je lift?", "es": "Perfecto. ¿Y dónde está el ascensor?" },
+        { "who": "Recepcionar", "sr": "Lift je levo. Vaša soba je na četvrtom spratu. Izvolite ključ.", "es": "El ascensor está a la izquierda. Su habitación está en la cuarta planta. Aquí tiene la llave." },
+        { "who": "Lucía", "sr": "Hvala vam!", "es": "¡Muchas gracias!" },
+        { "who": "Recepcionar", "sr": "Prijatan boravak!", "es": "¡Feliz estancia!" }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "¿Qué tal el viaje?",
+      "setting": "Lucía vuelve a Belgrado y Jelena le pregunta por su viaje.",
+      "lines": [
+        { "who": "Jelena", "sr": "Kako je bilo na putovanju?", "es": "¿Qué tal el viaje?" },
+        { "who": "Lucía", "sr": "Bilo je super! Bila sam u Novom Sadu i na Zlatiboru.", "es": "¡Estuvo genial! Estuve en Novi Sad y en Zlatibor." },
+        { "who": "Jelena", "sr": "Kako si putovala?", "es": "¿Cómo viajaste?" },
+        { "who": "Lucía", "sr": "Do Novog Sada sam išla vozom, a na Zlatibor autobusom.", "es": "A Novi Sad fui en tren y a Zlatibor, en autobús." },
+        { "who": "Jelena", "sr": "I šta si videla?", "es": "¿Y qué viste?" },
+        { "who": "Lucía", "sr": "Videla sam Petrovaradinsku tvrđavu. Bilo je predivno!", "es": "Vi la fortaleza de Petrovaradin. ¡Fue precioso!" }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "El pasado (perfekat)",
+      "topic": "pasado",
+      "blocks": [
+        { "p": "El pasado más usado se forma con las formas cortas de **biti** (sam, si, je…) + el **participio en -l**, que concuerda en género y número con el sujeto. Equivale tanto a «viajé» como a «he viajado»." },
+        { "table": { "head": ["", "Hombre / masc.", "Mujer / fem."], "rows": [["ja", "putovao **sam**", "putovala **sam**"], ["ti", "putovao **si**", "putovala **si**"], ["on / ona", "putovao **je**", "putovala **je**"], ["mi", "putovali **smo**", "putovale **smo**"], ["vi", "putovali **ste**", "putovale **ste**"], ["oni / one", "putovali **su**", "putovale **su**"]] } },
+        { "p": "Para formar el participio, quita **-ti** y añade **-o / -la / -lo / -li / -le / -la**: raditi → radio, radila; videti → video, videla; biti → bio, bila." },
+        { "tip": "Algunos irregulares frecuentes: **ići → išao / išla**, **jesti → jeo / jela**, **moći → mogao / mogla**, **hteti → hteo / htela**." }
+      ]
+    },
+    {
+      "title": "Orden, negación y preguntas en pasado",
+      "topic": "pasado",
+      "blocks": [
+        { "p": "Sam, si, je… van en segunda posición. Si no hay pronombre, el participio va primero:" },
+        { "examples": [ { "sr": "Ja **sam bio** u Beogradu.", "es": "Estuve en Belgrado." }, { "sr": "**Bio sam** u Beogradu.", "es": "Estuve en Belgrado." }, { "sr": "**Nisam bila** na moru.", "es": "No he estado en la playa." }, { "sr": "**Da li si bio** u Nišu?", "es": "¿Has estado en Niš?" } ] }
+      ]
+    },
+    {
+      "title": "Primer contacto con el aspecto verbal",
+      "topic": "aspecto",
+      "blocks": [
+        { "p": "Casi todos los verbos serbios vienen en parejas. El **imperfectivo** presenta la acción como proceso o costumbre; el **perfectivo**, como acción completa, con resultado." },
+        { "table": { "head": ["Imperfectivo (proceso, hábito)", "Perfectivo (acción completa)", "Significado"], "rows": [["kupovati", "kupiti", "comprar"], ["plaćati", "platiti", "pagar"], ["čitati", "pročitati", "leer"], ["pisati", "napisati", "escribir"]] } },
+        { "examples": [ { "sr": "Svaki dan **kupujem** hleb.", "es": "Todos los días compro pan. (hábito)" }, { "sr": "Juče sam **kupila** kartu.", "es": "Ayer compré el billete. (hecho)" } ] },
+        { "tip": "Regla práctica para empezar: para hábitos y para lo que está pasando ahora, imperfectivo. Para un hecho concreto ya terminado, perfectivo." }
+      ]
+    }
+  ],
+  "lessons": [
+    { "id": "l1", "type": "vocab", "title": "Aeropuerto y estación", "words": ["avion", "aerodrom", "let", "pasos", "kofer", "karta", "povratna-karta", "polazak", "dolazak", "kasniti", "putovati", "turista"] },
+    { "id": "l2", "type": "vocab", "title": "Hotel y vacaciones", "words": ["hotel", "recepcija", "rezervacija", "jednokrevetna", "dvokrevetna", "rezervisati", "odmor", "more", "plaza", "planina", "razglednica"] },
+    {
+      "id": "l3",
+      "type": "expressions",
+      "title": "En el hotel",
+      "dialogue": "d1",
+      "exercises": [
+        { "type": "dialogue", "lines": [ { "who": "Lucía", "sr": "Imam rezervaciju na ime Lucía García.", "es": "Tengo una reserva a nombre de Lucía García." }, { "who": "Recepcionar", "sr": "Da, jednokrevetna soba za tri noći.", "es": "Sí, habitación individual para tres noches." } ], "ask": "¿Para cuántas noches es la reserva?", "options": ["Tres", "Dos", "Una"], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Lucía", "sr": "Da li je doručak uključen?", "es": "¿Está incluido el desayuno?" }, { "who": "Recepcionar", "sr": "Jeste. Doručak je od sedam do deset.", "es": "Sí. El desayuno es de siete a diez." } ], "blank": 1, "options": ["Jeste. Doručak je od sedam do deset.", "Lift je levo.", "Srećan put!"], "answer": 0 },
+        { "type": "choice", "question": "Un amigo se va de viaje. Le dices…", "options": ["Srećan put!", "Prijatno!", "Dobro jutro!"], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "¿Qué significa?", "text": "Kada polazi voz za Niš?", "textLang": "sr", "options": ["¿Cuándo sale el tren a Niš?", "¿Cuándo llega el tren de Niš?", "¿Dónde está el tren a Niš?"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "l4",
+      "type": "grammar",
+      "title": "El pasado y el aspecto",
+      "exercises": [
+        { "type": "fill", "text": "Juče ___ bio u Beogradu.", "es": "Ayer estuve en Belgrado.", "options": ["sam", "je", "si"], "answer": "sam" },
+        { "type": "fill", "text": "Ona je ___ u Novi Sad.", "es": "Ella fue a Novi Sad.", "options": ["išla", "išao", "ići"], "answer": "išla" },
+        { "type": "fill", "text": "Mi smo ___ vozom.", "es": "Viajamos en tren.", "options": ["putovali", "putovao", "putuju"], "answer": "putovali" },
+        { "type": "fill", "text": "Da li si ___ na moru?", "es": "¿Has estado en la playa? (a un hombre)", "options": ["bio", "bila", "bilo"], "answer": "bio" },
+        { "type": "fill", "text": "Ja sam ___ kartu.", "es": "He comprado el billete. (lo dice una mujer)", "options": ["kupila", "kupio", "kupim"], "answer": "kupila" },
+        { "type": "fill", "text": "Oni ___ bili u hotelu.", "es": "Ellos estuvieron en el hotel.", "answer": "su", "question": "Escribe la forma de biti que falta" },
+        { "type": "choice", "question": "Una mujer dice «Estuve en Serbia»:", "options": ["Bila sam u Srbiji.", "Bio sam u Srbiji.", "Sam bila u Srbiji."], "optionsLang": "sr", "answer": 0, "explain": "Participio femenino (bila) y sam en segunda posición, nunca al principio." },
+        { "type": "choice", "question": "¿Cómo se dice «Todos los días compro pan»?", "options": ["Svaki dan kupujem hleb.", "Svaki dan kupiti hleb.", "Svaki dan sam kupio hleb."], "optionsLang": "sr", "answer": 0, "explain": "Para hábitos se usa el imperfectivo: kupovati → kupujem." },
+        { "type": "choice", "question": "¿Cómo se dice «Ayer compré un billete» (lo dice un hombre)?", "options": ["Juče sam kupio kartu.", "Juče kupujem kartu.", "Juče sam kupiti kartu."], "optionsLang": "sr", "answer": 0, "explain": "Acción concreta y terminada: perfectivo (kupiti) en pasado." },
+        { "type": "order", "es": "No he estado en Niš. (hombre)", "answers": ["Nisam bio u Nišu.", "Ja nisam bio u Nišu."], "distractors": ["sam", "Niš"] },
+        { "type": "order", "es": "¿Dónde has estado? (a una mujer)", "answers": ["Gde si bila?"], "distractors": ["je", "bio"] }
+      ]
+    },
+    {
+      "id": "l5",
+      "type": "practice",
+      "title": "Práctica: contar un viaje",
+      "dialogue": "d2",
+      "exercises": [
+        { "type": "dialogue", "lines": [ { "who": "Jelena", "sr": "Kako si putovala?", "es": "¿Cómo viajaste?" }, { "who": "Lucía", "sr": "Do Novog Sada sam išla vozom, a na Zlatibor autobusom.", "es": "A Novi Sad fui en tren y a Zlatibor, en autobús." } ], "ask": "¿Cómo viajó Lucía a Novi Sad?", "options": ["En tren", "En autobús", "En avión"], "answer": 0 },
+        { "type": "translate", "from": "sr", "text": "Let kasni.", "answers": ["El vuelo se retrasa."], "distractors": ["tren", "avión"] },
+        { "type": "translate", "from": "sr", "text": "Bila sam na moru.", "answers": ["Estuve en la playa.", "He estado en la playa."], "distractors": ["montaña", "fui"] },
+        { "type": "translate", "from": "es", "text": "Tengo una reserva.", "answers": ["Imam rezervaciju.", "Ja imam rezervaciju."] },
+        { "type": "translate", "from": "es", "text": "¡Buen viaje!", "answers": ["Srećan put!"] },
+        { "type": "listen", "sr": "Jednu povratnu kartu za Niš, molim.", "es": "Un billete de ida y vuelta a Niš, por favor.", "options": ["Jednu povratnu kartu za Niš, molim.", "Jednu kartu za Niš, molim.", "Dve povratne karte za Niš, molim."], "answer": 0 },
+        { "type": "listen", "sr": "Doručak je od sedam do deset.", "es": "El desayuno es de siete a diez.", "options": ["Doručak je od sedam do deset.", "Doručak je od sedam do devet.", "Večera je od sedam do deset."], "answer": 0 },
+        { "type": "listen", "mode": "type", "sr": "Srećan put!", "es": "¡Buen viaje!" },
+        { "type": "write", "es": "maleta", "answers": ["kofer"] },
+        { "type": "write", "es": "playa", "answers": ["plaža"] }
+      ]
+    },
+    { "id": "test", "type": "test", "title": "Evaluación: Unidad 11" }
+  ]
+}

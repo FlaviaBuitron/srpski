@@ -1,0 +1,163 @@
+{
+  "id": "a1-u06",
+  "number": 6,
+  "title": "Ciudad y direcciones",
+  "subtitle": "Lugares, transporte, preguntar el camino y el locativo",
+  "icon": "🏙️",
+  "intro": "Belgrado, Novi Sad o Niš: para moverte por una ciudad serbia necesitas saber nombrar los lugares, preguntar cómo llegar y entender las indicaciones. En esta unidad aprenderás el locativo (para decir dónde está algo), las preposiciones de lugar más útiles y cómo decir en qué medio de transporte vas.",
+  "goals": [
+    "Nombrar lugares de la ciudad",
+    "Preguntar el camino y entender indicaciones",
+    "Decir dónde está algo: u parku, na trgu, pored banke",
+    "Distinguir dónde estás (locativo) de adónde vas (acusativo)"
+  ],
+  "grammarRefs": ["locativo", "preposiciones", "instrumental"],
+  "vocab": [
+    { "id": "ulica", "sr": "ulica", "es": "calle", "g": "f", "cat": "Lugares", "img": "🛣️", "ex": { "sr": "Živim u ovoj ulici.", "es": "Vivo en esta calle." } },
+    { "id": "trg", "sr": "trg", "es": "plaza", "g": "m", "cat": "Lugares", "ex": { "sr": "Nađimo se na trgu.", "es": "Quedemos en la plaza." } },
+    { "id": "centar", "sr": "centar", "es": "centro", "g": "m", "cat": "Lugares", "ex": { "sr": "Živim u centru grada.", "es": "Vivo en el centro de la ciudad." } },
+    { "id": "park", "sr": "park", "es": "parque", "g": "m", "cat": "Lugares", "img": "🌳", "ex": { "sr": "Deca se igraju u parku.", "es": "Los niños juegan en el parque." } },
+    { "id": "banka", "sr": "banka", "es": "banco", "g": "f", "cat": "Lugares", "img": "🏦", "ex": { "sr": "Banka je zatvorena.", "es": "El banco está cerrado." } },
+    { "id": "posta", "sr": "pošta", "es": "correos", "g": "f", "cat": "Lugares", "img": "🏤", "ex": { "sr": "Idem na poštu.", "es": "Voy a correos." } },
+    { "id": "apoteka", "sr": "apoteka", "es": "farmacia", "g": "f", "cat": "Lugares", "img": "💊", "ex": { "sr": "Gde je najbliža apoteka?", "es": "¿Dónde está la farmacia más cercana?" } },
+    { "id": "bolnica", "sr": "bolnica", "es": "hospital", "g": "f", "cat": "Lugares", "img": "🏥", "ex": { "sr": "Bolnica je blizu.", "es": "El hospital está cerca." } },
+    { "id": "skola", "sr": "škola", "es": "escuela / colegio", "g": "f", "cat": "Lugares", "img": "🏫", "ex": { "sr": "Škola je preko puta parka.", "es": "El colegio está enfrente del parque." } },
+    { "id": "crkva", "sr": "crkva", "es": "iglesia", "g": "f", "cat": "Lugares", "img": "⛪", "ex": { "sr": "Hram Svetog Save je velika crkva.", "es": "El Templo de San Sava es una iglesia grande." } },
+    { "id": "muzej", "sr": "muzej", "es": "museo", "g": "m", "cat": "Lugares", "img": "🏛️", "ex": { "sr": "Muzej je zatvoren ponedeljkom.", "es": "El museo cierra los lunes." } },
+    { "id": "bioskop", "sr": "bioskop", "es": "cine", "g": "m", "cat": "Lugares", "img": "🎬", "ex": { "sr": "Idemo u bioskop?", "es": "¿Vamos al cine?" } },
+    { "id": "pozoriste", "sr": "pozorište", "es": "teatro", "g": "n", "cat": "Lugares", "img": "🎭", "ex": { "sr": "Narodno pozorište je u centru.", "es": "El Teatro Nacional está en el centro." } },
+    { "id": "prodavnica", "sr": "prodavnica", "es": "tienda", "g": "f", "cat": "Lugares", "img": "🏪", "ex": { "sr": "Prodavnica je na uglu.", "es": "La tienda está en la esquina." } },
+    { "id": "pijaca", "sr": "pijaca", "es": "mercado", "g": "f", "cat": "Lugares", "img": "🥕", "ex": { "sr": "Subotom idem na pijacu.", "es": "Los sábados voy al mercado." } },
+    { "id": "kafic", "sr": "kafić", "es": "cafetería / bar", "g": "m", "cat": "Lugares", "ex": { "sr": "Sedimo u kafiću.", "es": "Estamos sentados en una cafetería." } },
+    { "id": "stanica", "sr": "stanica", "es": "estación / parada", "g": "f", "cat": "Transporte", "img": "🚏", "ex": { "sr": "Gde je autobuska stanica?", "es": "¿Dónde está la estación de autobuses?" } },
+    { "id": "autobus", "sr": "autobus", "es": "autobús", "g": "m", "cat": "Transporte", "img": "🚌", "ex": { "sr": "Idem na posao autobusom.", "es": "Voy al trabajo en autobús." } },
+    { "id": "tramvaj", "sr": "tramvaj", "es": "tranvía", "g": "m", "cat": "Transporte", "img": "🚋", "ex": { "sr": "Tramvaj broj dva ide oko centra.", "es": "El tranvía número dos da la vuelta al centro." } },
+    { "id": "taksi", "sr": "taksi", "es": "taxi", "g": "m", "cat": "Transporte", "img": "🚕", "ex": { "sr": "Uzmimo taksi!", "es": "¡Cojamos un taxi!" } },
+    { "id": "voz", "sr": "voz", "es": "tren", "g": "m", "cat": "Transporte", "img": "🚆", "ex": { "sr": "Voz za Novi Sad polazi u devet.", "es": "El tren a Novi Sad sale a las nueve." } },
+    { "id": "auto", "sr": "auto", "es": "coche", "g": "m", "cat": "Transporte", "img": "🚗", "ex": { "sr": "Imam novi auto.", "es": "Tengo un coche nuevo." }, "note": "Es masculino aunque termine en -o. También se dice kola (plural)." },
+    { "id": "peske", "sr": "peške", "es": "a pie", "cat": "Transporte", "img": "🚶", "ex": { "sr": "Idem peške.", "es": "Voy a pie." }, "alt": ["pešice"] },
+    { "id": "levo", "sr": "levo", "es": "a la izquierda", "cat": "Direcciones", "img": "⬅️", "ex": { "sr": "Skrenite levo.", "es": "Gire a la izquierda." } },
+    { "id": "desno", "sr": "desno", "es": "a la derecha", "cat": "Direcciones", "img": "➡️", "ex": { "sr": "Banka je desno.", "es": "El banco está a la derecha." } },
+    { "id": "pravo", "sr": "pravo", "es": "recto", "cat": "Direcciones", "img": "⬆️", "ex": { "sr": "Idite pravo.", "es": "Siga recto." } },
+    { "id": "blizu", "sr": "blizu", "es": "cerca", "cat": "Direcciones", "ex": { "sr": "Ne, blizu je.", "es": "No, está cerca." } },
+    { "id": "daleko", "sr": "daleko", "es": "lejos", "cat": "Direcciones", "ex": { "sr": "Aerodrom je daleko.", "es": "El aeropuerto está lejos." } },
+    { "id": "ovde", "sr": "ovde", "es": "aquí", "cat": "Direcciones", "ex": { "sr": "Ovde je hotel, a tamo je pošta.", "es": "Aquí está el hotel y allí, correos." } },
+    { "id": "tamo", "sr": "tamo", "es": "allí", "cat": "Direcciones", "ex": { "sr": "Stanica je tamo.", "es": "La estación está allí." } }
+  ],
+  "expressions": [
+    { "sr": "Izvinite, gde je pošta?", "es": "Perdone, ¿dónde está correos?" },
+    { "sr": "Kako da stignem do centra?", "es": "¿Cómo llego al centro?" },
+    { "sr": "Idite pravo, pa skrenite levo.", "es": "Siga recto y luego gire a la izquierda." },
+    { "sr": "Da li je daleko?", "es": "¿Está lejos?" },
+    { "sr": "Pet minuta peške.", "es": "A cinco minutos a pie." },
+    { "sr": "Na uglu.", "es": "En la esquina." },
+    { "sr": "Koji autobus ide do centra?", "es": "¿Qué autobús va al centro?" },
+    { "sr": "Izgubila sam se.", "es": "Me he perdido.", "note": "Lo dice una mujer. Un hombre dice: Izgubio sam se." }
+  ],
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "¿Dónde está el museo?",
+      "setting": "Lucía pregunta por la calle cómo llegar al Museo Nacional de Belgrado.",
+      "lines": [
+        { "who": "Lucía", "sr": "Izvinite, gde je Narodni muzej?", "es": "Perdone, ¿dónde está el Museo Nacional?" },
+        { "who": "Nikola", "sr": "Narodni muzej je na Trgu Republike.", "es": "El Museo Nacional está en la plaza de la República." },
+        { "who": "Lucía", "sr": "Da li je daleko?", "es": "¿Está lejos?" },
+        { "who": "Nikola", "sr": "Ne, blizu je. Deset minuta peške.", "es": "No, está cerca. A diez minutos a pie." },
+        { "who": "Lucía", "sr": "Kako da stignem do trga?", "es": "¿Cómo llego a la plaza?" },
+        { "who": "Nikola", "sr": "Idite pravo ovom ulicom, pa skrenite levo. Muzej je pored pozorišta.", "es": "Siga recto por esta calle y luego gire a la izquierda. El museo está al lado del teatro." },
+        { "who": "Lucía", "sr": "Hvala vam puno!", "es": "¡Muchas gracias!" },
+        { "who": "Nikola", "sr": "Nema na čemu!", "es": "¡De nada!" }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "El locativo: ¿dónde?",
+      "topic": "locativo",
+      "blocks": [
+        { "p": "Para decir **dónde** está algo se usan **u** («en, dentro de») o **na** («en, sobre») + **locativo**." },
+        { "table": { "head": ["", "Nominativo", "Locativo"], "rows": [["Masculino", "park, grad, Beograd", "u park**u**, u grad**u**, u Beograd**u**"], ["Neutro", "pozorište", "u pozorišt**u**"], ["Femenino", "škola, pijaca", "u škol**i**, na pijac**i**"]] } },
+        { "tip": "En femenino, k → c y g → z delante de -i: **banka → u banci**, **apoteka → u apoteci**, **knjiga → u knjizi**." }
+      ]
+    },
+    {
+      "title": "¿U o na?",
+      "topic": "locativo",
+      "blocks": [
+        { "p": "**u** se usa con espacios cerrados o delimitados (u školi, u parku, u gradu). **na** se usa con superficies, lugares abiertos y algunos sitios fijos que conviene memorizar:" },
+        { "examples": [ { "sr": "**na** trgu, **na** stanici, **na** pijaci", "es": "en la plaza, en la estación, en el mercado" }, { "sr": "**na** pošti, **na** poslu, **na** moru", "es": "en correos, en el trabajo, en la playa (el mar)" } ] }
+      ]
+    },
+    {
+      "title": "¿Dónde estás o adónde vas?",
+      "topic": "locativo",
+      "blocks": [
+        { "p": "Con las mismas preposiciones **u** y **na**, el caso cambia según haya movimiento: **¿Gde?** (dónde) → locativo; **¿Kuda?** (adónde) → acusativo." },
+        { "table": { "head": ["Estoy (locativo)", "Voy (acusativo)"], "rows": [["Ja sam u škol**i**.", "Idem u škol**u**."], ["Ja sam u park**u**.", "Idem u park."], ["Ja sam na pijac**i**.", "Idem na pijac**u**."]] } }
+      ]
+    },
+    {
+      "title": "Preposiciones de lugar y transporte",
+      "topic": "preposiciones",
+      "blocks": [
+        { "p": "Estas preposiciones van con **genitivo** (en femenino -a → -e; en masculino y neutro + -a):" },
+        { "examples": [ { "sr": "Banka je **pored** pošte.", "es": "El banco está al lado de correos." }, { "sr": "Hotel je **preko puta** parka.", "es": "El hotel está enfrente del parque." }, { "sr": "Taksi čeka **ispred** hotela.", "es": "El taxi espera delante del hotel." }, { "sr": "Parking je **iza** zgrade.", "es": "El aparcamiento está detrás del edificio." } ] },
+        { "p": "El medio de transporte se expresa con el **instrumental**, sin preposición: **autobusom**, **vozom**, **tramvajem**, **taksijem**. Pero: **peške** (a pie)." }
+      ]
+    }
+  ],
+  "lessons": [
+    { "id": "l1", "type": "vocab", "title": "Lugares de la ciudad", "words": ["ulica", "trg", "centar", "park", "banka", "posta", "apoteka", "bolnica", "skola", "crkva", "muzej", "bioskop", "pozoriste", "prodavnica", "pijaca", "kafic"] },
+    { "id": "l2", "type": "vocab", "title": "Transporte y direcciones", "words": ["stanica", "autobus", "tramvaj", "taksi", "voz", "auto", "peske", "levo", "desno", "pravo", "blizu", "daleko", "ovde", "tamo"] },
+    {
+      "id": "l3",
+      "type": "expressions",
+      "title": "Preguntar el camino",
+      "dialogue": "d1",
+      "exercises": [
+        { "type": "dialogue", "lines": [ { "who": "Lucía", "sr": "Da li je daleko?", "es": "¿Está lejos?" }, { "who": "Nikola", "sr": "Ne, blizu je. Pet minuta peške.", "es": "No, está cerca. A cinco minutos a pie." } ], "blank": 1, "options": ["Ne, blizu je. Pet minuta peške.", "Idem autobusom.", "Banka je zatvorena."], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Lucía", "sr": "Kako da stignem do trga?", "es": "¿Cómo llego a la plaza?" }, { "who": "Nikola", "sr": "Idite pravo, pa skrenite levo. Muzej je pored pozorišta.", "es": "Siga recto y luego gire a la izquierda. El museo está al lado del teatro." } ], "ask": "¿Dónde está el museo?", "options": ["Al lado del teatro", "Enfrente del hotel", "Detrás de la estación"], "answer": 0 },
+        { "type": "choice", "question": "Te has perdido (eres mujer). ¿Qué dices?", "options": ["Izgubila sam se.", "Izgubio sam se.", "Na uglu."], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "¿Qué significa?", "text": "Idite pravo, pa skrenite desno.", "textLang": "sr", "options": ["Siga recto y luego gire a la derecha.", "Gire a la izquierda y siga recto.", "Está a la derecha, muy cerca."], "answer": 0 }
+      ]
+    },
+    {
+      "id": "l4",
+      "type": "grammar",
+      "title": "Locativo, preposiciones y transporte",
+      "exercises": [
+        { "type": "fill", "text": "Ja sam u ___.", "es": "Estoy en el parque.", "options": ["parku", "park", "parka"], "answer": "parku" },
+        { "type": "fill", "text": "Deca su u ___.", "es": "Los niños están en el colegio.", "options": ["školi", "školu", "škola"], "answer": "školi" },
+        { "type": "fill", "text": "Idem u ___.", "es": "Voy al colegio.", "options": ["školu", "školi", "škola"], "answer": "školu", "explain": "Con movimiento (adónde) se usa el acusativo: idem u školu." },
+        { "type": "fill", "text": "Radim u ___.", "es": "Trabajo en un banco.", "options": ["banci", "banki", "banku"], "answer": "banci", "explain": "Locativo femenino: -a → -i, y la k se convierte en c: banka → u banci." },
+        { "type": "fill", "text": "Čekam te na ___.", "es": "Te espero en la estación.", "options": ["stanici", "stanicu", "stanica"], "answer": "stanici" },
+        { "type": "fill", "text": "Banka je pored ___.", "es": "El banco está al lado de correos.", "options": ["pošte", "pošti", "poštu"], "answer": "pošte", "explain": "Pored va con genitivo: pošta → pošte." },
+        { "type": "fill", "text": "Idem na posao ___.", "es": "Voy al trabajo en autobús.", "options": ["autobusom", "autobus", "autobusu"], "answer": "autobusom", "explain": "El medio de transporte va en instrumental: autobusom, vozom, tramvajem." },
+        { "type": "fill", "text": "Živim u ___.", "es": "Vivo en Belgrado.", "answer": "Beogradu", "question": "Escribe Beograd en locativo" },
+        { "type": "choice", "question": "—Gde si? —En la plaza.", "options": ["Na trgu.", "U trg.", "Na trg."], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "¿Cómo se dice «Voy al cine»?", "options": ["Idem u bioskop.", "Idem u bioskopu.", "Idem na bioskop."], "optionsLang": "sr", "answer": 0, "explain": "Movimiento → acusativo. Bioskop es masculino de cosa, así que no cambia." },
+        { "type": "order", "es": "El hotel está enfrente del parque.", "answers": ["Hotel je preko puta parka."], "distractors": ["park", "u"] },
+        { "type": "order", "es": "Gire a la derecha.", "answers": ["Skrenite desno."], "distractors": ["levo", "pravo"] }
+      ]
+    },
+    {
+      "id": "l5",
+      "type": "practice",
+      "title": "Práctica: moverse por la ciudad",
+      "exercises": [
+        { "type": "translate", "from": "sr", "text": "Gde je apoteka?", "answers": ["¿Dónde está la farmacia?"], "distractors": ["es", "banco"] },
+        { "type": "translate", "from": "sr", "text": "Idite pravo.", "answers": ["Siga recto."], "distractors": ["izquierda", "gire"] },
+        { "type": "translate", "from": "es", "text": "¿Está lejos?", "answers": ["Da li je daleko?", "Je li daleko?"] },
+        { "type": "translate", "from": "es", "text": "Voy a pie.", "answers": ["Idem peške.", "Ja idem peške.", "Idem pešice."] },
+        { "type": "listen", "sr": "Skrenite levo.", "es": "Gire a la izquierda.", "options": ["Skrenite levo.", "Skrenite desno.", "Idite pravo."], "answer": 0 },
+        { "type": "listen", "sr": "Muzej je pored pozorišta.", "es": "El museo está al lado del teatro.", "options": ["Muzej je pored pozorišta.", "Muzej je preko puta pozorišta.", "Muzej je u pozorištu."], "answer": 0 },
+        { "type": "listen", "mode": "type", "sr": "Gde je stanica?", "es": "¿Dónde está la estación?" },
+        { "type": "write", "es": "a la izquierda", "answers": ["levo"] },
+        { "type": "write", "es": "farmacia", "answers": ["apoteka"] },
+        { "type": "write", "es": "Estoy en el centro.", "answers": ["Ja sam u centru.", "U centru sam."] }
+      ]
+    },
+    { "id": "test", "type": "test", "title": "Evaluación: Unidad 6" }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "a1-u09",
+  "number": 9,
+  "title": "Casa y alojamiento",
+  "subtitle": "Habitaciones, muebles, describir una vivienda y el plural",
+  "icon": "🏠",
+  "intro": "Si vas a vivir o a pasar una temporada en Serbia, necesitarás hablar de tu casa: cuántas habitaciones tiene, dónde están las cosas y qué falta. En esta unidad repasarás el locativo con muebles y objetos, aprenderás a decir «no hay» (nema + genitivo) y formarás el plural de los sustantivos.",
+  "goals": [
+    "Nombrar las partes de una casa y los muebles",
+    "Describir una vivienda y decir dónde están las cosas",
+    "Decir qué hay y qué no hay: Nema vode",
+    "Formar el plural de los sustantivos"
+  ],
+  "grammarRefs": ["locativo", "plural", "genitivo"],
+  "vocab": [
+    { "id": "kuca", "sr": "kuća", "es": "casa", "g": "f", "cat": "Vivienda", "img": "🏠", "ex": { "sr": "Moja kuća ima baštu.", "es": "Mi casa tiene jardín." } },
+    { "id": "stan", "sr": "stan", "es": "piso / apartamento", "g": "m", "cat": "Vivienda", "img": "🏢", "ex": { "sr": "Živim u malom stanu.", "es": "Vivo en un piso pequeño." } },
+    { "id": "soba", "sr": "soba", "es": "habitación", "g": "f", "cat": "Vivienda", "img": "🚪", "ex": { "sr": "Stan ima tri sobe.", "es": "El piso tiene tres habitaciones." } },
+    { "id": "kuhinja", "sr": "kuhinja", "es": "cocina", "g": "f", "cat": "Vivienda", "img": "🍽️", "ex": { "sr": "Kuhinja je mala, ali lepa.", "es": "La cocina es pequeña, pero bonita." } },
+    { "id": "kupatilo", "sr": "kupatilo", "es": "baño", "g": "n", "cat": "Vivienda", "img": "🛁", "ex": { "sr": "Kupatilo je pored spavaće sobe.", "es": "El baño está al lado del dormitorio." } },
+    { "id": "spavaca-soba", "sr": "spavaća soba", "es": "dormitorio", "g": "f", "cat": "Vivienda", "ex": { "sr": "Spavaća soba je velika.", "es": "El dormitorio es grande." } },
+    { "id": "dnevna-soba", "sr": "dnevna soba", "es": "salón", "g": "f", "cat": "Vivienda", "ex": { "sr": "Uveče sedimo u dnevnoj sobi.", "es": "Por la noche estamos en el salón." } },
+    { "id": "terasa", "sr": "terasa", "es": "terraza / balcón", "g": "f", "cat": "Vivienda", "img": "🌇", "ex": { "sr": "Doručkujem na terasi.", "es": "Desayuno en la terraza." } },
+    { "id": "sprat", "sr": "sprat", "es": "planta / piso (de un edificio)", "g": "m", "cat": "Vivienda", "ex": { "sr": "Stan je na trećem spratu.", "es": "El piso está en la tercera planta." } },
+    { "id": "lift", "sr": "lift", "es": "ascensor", "g": "m", "cat": "Vivienda", "img": "🛗", "ex": { "sr": "Zgrada ima lift.", "es": "El edificio tiene ascensor." } },
+    { "id": "kirija", "sr": "kirija", "es": "alquiler", "g": "f", "cat": "Vivienda", "ex": { "sr": "Kirija je trista evra mesečno.", "es": "El alquiler es de trescientos euros al mes." } },
+    { "id": "komsija", "sr": "komšija", "es": "vecino", "g": "m", "cat": "Vivienda", "ex": { "sr": "Moj komšija je veoma ljubazan.", "es": "Mi vecino es muy amable." }, "note": "Masculino aunque termine en -a. Vecina: komšinica." },
+    { "id": "veliki", "sr": "veliki", "es": "grande", "cat": "Vivienda", "ex": { "sr": "Imamo veliki stan.", "es": "Tenemos un piso grande." }, "note": "Formas: velik / veliki (m), velika (f), veliko (n)." },
+    { "id": "mali", "sr": "mali", "es": "pequeño", "cat": "Vivienda", "ex": { "sr": "Soba je mala.", "es": "La habitación es pequeña." } },
+    { "id": "sto-mesa", "sr": "sto", "es": "mesa", "g": "m", "cat": "Muebles", "ex": { "sr": "Ključevi su na stolu.", "es": "Las llaves están en la mesa." }, "note": "Sto significa «mesa» y también «cien». Locativo: na stolu." },
+    { "id": "stolica", "sr": "stolica", "es": "silla", "g": "f", "cat": "Muebles", "img": "🪑", "ex": { "sr": "Sedi na stolicu!", "es": "¡Siéntate en la silla!" } },
+    { "id": "krevet", "sr": "krevet", "es": "cama", "g": "m", "cat": "Muebles", "img": "🛏️", "ex": { "sr": "Krevet je udoban.", "es": "La cama es cómoda." } },
+    { "id": "ormar", "sr": "ormar", "es": "armario", "g": "m", "cat": "Muebles", "ex": { "sr": "Odeća je u ormaru.", "es": "La ropa está en el armario." } },
+    { "id": "kauc", "sr": "kauč", "es": "sofá", "g": "m", "cat": "Muebles", "img": "🛋️", "ex": { "sr": "Mačka spava na kauču.", "es": "El gato duerme en el sofá." } },
+    { "id": "frizider", "sr": "frižider", "es": "nevera", "g": "m", "cat": "Muebles", "img": "🧊", "ex": { "sr": "Mleko je u frižideru.", "es": "La leche está en la nevera." } },
+    { "id": "lampa", "sr": "lampa", "es": "lámpara", "g": "f", "cat": "Muebles", "img": "💡", "ex": { "sr": "Lampa je pored kreveta.", "es": "La lámpara está al lado de la cama." } },
+    { "id": "prozor", "sr": "prozor", "es": "ventana", "g": "m", "cat": "Muebles", "img": "🪟", "ex": { "sr": "Otvori prozor, molim te.", "es": "Abre la ventana, por favor." } },
+    { "id": "vrata", "sr": "vrata", "es": "puerta", "g": "pl", "cat": "Muebles", "ex": { "sr": "Vrata su zatvorena.", "es": "La puerta está cerrada." }, "note": "Solo existe en plural (neutro): vrata su…" },
+    { "id": "kljuc", "sr": "ključ", "es": "llave", "g": "m", "cat": "Muebles", "img": "🔑", "ex": { "sr": "Gde su moji ključevi?", "es": "¿Dónde están mis llaves?" } },
+    { "id": "ogledalo", "sr": "ogledalo", "es": "espejo", "g": "n", "cat": "Muebles", "img": "🪞", "ex": { "sr": "Ogledalo je u kupatilu.", "es": "El espejo está en el baño." } },
+    { "id": "polica", "sr": "polica", "es": "estantería / balda", "g": "f", "cat": "Muebles", "img": "📚", "ex": { "sr": "Knjige su na polici.", "es": "Los libros están en la estantería." } }
+  ],
+  "expressions": [
+    { "sr": "Koliko soba ima stan?", "es": "¿Cuántas habitaciones tiene el piso?" },
+    { "sr": "Stan ima dve sobe, kuhinju i kupatilo.", "es": "El piso tiene dos habitaciones, cocina y baño." },
+    { "sr": "Izvoli, uđi!", "es": "¡Pasa, entra!", "note": "Con usted: Izvolite, uđite!" },
+    { "sr": "Osećaj se kao kod kuće.", "es": "Siéntete como en casa." },
+    { "sr": "Gde su ključevi?", "es": "¿Dónde están las llaves?" },
+    { "sr": "Nema tople vode.", "es": "No hay agua caliente." },
+    { "sr": "Nema problema!", "es": "¡No hay problema!" },
+    { "sr": "Uzimam ga!", "es": "¡Me lo quedo!" }
+  ],
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "Un piso en alquiler",
+      "setting": "Lucía visita un piso en Belgrado. Milica es la propietaria.",
+      "lines": [
+        { "who": "Milica", "sr": "Dobar dan! Izvolite, uđite.", "es": "¡Buenos días! Adelante, pase." },
+        { "who": "Lucía", "sr": "Dobar dan! Hvala.", "es": "¡Buenos días! Gracias." },
+        { "who": "Milica", "sr": "Ovo je dnevna soba. Velika je i svetla.", "es": "Este es el salón. Es grande y luminoso." },
+        { "who": "Lucía", "sr": "Lepo! Koliko soba ima stan?", "es": "¡Qué bonito! ¿Cuántas habitaciones tiene el piso?" },
+        { "who": "Milica", "sr": "Ima dnevnu sobu i spavaću sobu. Kuhinja je ovde, a kupatilo je pored spavaće sobe.", "es": "Tiene salón y dormitorio. La cocina está aquí y el baño, al lado del dormitorio." },
+        { "who": "Lucía", "sr": "Da li stan ima terasu?", "es": "¿El piso tiene terraza?" },
+        { "who": "Milica", "sr": "Ima, malu terasu. Stan je na trećem spratu, a zgrada ima lift.", "es": "Sí, una terraza pequeña. El piso está en la tercera planta y el edificio tiene ascensor." },
+        { "who": "Lucía", "sr": "Koliko je kirija?", "es": "¿Cuánto es el alquiler?" },
+        { "who": "Milica", "sr": "Četiristo evra mesečno.", "es": "Cuatrocientos euros al mes." },
+        { "who": "Lucía", "sr": "Odlično. Uzimam ga!", "es": "Perfecto. ¡Me lo quedo!" }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "¿Dónde está? Locativo con objetos",
+      "topic": "locativo",
+      "blocks": [
+        { "p": "Para situar objetos se usan **na** (sobre) y **u** (dentro) + locativo:" },
+        { "examples": [ { "sr": "Ključevi su **na stolu**.", "es": "Las llaves están en la mesa." }, { "sr": "Mleko je **u frižideru**.", "es": "La leche está en la nevera." }, { "sr": "Knjige su **na polici**.", "es": "Los libros están en la estantería." }, { "sr": "Sedimo **u dnevnoj sobi**.", "es": "Estamos en el salón." } ] },
+        { "tip": "Los adjetivos en locativo terminan en **-om** (masculino y neutro: u malom stanu, na trećem spratu) y en **-oj** (femenino: u dnevnoj sobi)." }
+      ]
+    },
+    {
+      "title": "Hay / no hay",
+      "topic": "genitivo",
+      "blocks": [
+        { "p": "«No hay» se dice **nema** + **genitivo**. Para preguntar si hay algo (sobre todo comida o cosas incontables) se usa **Ima li…?** + genitivo:" },
+        { "examples": [ { "sr": "**Nema** vode.", "es": "No hay agua." }, { "sr": "**Nema** problema!", "es": "¡No hay problema!" }, { "sr": "**Ima li** hleba?", "es": "¿Hay pan?" } ] }
+      ]
+    },
+    {
+      "title": "El plural",
+      "topic": "plural",
+      "blocks": [
+        { "table": { "head": ["Género", "Singular", "Plural", "Regla"], "rows": [["Masculino", "krevet, prozor", "krevet**i**, prozor**i**", "+ -i"], ["Masc. (una sílaba)", "stan, sto, ključ", "stan**ovi**, stol**ovi**, ključ**evi**", "+ -ovi / -evi"], ["Femenino", "soba, stolica", "sob**e**, stolic**e**", "-a → -e"], ["Neutro", "ogledalo, selo", "ogledal**a**, sel**a**", "-o → -a"]] } },
+        { "p": "Los adjetivos y el verbo concuerdan: **Sobe su velike.** **Prozori su otvoreni.** **Ogledala su nova.**" },
+        { "tip": "Después de dve, tri, četiri se usa otra forma (dve sobe, tri prozora), como viste con los números." }
+      ]
+    }
+  ],
+  "lessons": [
+    { "id": "l1", "type": "vocab", "title": "La vivienda", "words": ["kuca", "stan", "soba", "kuhinja", "kupatilo", "spavaca-soba", "dnevna-soba", "terasa", "sprat", "lift", "kirija", "komsija", "veliki", "mali"] },
+    { "id": "l2", "type": "vocab", "title": "Muebles y objetos", "words": ["sto-mesa", "stolica", "krevet", "ormar", "kauc", "frizider", "lampa", "prozor", "vrata", "kljuc", "ogledalo", "polica"] },
+    {
+      "id": "l3",
+      "type": "expressions",
+      "title": "Visitar un piso",
+      "dialogue": "d1",
+      "exercises": [
+        { "type": "dialogue", "lines": [ { "who": "Lucía", "sr": "Koliko je kirija?", "es": "¿Cuánto es el alquiler?" }, { "who": "Milica", "sr": "Četiristo evra mesečno.", "es": "Cuatrocientos euros al mes." } ], "ask": "¿Cuánto cuesta el alquiler?", "options": ["400 euros al mes", "300 euros al mes", "4000 dinares al mes"], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Lucía", "sr": "Da li stan ima terasu?", "es": "¿El piso tiene terraza?" }, { "who": "Milica", "sr": "Ima, malu terasu. Stan je na trećem spratu.", "es": "Sí, una terraza pequeña. El piso está en la tercera planta." } ], "ask": "¿En qué planta está el piso?", "options": ["En la tercera", "En la segunda", "En la planta baja"], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Ana", "sr": "Izvoli, uđi!", "es": "¡Pasa, entra!" }, { "who": "Stefan", "sr": "Hvala! Lep stan!", "es": "¡Gracias! ¡Qué piso tan bonito!" }, { "who": "Ana", "sr": "Hvala. Osećaj se kao kod kuće.", "es": "Gracias. Siéntete como en casa." } ], "blank": 2, "options": ["Hvala. Osećaj se kao kod kuće.", "Nema tople vode.", "Koliko je kirija?"], "answer": 0 },
+        { "type": "choice", "question": "¿Qué significa?", "text": "Nema tople vode.", "textLang": "sr", "options": ["No hay agua caliente.", "El agua está fría.", "No tengo agua."], "answer": 0 }
+      ]
+    },
+    {
+      "id": "l4",
+      "type": "grammar",
+      "title": "Dónde están las cosas y el plural",
+      "exercises": [
+        { "type": "fill", "text": "Ključevi su na ___.", "es": "Las llaves están en la mesa.", "options": ["stolu", "sto", "stola"], "answer": "stolu" },
+        { "type": "fill", "text": "Mleko je u ___.", "es": "La leche está en la nevera.", "options": ["frižideru", "frižider", "frižidera"], "answer": "frižideru" },
+        { "type": "fill", "text": "Odeća je u ___.", "es": "La ropa está en el armario.", "options": ["ormaru", "ormar", "ormara"], "answer": "ormaru" },
+        { "type": "fill", "text": "Knjige su na ___.", "es": "Los libros están en la estantería.", "options": ["polici", "policu", "polica"], "answer": "polici" },
+        { "type": "fill", "text": "Sedimo u dnevnoj ___.", "es": "Estamos en el salón.", "options": ["sobi", "sobu", "soba"], "answer": "sobi" },
+        { "type": "fill", "text": "Stan je na trećem ___.", "es": "El piso está en la tercera planta.", "options": ["spratu", "sprat", "sprata"], "answer": "spratu" },
+        { "type": "fill", "text": "Nema ___.", "es": "No hay agua.", "options": ["vode", "voda", "vodu"], "answer": "vode", "explain": "Nema (no hay) va con genitivo: voda → vode." },
+        { "type": "fill", "text": "Imam dve ___.", "es": "Tengo dos habitaciones.", "answer": "sobe", "question": "Escribe soba en la forma correcta" },
+        { "type": "choice", "question": "¿Cómo se dice «Las habitaciones son grandes»?", "options": ["Sobe su velike.", "Sobe je velika.", "Sobi su veliki."], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "¿Cuál es el plural de stan?", "options": ["stanovi", "stani", "stane"], "optionsLang": "sr", "answer": 0, "explain": "Muchos masculinos de una sílaba añaden -ovi en plural: stan → stanovi, grad → gradovi." },
+        { "type": "order", "es": "La lámpara está al lado de la cama.", "answers": ["Lampa je pored kreveta."], "distractors": ["krevet", "na"] },
+        { "type": "order", "es": "No hay problema.", "answers": ["Nema problema."], "distractors": ["nije", "problem"] }
+      ]
+    },
+    {
+      "id": "l5",
+      "type": "practice",
+      "title": "Práctica: mi casa",
+      "exercises": [
+        { "type": "translate", "from": "sr", "text": "Stan ima dve sobe.", "answers": ["El piso tiene dos habitaciones."], "distractors": ["tres", "casa"] },
+        { "type": "translate", "from": "sr", "text": "Vrata su zatvorena.", "answers": ["La puerta está cerrada."], "distractors": ["abierta", "ventana"] },
+        { "type": "translate", "from": "es", "text": "Vivo en un piso pequeño.", "answers": ["Živim u malom stanu.", "Ja živim u malom stanu."] },
+        { "type": "translate", "from": "es", "text": "¿Dónde están las llaves?", "answers": ["Gde su ključevi?"] },
+        { "type": "listen", "sr": "Kupatilo je pored kuhinje.", "es": "El baño está al lado de la cocina.", "options": ["Kupatilo je pored kuhinje.", "Kupatilo je pored spavaće sobe.", "Kuhinja je pored kupatila."], "answer": 0 },
+        { "type": "listen", "sr": "Stan je na drugom spratu.", "es": "El piso está en la segunda planta.", "options": ["Stan je na drugom spratu.", "Stan je na trećem spratu.", "Stan je u centru."], "answer": 0 },
+        { "type": "listen", "mode": "type", "sr": "Nema problema.", "es": "No hay problema." },
+        { "type": "write", "es": "ventana", "answers": ["prozor"] },
+        { "type": "write", "es": "silla", "answers": ["stolica"] },
+        { "type": "write", "es": "La leche está en la nevera.", "answers": ["Mleko je u frižideru."] }
+      ]
+    },
+    { "id": "test", "type": "test", "title": "Evaluación: Unidad 9" }
+  ]
+}

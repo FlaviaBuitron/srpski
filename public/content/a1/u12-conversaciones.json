@@ -1,0 +1,159 @@
+{
+  "id": "a1-u12",
+  "number": 12,
+  "title": "Conversaciones cotidianas",
+  "subtitle": "Conectores, expresiones coloquiales, repaso y evaluación final A1",
+  "icon": "💬",
+  "intro": "Última unidad del nivel A1. Aquí juntarás todo lo aprendido para mantener conversaciones reales: unirás frases con conectores (ali, zato što, kad, ako), aprenderás expresiones coloquiales que oirás constantemente en Serbia y repasarás los siete casos de un vistazo. Termina con la evaluación final del nivel A1.",
+  "goals": [
+    "Unir ideas con conectores: i, a, ali, ili, zato što, kad, ako",
+    "Entender y usar expresiones coloquiales frecuentes",
+    "Tener una visión de conjunto de los siete casos",
+    "Superar la evaluación final del nivel A1"
+  ],
+  "grammarRefs": ["casos", "orden", "vocativo", "dativo"],
+  "vocab": [
+    { "id": "i", "sr": "i", "es": "y / también", "cat": "Conectores", "ex": { "sr": "Ana i Marko su prijatelji.", "es": "Ana y Marko son amigos." } },
+    { "id": "a", "sr": "a", "es": "y (contraste) / pero", "cat": "Conectores", "ex": { "sr": "Ja sam iz Španije, a ti?", "es": "Yo soy de España, ¿y tú?" } },
+    { "id": "ali", "sr": "ali", "es": "pero", "cat": "Conectores", "ex": { "sr": "Skupo je, ali lepo.", "es": "Es caro, pero bonito." } },
+    { "id": "ili", "sr": "ili", "es": "o", "cat": "Conectores", "ex": { "sr": "Kafa ili čaj?", "es": "¿Café o té?" } },
+    { "id": "zato-sto", "sr": "zato što", "es": "porque", "cat": "Conectores", "ex": { "sr": "Učim srpski zato što volim Srbiju.", "es": "Estudio serbio porque me gusta Serbia." }, "alt": ["jer"] },
+    { "id": "jer", "sr": "jer", "es": "porque / ya que", "cat": "Conectores", "ex": { "sr": "Ne idem, jer sam umoran.", "es": "No voy, porque estoy cansado." } },
+    { "id": "kad", "sr": "kad", "es": "cuando", "cat": "Conectores", "ex": { "sr": "Kad imam vremena, čitam.", "es": "Cuando tengo tiempo, leo." }, "alt": ["kada"] },
+    { "id": "ako", "sr": "ako", "es": "si (condición)", "cat": "Conectores", "ex": { "sr": "Ako hoćeš, možemo da idemo.", "es": "Si quieres, podemos ir." } },
+    { "id": "mozda", "sr": "možda", "es": "quizá", "cat": "Conversación", "ex": { "sr": "Možda sutra.", "es": "Quizá mañana." } },
+    { "id": "naravno", "sr": "naravno", "es": "claro / por supuesto", "cat": "Conversación", "ex": { "sr": "Naravno da mogu!", "es": "¡Claro que puedo!" } },
+    { "id": "stvarno", "sr": "stvarno", "es": "de verdad / en serio", "cat": "Conversación", "ex": { "sr": "Stvarno? Ne verujem!", "es": "¿En serio? ¡No me lo creo!" } },
+    { "id": "sigurno", "sr": "sigurno", "es": "seguro / seguramente", "cat": "Conversación", "ex": { "sr": "Sigurno si umorna.", "es": "Seguro que estás cansada." } },
+    { "id": "znaci", "sr": "znači", "es": "o sea / entonces", "cat": "Conversación", "ex": { "sr": "Znači, vidimo se u osam?", "es": "Entonces, ¿nos vemos a las ocho?" } },
+    { "id": "takodje", "sr": "takođe", "es": "también", "cat": "Conversación", "ex": { "sr": "Ja takođe volim kafu.", "es": "A mí también me gusta el café." } },
+    { "id": "vec", "sr": "već", "es": "ya", "cat": "Conversación", "ex": { "sr": "Već je kasno.", "es": "Ya es tarde." } },
+    { "id": "jos", "sr": "još", "es": "todavía / más", "cat": "Conversación", "ex": { "sr": "Još učim srpski.", "es": "Todavía estoy aprendiendo serbio." } },
+    { "id": "opet", "sr": "opet", "es": "otra vez", "cat": "Conversación", "ex": { "sr": "Opet kasniš!", "es": "¡Otra vez llegas tarde!" } }
+  ],
+  "expressions": [
+    { "sr": "Šta ima?", "es": "¿Qué hay? / ¿Qué tal?", "note": "Saludo muy informal entre amigos." },
+    { "sr": "Ništa posebno.", "es": "Nada especial." },
+    { "sr": "Nema veze.", "es": "No pasa nada." },
+    { "sr": "Svejedno mi je.", "es": "Me da igual." },
+    { "sr": "Hajde!", "es": "¡Venga! / ¡Vamos!", "note": "En la conversación se oye mucho la forma corta ajde." },
+    { "sr": "Ma daj!", "es": "¡Anda ya! / ¡No me digas!" },
+    { "sr": "Ajde bre, požuri!", "es": "¡Venga, hombre, date prisa!", "note": "Bre es una muletilla muy coloquial y típica de Serbia. Úsala solo con amigos." },
+    { "sr": "Izvini, nisam razumela.", "es": "Perdona, no he entendido. (mujer)", "note": "Un hombre dice: nisam razumeo." },
+    { "sr": "Šta znači ova reč?", "es": "¿Qué significa esta palabra?" },
+    { "sr": "Kako se kaže na srpskom?", "es": "¿Cómo se dice en serbio?" }
+  ],
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "En la panadería",
+      "setting": "Lucía desayuna como una serbia: burek y yogur.",
+      "lines": [
+        { "who": "Prodavačica", "sr": "Dobro jutro! Izvolite.", "es": "¡Buenos días! ¿Qué le pongo?" },
+        { "who": "Lucía", "sr": "Dobro jutro! Jedan burek sa sirom i jedan jogurt, molim.", "es": "¡Buenos días! Un burek de queso y un yogur, por favor." },
+        { "who": "Prodavačica", "sr": "Izvolite. Još nešto?", "es": "Aquí tiene. ¿Algo más?" },
+        { "who": "Lucía", "sr": "Ne, hvala. Koliko košta?", "es": "No, gracias. ¿Cuánto es?" },
+        { "who": "Prodavačica", "sr": "Trista pedeset dinara.", "es": "Trescientos cincuenta dinares." },
+        { "who": "Lucía", "sr": "Izvolite.", "es": "Aquí tiene." },
+        { "who": "Prodavačica", "sr": "Hvala, prijatno!", "es": "¡Gracias, que aproveche!" }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "Un plan con amigos",
+      "setting": "Marko se encuentra con Lucía por la calle.",
+      "lines": [
+        { "who": "Marko", "sr": "Šta ima, Lucía?", "es": "¿Qué tal, Lucía?" },
+        { "who": "Lucía", "sr": "Ništa posebno. Učim srpski, a ti?", "es": "Nada especial. Estudio serbio, ¿y tú?" },
+        { "who": "Marko", "sr": "Radim mnogo. Hoćeš li u subotu na izlet na Avalu?", "es": "Trabajo mucho. ¿Te vienes el sábado de excursión a Avala?" },
+        { "who": "Lucía", "sr": "Može! Ko još ide?", "es": "¡Vale! ¿Quién más va?" },
+        { "who": "Marko", "sr": "Jelena i Stefan. Idemo autobusom u devet.", "es": "Jelena y Stefan. Vamos en autobús a las nueve." },
+        { "who": "Lucía", "sr": "Super. Šta da ponesem?", "es": "Genial. ¿Qué llevo?" },
+        { "who": "Marko", "sr": "Samo vodu i dobro raspoloženje!", "es": "¡Solo agua y buen humor!" }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Los siete casos de un vistazo",
+      "topic": "casos",
+      "blocks": [
+        { "p": "Ya has usado los siete casos. Este es el mapa completo para orientarte:" },
+        { "table": { "head": ["Caso", "Pregunta", "Uso principal", "Ejemplo"], "rows": [["Nominativo", "ko? šta?", "sujeto", "**Marko** je ovde."], ["Genitivo", "koga? čega?", "origen, cantidad, iz/od/do/pored/bez", "Ja sam iz **Srbije**."], ["Dativo", "kome? čemu?", "complemento indirecto (a quién)", "Dajem poklon **sestri**."], ["Acusativo", "koga? šta?", "complemento directo, dirección", "Pijem **kafu**. Idem u **školu**."], ["Vocativo", "—", "llamar a alguien", "Dobar dan, **gospodine**!"], ["Instrumental", "s kim? čime?", "compañía, medio", "Idem sa **bratom** **autobusom**."], ["Locativo", "gde? o kome?", "lugar (con u, na), tema (o)", "Živim u **Beogradu**."]] } },
+        { "tip": "No intentes memorizar todas las tablas de golpe: aprende frases útiles (iz Srbije, u Beogradu, sa prijateljem) y la regla aparecerá sola." }
+      ]
+    },
+    {
+      "title": "Unir frases",
+      "topic": "orden",
+      "blocks": [
+        { "examples": [ { "sr": "Skupo je, **ali** lepo.", "es": "Es caro, pero bonito." }, { "sr": "Kafa **ili** čaj?", "es": "¿Café o té?" }, { "sr": "Učim srpski **zato što** volim Srbiju.", "es": "Estudio serbio porque me gusta Serbia." }, { "sr": "**Kad** imam vremena, čitam.", "es": "Cuando tengo tiempo, leo." }, { "sr": "**Ako** hoćeš, možemo da idemo.", "es": "Si quieres, podemos ir." } ] },
+        { "tip": "**a** une dos ideas que se contraponen sin llegar a oponerse: Ja sam iz Španije, **a** on je iz Srbije (Yo soy de España, y él de Serbia)." }
+      ]
+    },
+    {
+      "title": "El vocativo: llamar a alguien",
+      "topic": "vocativo",
+      "blocks": [
+        { "p": "Cuando te diriges a alguien, muchos nombres cambian de forma:" },
+        { "examples": [ { "sr": "Dobar dan, **gospodine**!", "es": "¡Buenos días, señor! (gospodin)" }, { "sr": "Dobar dan, **gospođo**!", "es": "¡Buenos días, señora! (gospođa)" }, { "sr": "Zdravo, **Petre**!", "es": "¡Hola, Petar!" }, { "sr": "Hvala, **prijatelju**!", "es": "¡Gracias, amigo!" } ] },
+        { "tip": "Muchos nombres propios no cambian (Marko, Ana), pero los títulos sí: gospodine, gospođo." }
+      ]
+    }
+  ],
+  "lessons": [
+    { "id": "l1", "type": "vocab", "title": "Conectores y palabras de conversación", "words": ["i", "a", "ali", "ili", "zato-sto", "jer", "kad", "ako", "mozda", "naravno", "stvarno", "sigurno", "znaci", "takodje", "vec", "jos", "opet"] },
+    {
+      "id": "l2",
+      "type": "expressions",
+      "title": "Expresiones coloquiales",
+      "dialogue": "d1",
+      "exercises": [
+        { "type": "dialogue", "lines": [ { "who": "Prodavačica", "sr": "Izvolite. Još nešto?", "es": "Aquí tiene. ¿Algo más?" }, { "who": "Lucía", "sr": "Ne, hvala. Koliko košta?", "es": "No, gracias. ¿Cuánto es?" } ], "blank": 1, "options": ["Ne, hvala. Koliko košta?", "Šta ima?", "Ma daj!"], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Lucía", "sr": "Jedan burek sa sirom i jedan jogurt, molim.", "es": "Un burek de queso y un yogur, por favor." }, { "who": "Prodavačica", "sr": "Trista pedeset dinara.", "es": "Trescientos cincuenta dinares." } ], "ask": "¿Cuánto paga Lucía?", "options": ["350 dinares", "300 dinares", "250 dinares"], "answer": 0 },
+        { "type": "choice", "question": "Un amigo te pide perdón por llegar tarde. Respondes…", "options": ["Nema veze.", "Ma daj!", "Šta ima?"], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "¿Qué significa?", "text": "Svejedno mi je.", "textLang": "sr", "options": ["Me da igual.", "No pasa nada.", "No me lo creo."], "answer": 0 },
+        { "type": "choice", "question": "Quieres saber cómo se dice algo en serbio. Preguntas…", "options": ["Kako se kaže na srpskom?", "Šta ima?", "Kako se zoveš?"], "optionsLang": "sr", "answer": 0 }
+      ]
+    },
+    {
+      "id": "l3",
+      "type": "grammar",
+      "title": "Los casos y los conectores",
+      "exercises": [
+        { "type": "choice", "question": "¿En qué caso está «školu»?", "text": "Idem u školu.", "textLang": "sr", "options": ["acusativo", "locativo", "genitivo"], "answer": 0, "explain": "Movimiento hacia un lugar (adónde) → acusativo." },
+        { "type": "choice", "question": "¿En qué caso está «Beogradu»?", "text": "Živim u Beogradu.", "textLang": "sr", "options": ["locativo", "acusativo", "dativo"], "answer": 0, "explain": "Lugar donde se está (dónde) → locativo." },
+        { "type": "choice", "question": "¿En qué caso está «mlekom»?", "text": "Kafa sa mlekom.", "textLang": "sr", "options": ["instrumental", "genitivo", "nominativo"], "answer": 0, "explain": "Sa (con) va con instrumental." },
+        { "type": "choice", "question": "¿En qué caso está «sestri»?", "text": "Dajem poklon sestri.", "textLang": "sr", "options": ["dativo", "locativo", "acusativo"], "answer": 0, "explain": "La persona que recibe algo (a quién) va en dativo." },
+        { "type": "fill", "text": "Učim srpski ___ volim Srbiju.", "es": "Estudio serbio porque me gusta Serbia.", "options": ["zato što", "ali", "ili"], "answer": "zato što" },
+        { "type": "fill", "text": "Kafa ___ čaj?", "es": "¿Café o té?", "options": ["ili", "i", "ali"], "answer": "ili" },
+        { "type": "fill", "text": "Skupo je, ___ lepo.", "es": "Es caro, pero bonito.", "options": ["ali", "ili", "zato što"], "answer": "ali" },
+        { "type": "fill", "text": "___ imam vremena, čitam.", "es": "Cuando tengo tiempo, leo.", "options": ["Kad", "Ali", "Ili"], "answer": "Kad" },
+        { "type": "fill", "text": "Dobar dan, ___!", "es": "¡Buenos días, señor!", "options": ["gospodine", "gospodin", "gospodina"], "answer": "gospodine", "explain": "Para dirigirse a alguien se usa el vocativo: gospodin → gospodine." },
+        { "type": "order", "es": "Estudio serbio porque me gusta Serbia.", "answers": ["Učim srpski zato što volim Srbiju.", "Ja učim srpski zato što volim Srbiju."], "distractors": ["ali", "Srbija"] },
+        { "type": "order", "es": "Si quieres, podemos ir.", "answers": ["Ako hoćeš, možemo da idemo."], "distractors": ["kad", "ideš"] }
+      ]
+    },
+    {
+      "id": "l4",
+      "type": "practice",
+      "title": "Comprensión auditiva y diálogos",
+      "dialogue": "d2",
+      "exercises": [
+        { "type": "dialogue", "lines": [ { "who": "Lucía", "sr": "Šta da ponesem?", "es": "¿Qué llevo?" }, { "who": "Marko", "sr": "Samo vodu i dobro raspoloženje!", "es": "¡Solo agua y buen humor!" } ], "ask": "¿Qué tiene que llevar Lucía a la excursión?", "options": ["Solo agua y buen humor", "Comida para todos", "Un bañador"], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Lucía", "sr": "Ko još ide?", "es": "¿Quién más va?" }, { "who": "Marko", "sr": "Jelena i Stefan. Idemo autobusom u devet.", "es": "Jelena y Stefan. Vamos en autobús a las nueve." } ], "ask": "¿Cómo van a ir a la excursión?", "options": ["En autobús, a las nueve", "En tren, a las diez", "En coche, a las ocho"], "answer": 0 },
+        { "type": "listen", "mode": "type", "sr": "Šta ima?", "es": "¿Qué tal?" },
+        { "type": "listen", "sr": "Jedan burek sa sirom, molim.", "es": "Un burek de queso, por favor.", "options": ["Jedan burek sa sirom, molim.", "Jedan burek sa mesom, molim.", "Dva bureka sa sirom, molim."], "answer": 0 },
+        { "type": "listen", "sr": "Šta znači ova reč?", "es": "¿Qué significa esta palabra?", "options": ["Šta znači ova reč?", "Kako se piše ova reč?", "Kako se kaže na srpskom?"], "answer": 0 },
+        { "type": "listen", "sr": "Svejedno mi je.", "question": "¿Qué significa lo que has escuchado?", "options": ["Me da igual.", "No pasa nada.", "¡Anda ya!"], "optionsLang": "es", "answer": 0 },
+        { "type": "listen", "sr": "Izvini, nisam razumeo. Možeš li da ponoviš?", "es": "Perdona, no he entendido. ¿Puedes repetirlo?", "question": "¿Qué pide esta persona?", "options": ["Que le repitan lo que han dicho", "Que hablen más alto", "Que le den un número de teléfono"], "optionsLang": "es", "answer": 0 },
+        { "type": "translate", "from": "sr", "text": "Nema veze.", "answers": ["No pasa nada."], "distractors": ["hay", "problema"] },
+        { "type": "translate", "from": "es", "text": "Perdona, no he entendido. (lo dice una mujer)", "answers": ["Izvini, nisam razumela.", "Nisam razumela.", "Izvinite, nisam razumela."] },
+        { "type": "translate", "from": "es", "text": "Quizá mañana.", "answers": ["Možda sutra."] },
+        { "type": "write", "es": "pero", "answers": ["ali"] },
+        { "type": "write", "es": "porque", "answers": ["zato što", "jer"] }
+      ]
+    },
+    { "id": "test", "type": "test", "scope": "level", "count": 20, "title": "Evaluación final del nivel A1" }
+  ]
+}

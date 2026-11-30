@@ -1,0 +1,161 @@
+{
+  "id": "a1-u05",
+  "number": 5,
+  "title": "Comida y restaurantes",
+  "subtitle": "Alimentos, bebidas, pedir en un restaurante y gustos",
+  "icon": "🍽️",
+  "intro": "La comida serbia es una parte esencial de la cultura: ćevapi, pljeskavica, šopska salata, kajmak… En esta unidad aprenderás alimentos y bebidas, a pedir en un restaurante y a hablar de lo que te gusta. Además, conocerás tu primer caso gramatical en profundidad: el acusativo, que se usa para el complemento directo.",
+  "goals": [
+    "Nombrar alimentos y bebidas habituales",
+    "Pedir en un restaurante y en una cafetería",
+    "Expresar gustos con voleti y sviđati se",
+    "Usar el acusativo: Volim kafu, Jedem supu"
+  ],
+  "grammarRefs": ["acusativo", "casos", "verbos-gustar"],
+  "vocab": [
+    { "id": "hleb", "sr": "hleb", "es": "pan", "g": "m", "cat": "Alimentos", "img": "🍞", "ex": { "sr": "Kupujem hleb svaki dan.", "es": "Compro pan todos los días." } },
+    { "id": "mleko", "sr": "mleko", "es": "leche", "g": "n", "cat": "Alimentos", "img": "🥛", "ex": { "sr": "Pijem kafu sa mlekom.", "es": "Tomo café con leche." } },
+    { "id": "sir", "sr": "sir", "es": "queso", "g": "m", "cat": "Alimentos", "img": "🧀", "ex": { "sr": "Volim sir.", "es": "Me gusta el queso." } },
+    { "id": "jaje", "sr": "jaje", "es": "huevo", "g": "n", "cat": "Alimentos", "img": "🥚", "ex": { "sr": "Za doručak jedem jaja.", "es": "Para desayunar como huevos." } },
+    { "id": "meso", "sr": "meso", "es": "carne", "g": "n", "cat": "Alimentos", "img": "🥩", "ex": { "sr": "Ne jedem meso.", "es": "No como carne." } },
+    { "id": "piletina", "sr": "piletina", "es": "pollo (carne)", "g": "f", "cat": "Alimentos", "img": "🍗", "ex": { "sr": "Piletina sa krompirom, molim.", "es": "Pollo con patatas, por favor." } },
+    { "id": "riba", "sr": "riba", "es": "pescado / pez", "g": "f", "cat": "Alimentos", "img": "🐟", "ex": { "sr": "Riba je sveža.", "es": "El pescado es fresco." } },
+    { "id": "salata", "sr": "salata", "es": "ensalada", "g": "f", "cat": "Alimentos", "img": "🥗", "ex": { "sr": "Šopska salata je tipična srpska salata.", "es": "La ensalada shopska es una ensalada típica serbia." } },
+    { "id": "supa", "sr": "supa", "es": "sopa", "g": "f", "cat": "Alimentos", "img": "🍲", "ex": { "sr": "Supa je vruća.", "es": "La sopa está caliente." } },
+    { "id": "krompir", "sr": "krompir", "es": "patata", "g": "m", "cat": "Alimentos", "img": "🥔", "ex": { "sr": "Volim pečen krompir.", "es": "Me gustan las patatas asadas." } },
+    { "id": "jabuka", "sr": "jabuka", "es": "manzana", "g": "f", "cat": "Alimentos", "img": "🍎", "ex": { "sr": "Jedem jednu jabuku dnevno.", "es": "Como una manzana al día." } },
+    { "id": "voce", "sr": "voće", "es": "fruta", "g": "n", "cat": "Alimentos", "img": "🍇", "ex": { "sr": "Volim voće.", "es": "Me gusta la fruta." } },
+    { "id": "povrce", "sr": "povrće", "es": "verdura", "g": "n", "cat": "Alimentos", "img": "🥦", "ex": { "sr": "Povrće je zdravo.", "es": "La verdura es sana." } },
+    { "id": "kolac", "sr": "kolač", "es": "pastel / dulce", "g": "m", "cat": "Alimentos", "img": "🍰", "ex": { "sr": "Ovaj kolač je odličan!", "es": "¡Este pastel está buenísimo!" } },
+    { "id": "so", "sr": "so", "es": "sal", "g": "f", "cat": "Alimentos", "img": "🧂", "ex": { "sr": "Dodaj mi so, molim te.", "es": "Pásame la sal, por favor." } },
+    { "id": "voda", "sr": "voda", "es": "agua", "g": "f", "cat": "Bebidas", "img": "💧", "ex": { "sr": "Čašu vode, molim.", "es": "Un vaso de agua, por favor." } },
+    { "id": "kafa", "sr": "kafa", "es": "café", "g": "f", "cat": "Bebidas", "img": "☕", "ex": { "sr": "Jednu kafu, molim.", "es": "Un café, por favor." } },
+    { "id": "caj", "sr": "čaj", "es": "té", "g": "m", "cat": "Bebidas", "img": "🍵", "ex": { "sr": "Pijem čaj bez šećera.", "es": "Tomo el té sin azúcar." } },
+    { "id": "sok", "sr": "sok", "es": "zumo", "g": "m", "cat": "Bebidas", "img": "🧃", "ex": { "sr": "Sok od pomorandže, molim.", "es": "Un zumo de naranja, por favor." } },
+    { "id": "pivo", "sr": "pivo", "es": "cerveza", "g": "n", "cat": "Bebidas", "img": "🍺", "ex": { "sr": "Jedno pivo, molim.", "es": "Una cerveza, por favor." } },
+    { "id": "vino", "sr": "vino", "es": "vino", "g": "n", "cat": "Bebidas", "img": "🍷", "ex": { "sr": "Volim crno vino.", "es": "Me gusta el vino tinto." }, "note": "El vino tinto en serbio es «crno vino» (literalmente, vino negro)." },
+    { "id": "rakija", "sr": "rakija", "es": "rakia (aguardiente)", "g": "f", "cat": "Bebidas", "img": "🥃", "ex": { "sr": "Rakija je tradicionalno piće u Srbiji.", "es": "La rakia es una bebida tradicional en Serbia." } },
+    { "id": "jelovnik", "sr": "jelovnik", "es": "carta / menú", "g": "m", "cat": "Restaurante", "img": "📋", "ex": { "sr": "Izvolite jelovnik.", "es": "Aquí tiene la carta." } },
+    { "id": "racun", "sr": "račun", "es": "cuenta", "g": "m", "cat": "Restaurante", "img": "🧾", "ex": { "sr": "Račun, molim!", "es": "¡La cuenta, por favor!" } },
+    { "id": "dorucak", "sr": "doručak", "es": "desayuno", "g": "m", "cat": "Restaurante", "img": "🍳", "ex": { "sr": "Doručak je u osam.", "es": "El desayuno es a las ocho." } },
+    { "id": "rucak", "sr": "ručak", "es": "comida / almuerzo", "g": "m", "cat": "Restaurante", "ex": { "sr": "Ručak je glavni obrok u Srbiji.", "es": "La comida es la comida principal en Serbia." } },
+    { "id": "vecera", "sr": "večera", "es": "cena", "g": "f", "cat": "Restaurante", "ex": { "sr": "Večera je spremna!", "es": "¡La cena está lista!" } },
+    { "id": "ukusan", "sr": "ukusan", "es": "sabroso / rico", "cat": "Restaurante", "ex": { "sr": "Ovo je veoma ukusno!", "es": "¡Esto está muy rico!" } },
+    { "id": "jesti", "sr": "jesti", "es": "comer", "cat": "Verbos", "ex": { "sr": "Šta jedeš?", "es": "¿Qué comes?" }, "note": "Presente: jedem, jedeš, jede, jedemo, jedete, jedu." },
+    { "id": "piti", "sr": "piti", "es": "beber / tomar", "cat": "Verbos", "ex": { "sr": "Šta piješ?", "es": "¿Qué bebes?" }, "note": "Presente: pijem, piješ, pije, pijemo, pijete, piju." },
+    { "id": "voleti", "sr": "voleti", "es": "querer / gustar", "cat": "Verbos", "img": "❤️", "ex": { "sr": "Volim kafu.", "es": "Me gusta el café." } },
+    { "id": "zeleti", "sr": "želeti", "es": "desear / querer", "cat": "Verbos", "ex": { "sr": "Šta želite?", "es": "¿Qué desea?" } }
+  ],
+  "expressions": [
+    { "sr": "Izvolite.", "es": "Aquí tiene. / ¿Qué desea? / Adelante.", "note": "Palabra comodín muy frecuente en tiendas y restaurantes." },
+    { "sr": "Šta biste želeli?", "es": "¿Qué desearía? / ¿Qué desean?" },
+    { "sr": "Želeo bih supu.", "es": "Querría una sopa. (lo dice un hombre)" },
+    { "sr": "Želela bih supu.", "es": "Querría una sopa. (lo dice una mujer)" },
+    { "sr": "Može jedna kafa?", "es": "¿Me pone un café?", "note": "Forma coloquial muy habitual para pedir en Serbia." },
+    { "sr": "Račun, molim.", "es": "La cuenta, por favor." },
+    { "sr": "Prijatno!", "es": "¡Que aproveche!" },
+    { "sr": "Živeli!", "es": "¡Salud! (al brindar)" },
+    { "sr": "Sviđa mi se ovaj restoran.", "es": "Me gusta este restaurante." },
+    { "sr": "Ja sam vegetarijanka.", "es": "Soy vegetariana.", "note": "Un hombre dice: Ja sam vegetarijanac." }
+  ],
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "En una kafana",
+      "setting": "Lucía y Marko cenan en un restaurante tradicional (kafana).",
+      "lines": [
+        { "who": "Konobar", "sr": "Dobro veče! Izvolite jelovnik.", "es": "¡Buenas noches! Aquí tienen la carta." },
+        { "who": "Lucía", "sr": "Hvala. Šta je pljeskavica?", "es": "Gracias. ¿Qué es la pljeskavica?" },
+        { "who": "Marko", "sr": "To je meso sa roštilja. Veoma je ukusno!", "es": "Es carne a la parrilla. ¡Está muy rica!" },
+        { "who": "Konobar", "sr": "Šta biste želeli?", "es": "¿Qué desean?" },
+        { "who": "Lucía", "sr": "Želela bih pljeskavicu i šopsku salatu.", "es": "Querría una pljeskavica y una ensalada shopska." },
+        { "who": "Marko", "sr": "Ja ću ćevape i jedno pivo.", "es": "Yo tomaré ćevapi y una cerveza." },
+        { "who": "Konobar", "sr": "A za piće?", "es": "¿Y para beber?" },
+        { "who": "Lucía", "sr": "Čašu crnog vina, molim.", "es": "Una copa de vino tinto, por favor." },
+        { "who": "Konobar", "sr": "Odmah!", "es": "¡Enseguida!" }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "El acusativo: el complemento directo",
+      "topic": "acusativo",
+      "blocks": [
+        { "p": "El serbio tiene **siete casos**: la terminación de los sustantivos cambia según su función en la frase. El **acusativo** es el caso del complemento directo, lo que comes, bebes, quieres o compras." },
+        { "table": { "head": ["", "Nominativo", "Acusativo", "Regla"], "rows": [["Femenino", "kafa, voda", "kaf**u**, vod**u**", "-a → -u"], ["Masc. (cosas)", "čaj, hleb", "čaj, hleb", "no cambia"], ["Masc. (personas, animales)", "brat, prijatelj", "brat**a**, prijatelj**a**", "+ -a"], ["Neutro", "pivo, mleko", "pivo, mleko", "no cambia"]] } },
+        { "examples": [ { "sr": "Pijem **kafu**.", "es": "Bebo café." }, { "sr": "Jedem **hleb** i **sir**.", "es": "Como pan y queso." }, { "sr": "Volim **brata**.", "es": "Quiero a mi hermano." } ] },
+        { "tip": "Los adjetivos femeninos también cambian: **šopska salata → šopsku salatu**, **jedna kafa → jednu kafu**." }
+      ]
+    },
+    {
+      "title": "Expresar gustos",
+      "topic": "verbos-gustar",
+      "blocks": [
+        { "p": "Hay dos formas principales. Con **voleti**, lo que gusta va en acusativo: **Volim kafu.** Con **sviđati se**, funciona como «gustar» en español: lo que gusta es el sujeto y la persona va en dativo (mi, ti, mu, joj…)." },
+        { "examples": [ { "sr": "**Volim** ribu.", "es": "Me gusta el pescado." }, { "sr": "**Sviđa mi se** ovaj restoran.", "es": "Me gusta este restaurante." }, { "sr": "**Sviđaju mi se** kolači.", "es": "Me gustan los pasteles." } ] },
+        { "tip": "Voleti se usa para gustos generales (comidas, actividades, personas). Sviđati se, para cosas concretas que te agradan: un lugar, una película, una prenda." }
+      ]
+    },
+    {
+      "title": "Pedir con cortesía",
+      "topic": "verbos-gustar",
+      "blocks": [
+        { "p": "Para pedir de forma educada se usa **želeo bih** (hombre) o **želela bih** (mujer), que equivale a «querría». También es muy común **Ja ću…** («yo tomaré…») y la forma coloquial **Može…?**" },
+        { "examples": [ { "sr": "**Želela bih** šopsku salatu.", "es": "Querría una ensalada shopska." }, { "sr": "**Ja ću** ćevape.", "es": "Yo tomaré ćevapi." }, { "sr": "**Može** jedno pivo?", "es": "¿Me pone una cerveza?" } ] }
+      ]
+    }
+  ],
+  "lessons": [
+    { "id": "l1", "type": "vocab", "title": "Alimentos", "words": ["hleb", "mleko", "sir", "jaje", "meso", "piletina", "riba", "salata", "supa", "krompir", "jabuka", "voce", "povrce", "kolac", "so"] },
+    { "id": "l2", "type": "vocab", "title": "Bebidas y restaurante", "words": ["voda", "kafa", "caj", "sok", "pivo", "vino", "rakija", "jelovnik", "racun", "dorucak", "rucak", "vecera", "ukusan", "jesti", "piti", "voleti", "zeleti"] },
+    {
+      "id": "l3",
+      "type": "expressions",
+      "title": "En el restaurante",
+      "dialogue": "d1",
+      "exercises": [
+        { "type": "dialogue", "lines": [ { "who": "Konobar", "sr": "Šta biste želeli?", "es": "¿Qué desea?" }, { "who": "Lucía", "sr": "Želela bih supu.", "es": "Querría una sopa." } ], "blank": 1, "options": ["Želela bih supu.", "Ja sam iz Španije.", "Živeli!"], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Konobar", "sr": "A za piće?", "es": "¿Y para beber?" }, { "who": "Lucía", "sr": "Čašu crnog vina, molim.", "es": "Una copa de vino tinto, por favor." }, { "who": "Marko", "sr": "Ja ću jedno pivo.", "es": "Yo tomaré una cerveza." } ], "ask": "¿Qué bebe Lucía?", "options": ["Vino tinto", "Cerveza", "Agua"], "answer": 0 },
+        { "type": "choice", "question": "Has terminado de cenar y quieres pagar. Dices…", "options": ["Račun, molim.", "Prijatno!", "Izvolite."], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "Brindas con tus amigos serbios. Dices…", "options": ["Živeli!", "Prijatno!", "Izvinite!"], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "Lucía (una mujer) pide una sopa. ¿Qué dice?", "options": ["Želela bih supu.", "Želeo bih supu.", "Želela bih supa."], "optionsLang": "sr", "answer": 0, "explain": "Las mujeres dicen želela bih y los hombres želeo bih. Además, supa va en acusativo: supu." }
+      ]
+    },
+    {
+      "id": "l4",
+      "type": "grammar",
+      "title": "El acusativo y los gustos",
+      "exercises": [
+        { "type": "fill", "text": "Volim ___.", "es": "Me gusta el café.", "options": ["kafu", "kafa", "kafe"], "answer": "kafu" },
+        { "type": "fill", "text": "Pijem ___.", "es": "Bebo agua.", "options": ["vodu", "voda", "vode"], "answer": "vodu" },
+        { "type": "fill", "text": "Volim ___.", "es": "Me gusta el queso.", "options": ["sir", "siru", "sira"], "answer": "sir", "explain": "Los masculinos que no son personas ni animales no cambian en acusativo." },
+        { "type": "fill", "text": "Ne volim ___.", "es": "No me gusta el pescado.", "options": ["ribu", "riba", "ribi"], "answer": "ribu" },
+        { "type": "fill", "text": "Volim crno ___.", "es": "Me gusta el vino tinto.", "options": ["vino", "vinu", "vina"], "answer": "vino", "explain": "Los neutros no cambian en acusativo." },
+        { "type": "fill", "text": "Volim ___.", "es": "Quiero a mi hermano.", "options": ["brata", "brat", "bratu"], "answer": "brata", "explain": "Los masculinos que se refieren a personas o animales añaden -a en acusativo." },
+        { "type": "fill", "text": "Volim ___.", "es": "Me gusta el pollo.", "answer": "piletinu", "question": "Escribe piletina en acusativo" },
+        { "type": "choice", "question": "¿Cómo se dice «Me gusta este restaurante»?", "options": ["Sviđa mi se ovaj restoran.", "Sviđam ovaj restoran.", "Volim mi ovaj restoran."], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "¿Cómo se dice «Me gustan los pasteles»?", "options": ["Sviđaju mi se kolači.", "Sviđa mi se kolači.", "Sviđaju me kolači."], "optionsLang": "sr", "answer": 0, "explain": "Kolači es plural, así que el verbo va en plural: sviđaju. La persona va en dativo: mi." },
+        { "type": "order", "es": "Quiero un café con leche.", "answers": ["Želim kafu sa mlekom.", "Ja želim kafu sa mlekom."], "distractors": ["kafa", "mleko"] },
+        { "type": "order", "es": "No como carne.", "answers": ["Ne jedem meso.", "Ja ne jedem meso."], "distractors": ["nisam", "jedeš"] }
+      ]
+    },
+    {
+      "id": "l5",
+      "type": "practice",
+      "title": "Práctica: pedir y opinar",
+      "exercises": [
+        { "type": "translate", "from": "sr", "text": "Račun, molim.", "answers": ["La cuenta, por favor."], "distractors": ["carta", "gracias"] },
+        { "type": "translate", "from": "sr", "text": "Volim crno vino.", "answers": ["Me gusta el vino tinto."], "distractors": ["negro", "blanco"] },
+        { "type": "translate", "from": "es", "text": "Un vaso de agua, por favor.", "answers": ["Čašu vode, molim.", "Jednu čašu vode, molim.", "Čaša vode, molim."] },
+        { "type": "translate", "from": "es", "text": "Me gusta el queso.", "answers": ["Volim sir.", "Ja volim sir.", "Sviđa mi se sir."] },
+        { "type": "translate", "from": "es", "text": "¡Salud!", "answers": ["Živeli!"] },
+        { "type": "listen", "sr": "Može jedna kafa?", "es": "¿Me pone un café?", "options": ["Može jedna kafa?", "Može jedan čaj?", "Može jedno pivo?"], "answer": 0 },
+        { "type": "listen", "sr": "Ja sam vegetarijanka.", "es": "Soy vegetariana.", "options": ["Ja sam vegetarijanka.", "Ja sam vegetarijanac.", "Ja sam Špankinja."], "answer": 0 },
+        { "type": "listen", "mode": "type", "sr": "Račun, molim.", "es": "La cuenta, por favor." },
+        { "type": "write", "es": "pan", "answers": ["hleb"] },
+        { "type": "write", "es": "Bebo café.", "answers": ["Pijem kafu.", "Ja pijem kafu."] }
+      ]
+    },
+    { "id": "test", "type": "test", "title": "Evaluación: Unidad 5" }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "levels": [
+    {
+      "id": "a1",
+      "code": "A1",
+      "name": "Principiante",
+      "status": "available",
+      "description": "Comunicación básica: presentarte, hablar de ti y de tu familia, pedir en un restaurante, comprar, moverte por la ciudad y viajar. Con la gramática esencial: verbo biti, presente, género, acusativo, locativo y primeros pasos con el pasado y el futuro.",
+      "units": [
+        "a1/u01-saludos.json",
+        "a1/u02-informacion-personal.json",
+        "a1/u03-numeros-fechas.json",
+        "a1/u04-familia.json",
+        "a1/u05-comida.json",
+        "a1/u06-ciudad.json",
+        "a1/u07-compras.json",
+        "a1/u08-rutinas.json",
+        "a1/u09-casa.json",
+        "a1/u10-tiempo-libre.json",
+        "a1/u11-viajes.json",
+        "a1/u12-conversaciones.json"
+      ]
+    },
+    {
+      "id": "a2",
+      "code": "A2",
+      "name": "Elemental",
+      "status": "planned",
+      "description": "En preparación.",
+      "planned": [
+        { "title": "Mi pasado", "topics": ["Perfekat de verbos frecuentes", "Biografías", "Marcadores temporales"] },
+        { "title": "Planes y futuro", "topics": ["Futur I", "Hteti / moći / morati", "Proponer planes"] },
+        { "title": "La salud", "topics": ["Cuerpo humano", "En el médico", "Dativo: boli me…"] },
+        { "title": "El tiempo y las estaciones", "topics": ["Clima", "Estaciones", "Verbos impersonales"] },
+        { "title": "Ropa y apariencia", "topics": ["Prendas", "Tallas", "Adjetivos en acusativo"] },
+        { "title": "Trabajo y estudios", "topics": ["Profesiones", "Entrevistas", "Instrumental"] },
+        { "title": "Comparar", "topics": ["Comparativo y superlativo", "Opiniones"] },
+        { "title": "Aspecto verbal en la práctica", "topics": ["Parejas perfectivo/imperfectivo", "Prefijos"] },
+        { "title": "Servicios", "topics": ["Banco", "Correos", "Teléfono"] },
+        { "title": "Fiestas y tradiciones de Serbia", "topics": ["Slava", "Navidad ortodoxa", "Felicitaciones"] }
+      ]
+    },
+    {
+      "id": "b1",
+      "code": "B1",
+      "name": "Intermedio",
+      "status": "planned",
+      "description": "En preparación.",
+      "planned": [
+        { "title": "Contar historias", "topics": ["Perfekat y aspecto", "Conectores narrativos"] },
+        { "title": "Condiciones e hipótesis", "topics": ["Potencijal (condicional)", "Oraciones con ako / kad bi"] },
+        { "title": "Declinación completa", "topics": ["Plurales en todos los casos", "Adjetivos declinados"] },
+        { "title": "Medios y actualidad", "topics": ["Noticias", "Opinión", "Vocabulario social"] },
+        { "title": "Relaciones personales", "topics": ["Sentimientos", "Verbos reflexivos", "Oraciones relativas con koji"] },
+        { "title": "Vivir en Serbia", "topics": ["Trámites", "Alquiler", "Burocracia"] }
+      ]
+    },
+    {
+      "id": "b2",
+      "code": "B2",
+      "name": "Intermedio alto",
+      "status": "planned",
+      "description": "En preparación.",
+      "planned": [
+        { "title": "Argumentar", "topics": ["Conectores complejos", "Debates"] },
+        { "title": "Registro coloquial", "topics": ["Expresiones idiomáticas", "Jerga juvenil de Belgrado"] },
+        { "title": "Tiempos menos frecuentes", "topics": ["Aorist", "Pluskvamperfekat", "Futur II"] },
+        { "title": "Participios y adverbios verbales", "topics": ["Glagolski prilozi", "Voz pasiva"] },
+        { "title": "Cultura y literatura", "topics": ["Textos auténticos", "Cine y música serbios"] }
+      ]
+    }
+  ]
+}

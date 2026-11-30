@@ -1,0 +1,171 @@
+{
+  "id": "a1-u02",
+  "number": 2,
+  "title": "Información personal",
+  "subtitle": "Edad, profesiones, idiomas y el presente",
+  "icon": "🪪",
+  "intro": "Ya sabes presentarte. Ahora vas a hablar de ti: cuántos años tienes, a qué te dedicas, dónde vives y qué idiomas hablas. Para ello aprenderás el presente de los verbos más habituales, que en serbio se agrupan en tres modelos muy regulares.",
+  "goals": [
+    "Decir y preguntar la edad",
+    "Hablar de tu profesión y de tu trabajo",
+    "Decir qué idiomas hablas y dónde vives",
+    "Conjugar en presente los verbos en -am, -im y -em"
+  ],
+  "grammarRefs": ["presente", "negacion-preguntas", "numeros"],
+  "vocab": [
+    { "id": "student", "sr": "student", "es": "estudiante (hombre)", "g": "m", "cat": "Profesiones", "img": "🧑‍🎓", "ex": { "sr": "Ja sam student.", "es": "Soy estudiante." } },
+    { "id": "studentkinja", "sr": "studentkinja", "es": "estudiante (mujer)", "g": "f", "cat": "Profesiones", "img": "👩‍🎓", "ex": { "sr": "Jelena je studentkinja.", "es": "Jelena es estudiante." } },
+    { "id": "profesor", "sr": "profesor", "es": "profesor", "g": "m", "cat": "Profesiones", "img": "👨‍🏫", "ex": { "sr": "Moj profesor je iz Niša.", "es": "Mi profesor es de Niš." } },
+    { "id": "profesorka", "sr": "profesorka", "es": "profesora", "g": "f", "cat": "Profesiones", "img": "👩‍🏫", "ex": { "sr": "Ona je profesorka srpskog.", "es": "Ella es profesora de serbio." } },
+    { "id": "lekar", "sr": "lekar", "es": "médico", "g": "m", "cat": "Profesiones", "img": "👨‍⚕️", "ex": { "sr": "On je lekar.", "es": "Él es médico." } },
+    { "id": "lekarka", "sr": "lekarka", "es": "médica", "g": "f", "cat": "Profesiones", "img": "👩‍⚕️", "ex": { "sr": "Moja sestra je lekarka.", "es": "Mi hermana es médica." } },
+    { "id": "programer", "sr": "programer", "es": "programador", "g": "m", "cat": "Profesiones", "img": "👨‍💻", "ex": { "sr": "Nikola radi kao programer.", "es": "Nikola trabaja como programador." } },
+    { "id": "programerka", "sr": "programerka", "es": "programadora", "g": "f", "cat": "Profesiones", "img": "👩‍💻", "ex": { "sr": "Lucía je programerka.", "es": "Lucía es programadora." } },
+    { "id": "konobar", "sr": "konobar", "es": "camarero", "g": "m", "cat": "Profesiones", "img": "🤵", "ex": { "sr": "Konobar je ljubazan.", "es": "El camarero es amable." } },
+    { "id": "konobarica", "sr": "konobarica", "es": "camarera", "g": "f", "cat": "Profesiones", "ex": { "sr": "Milica radi kao konobarica.", "es": "Milica trabaja de camarera." } },
+    { "id": "inzenjer", "sr": "inženjer", "es": "ingeniero", "g": "m", "cat": "Profesiones", "img": "👷", "ex": { "sr": "Stefan je inženjer.", "es": "Stefan es ingeniero." } },
+    { "id": "posao", "sr": "posao", "es": "trabajo", "g": "m", "cat": "Profesiones", "img": "💼", "ex": { "sr": "Imam novi posao.", "es": "Tengo un trabajo nuevo." } },
+    { "id": "jezik", "sr": "jezik", "es": "idioma / lengua", "g": "m", "cat": "Idiomas", "ex": { "sr": "Srpski je lep jezik.", "es": "El serbio es un idioma bonito." } },
+    { "id": "srpski", "sr": "srpski", "es": "serbio (idioma)", "cat": "Idiomas", "ex": { "sr": "Učim srpski.", "es": "Estoy aprendiendo serbio." }, "note": "Los nombres de idiomas se escriben con minúscula." },
+    { "id": "spanski", "sr": "španski", "es": "español (idioma)", "cat": "Idiomas", "ex": { "sr": "Govorim španski.", "es": "Hablo español." } },
+    { "id": "engleski", "sr": "engleski", "es": "inglés (idioma)", "cat": "Idiomas", "ex": { "sr": "Govoriš li engleski?", "es": "¿Hablas inglés?" } },
+    { "id": "nemacki", "sr": "nemački", "es": "alemán (idioma)", "cat": "Idiomas", "ex": { "sr": "Ne govorim nemački.", "es": "No hablo alemán." } },
+    { "id": "godina", "sr": "godina", "es": "año", "g": "f", "cat": "Datos personales", "img": "📅", "ex": { "sr": "Imam trideset godina.", "es": "Tengo treinta años." } },
+    { "id": "grad", "sr": "grad", "es": "ciudad", "g": "m", "cat": "Datos personales", "img": "🏙️", "ex": { "sr": "Beograd je veliki grad.", "es": "Belgrado es una ciudad grande." } },
+    { "id": "telefon", "sr": "telefon", "es": "teléfono", "g": "m", "cat": "Datos personales", "img": "📱", "ex": { "sr": "Koji je tvoj broj telefona?", "es": "¿Cuál es tu número de teléfono?" } },
+    { "id": "ozenjen", "sr": "oženjen", "es": "casado (hombre)", "cat": "Datos personales", "ex": { "sr": "Da li si oženjen?", "es": "¿Estás casado?" } },
+    { "id": "udata", "sr": "udata", "es": "casada (mujer)", "cat": "Datos personales", "ex": { "sr": "Ana je udata.", "es": "Ana está casada." } },
+    { "id": "ziveti", "sr": "živeti", "es": "vivir", "cat": "Verbos", "img": "🏠", "ex": { "sr": "Živim u Beogradu.", "es": "Vivo en Belgrado." } },
+    { "id": "raditi", "sr": "raditi", "es": "trabajar / hacer", "cat": "Verbos", "ex": { "sr": "Gde radiš?", "es": "¿Dónde trabajas?" } },
+    { "id": "govoriti", "sr": "govoriti", "es": "hablar", "cat": "Verbos", "img": "🗣️", "ex": { "sr": "Govorimo srpski.", "es": "Hablamos serbio." } },
+    { "id": "uciti", "sr": "učiti", "es": "estudiar / aprender", "cat": "Verbos", "img": "📚", "ex": { "sr": "Učim srpski svaki dan.", "es": "Estudio serbio todos los días." } },
+    { "id": "imati", "sr": "imati", "es": "tener", "cat": "Verbos", "ex": { "sr": "Imam jedno pitanje.", "es": "Tengo una pregunta." } }
+  ],
+  "expressions": [
+    { "sr": "Koliko imaš godina?", "es": "¿Cuántos años tienes?" },
+    { "sr": "Imam trideset godina.", "es": "Tengo treinta años.", "note": "Igual que en español, la edad se expresa con «tener» (imati)." },
+    { "sr": "Čime se baviš?", "es": "¿A qué te dedicas?" },
+    { "sr": "Radim kao programer.", "es": "Trabajo como programador." },
+    { "sr": "Gde živiš?", "es": "¿Dónde vives?" },
+    { "sr": "Živim u Madridu.", "es": "Vivo en Madrid." },
+    { "sr": "Koje jezike govoriš?", "es": "¿Qué idiomas hablas?" },
+    { "sr": "Govorim španski i malo srpski.", "es": "Hablo español y un poco de serbio." },
+    { "sr": "Ne razumem.", "es": "No entiendo." },
+    { "sr": "Možete li da ponovite?", "es": "¿Puede repetirlo?" },
+    { "sr": "Polako, molim vas.", "es": "Despacio, por favor." }
+  ],
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "Intercambio de idiomas",
+      "setting": "Lucía y Jelena se conocen en un intercambio de idiomas.",
+      "lines": [
+        { "who": "Jelena", "sr": "Lucía, čime se baviš?", "es": "Lucía, ¿a qué te dedicas?" },
+        { "who": "Lucía", "sr": "Ja sam programerka. Radim u Madridu. A ti?", "es": "Soy programadora. Trabajo en Madrid. ¿Y tú?" },
+        { "who": "Jelena", "sr": "Ja sam studentkinja. Studiram španski.", "es": "Soy estudiante. Estudio español." },
+        { "who": "Lucía", "sr": "Super! Koliko imaš godina?", "es": "¡Genial! ¿Cuántos años tienes?" },
+        { "who": "Jelena", "sr": "Imam dvadeset dve godine. A ti?", "es": "Tengo veintidós años. ¿Y tú?" },
+        { "who": "Lucía", "sr": "Ja imam trideset godina.", "es": "Yo tengo treinta años." },
+        { "who": "Jelena", "sr": "Koje jezike govoriš?", "es": "¿Qué idiomas hablas?" },
+        { "who": "Lucía", "sr": "Govorim španski, engleski i malo srpski.", "es": "Hablo español, inglés y un poco de serbio." }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "El presente: tres modelos",
+      "topic": "presente",
+      "blocks": [
+        { "p": "El presente serbio se forma con la raíz del verbo y unas terminaciones muy regulares. Lo más práctico es fijarse en la forma de **ja** (yo): termina en **-am**, **-im** o **-em**." },
+        { "table": { "head": ["", "imati (tener)", "govoriti (hablar)", "piti (beber)"], "rows": [["ja", "im**am**", "govor**im**", "pij**em**"], ["ti", "im**aš**", "govor**iš**", "pij**eš**"], ["on / ona / ono", "im**a**", "govor**i**", "pij**e**"], ["mi", "im**amo**", "govor**imo**", "pij**emo**"], ["vi", "im**ate**", "govor**ite**", "pij**ete**"], ["oni / one / ona", "im**aju**", "govor**e**", "pij**u**"]] } },
+        { "tip": "Verbos como **živeti** (vivir), **raditi** (trabajar) y **učiti** (estudiar) siguen el modelo de govoriti: živim, radim, učim." }
+      ]
+    },
+    {
+      "title": "Negación y preguntas",
+      "topic": "negacion-preguntas",
+      "blocks": [
+        { "p": "Para negar, pon **ne** delante del verbo, separado: **Ne govorim nemački.** Hay tres excepciones que se escriben juntas: **nisam** (biti), **nemam** (imati) y **neću** (hteti, querer)." },
+        { "examples": [ { "sr": "**Ne razumem.**", "es": "No entiendo." }, { "sr": "**Nemam** posao.", "es": "No tengo trabajo." } ] },
+        { "p": "Para preguntar: **Da li** + verbo… o verbo + **li**…" },
+        { "examples": [ { "sr": "**Da li govoriš** engleski?", "es": "¿Hablas inglés?" }, { "sr": "**Govoriš li** engleski?", "es": "¿Hablas inglés?" } ] }
+      ]
+    },
+    {
+      "title": "Decir la edad",
+      "topic": "numeros",
+      "blocks": [
+        { "p": "La palabra **godina** (año) cambia según el número:" },
+        { "table": { "head": ["Número", "Forma", "Ejemplo"], "rows": [["1, 21, 31…", "godinu", "Imam dvadeset **jednu godinu**."], ["2, 3, 4, 22, 23…", "godine", "Imam dvadeset **dve godine**."], ["5–20, 25, 30…", "godina", "Imam trideset **godina**."]] } },
+        { "tip": "Como godina es femenino, se dice **jednu** y **dve** (no jedan, dva). Del 11 al 14 siempre se usa **godina**: Imam četrnaest godina." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "l1",
+      "type": "vocab",
+      "title": "Profesiones",
+      "words": ["student", "studentkinja", "profesor", "profesorka", "lekar", "lekarka", "programer", "programerka", "konobar", "konobarica", "inzenjer", "posao"],
+      "exercises": [
+        { "type": "choice", "question": "Ana trabaja en un hospital. Ana je…", "options": ["lekarka", "lekar", "konobar"], "optionsLang": "sr", "answer": 0, "explain": "Muchas profesiones femeninas terminan en -ka o -ica: lekarka, profesorka, konobarica." }
+      ]
+    },
+    {
+      "id": "l2",
+      "type": "vocab",
+      "title": "Idiomas, edad y verbos básicos",
+      "words": ["jezik", "srpski", "spanski", "engleski", "nemacki", "godina", "grad", "telefon", "ozenjen", "udata", "ziveti", "raditi", "govoriti", "uciti", "imati"]
+    },
+    {
+      "id": "l3",
+      "type": "expressions",
+      "title": "Hablar de ti",
+      "dialogue": "d1",
+      "exercises": [
+        { "type": "dialogue", "lines": [ { "who": "Nikola", "sr": "Čime se baviš?", "es": "¿A qué te dedicas?" }, { "who": "Ana", "sr": "Ja sam profesorka.", "es": "Soy profesora." } ], "blank": 1, "options": ["Ja sam profesorka.", "Imam trideset godina.", "Živim u Nišu."], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Jelena", "sr": "Koliko imaš godina?", "es": "¿Cuántos años tienes?" }, { "who": "Stefan", "sr": "Imam dvadeset pet godina.", "es": "Tengo veinticinco años." } ], "blank": 1, "options": ["Imam dvadeset pet godina.", "Ja sam dvadeset pet.", "Zovem se Stefan."], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Jelena", "sr": "Ja sam studentkinja. Studiram španski.", "es": "Soy estudiante. Estudio español." }, { "who": "Lucía", "sr": "Koliko imaš godina?", "es": "¿Cuántos años tienes?" }, { "who": "Jelena", "sr": "Imam dvadeset dve godine.", "es": "Tengo veintidós años." } ], "ask": "¿Cuántos años tiene Jelena?", "options": ["22", "30", "12"], "answer": 0 },
+        { "type": "choice", "question": "No entiendes algo. ¿Qué dices?", "options": ["Ne razumem.", "Nema na čemu.", "Drago mi je."], "optionsLang": "sr", "answer": 0 },
+        { "type": "fill", "text": "Govorim španski i ___ srpski.", "es": "Hablo español y un poco de serbio.", "options": ["malo", "molim", "dobro"], "answer": "malo" }
+      ]
+    },
+    {
+      "id": "l4",
+      "type": "grammar",
+      "title": "El presente de los verbos",
+      "exercises": [
+        { "type": "fill", "text": "Ja ___ u Madridu.", "es": "Vivo en Madrid.", "options": ["živim", "živiš", "žive"], "answer": "živim" },
+        { "type": "fill", "text": "Da li ___ srpski?", "es": "¿Hablas serbio?", "options": ["govoriš", "govorim", "govore"], "answer": "govoriš" },
+        { "type": "fill", "text": "Ona ___ kao lekarka.", "es": "Ella trabaja de médica.", "options": ["radi", "radim", "rade"], "answer": "radi" },
+        { "type": "fill", "text": "Mi ___ srpski.", "es": "Estudiamos serbio.", "options": ["učimo", "uče", "učite"], "answer": "učimo" },
+        { "type": "fill", "text": "Oni ___ u Beogradu.", "es": "Ellos viven en Belgrado.", "options": ["žive", "živi", "živimo"], "answer": "žive" },
+        { "type": "fill", "text": "Da li vi ___ španski?", "es": "¿Habla usted español?", "options": ["govorite", "govorimo", "govoriš"], "answer": "govorite" },
+        { "type": "fill", "text": "Ja ___ dvadeset godina.", "es": "Tengo veinte años.", "answer": "imam", "question": "Escribe la forma correcta de imati" },
+        { "type": "choice", "question": "¿Cómo se dice «Tengo veinticinco años»?", "options": ["Imam dvadeset pet godina.", "Imam dvadeset pet godine.", "Ja sam dvadeset pet godina."], "optionsLang": "sr", "answer": 0, "explain": "La edad se expresa con imati (tener). Con 5 o más (y con números terminados en 5–9 o 0) se usa godina." },
+        { "type": "choice", "question": "¿Cómo se dice «Tengo veintidós años»?", "options": ["Imam dvadeset dve godine.", "Imam dvadeset dva godina.", "Imam dvadeset dve godina."], "optionsLang": "sr", "answer": 0, "explain": "Con 2, 3 y 4 se usa godine; y como godina es femenino, el número es dve." },
+        { "type": "choice", "question": "¿Cómo se dice «No tengo trabajo»?", "options": ["Nemam posao.", "Ne imam posao.", "Nisam posao."], "optionsLang": "sr", "answer": 0, "explain": "La negación de imati se escribe junta: nemam, nemaš, nema…" },
+        { "type": "order", "es": "Vivo en Belgrado.", "answers": ["Živim u Beogradu.", "Ja živim u Beogradu."], "distractors": ["živi", "Beograd"] },
+        { "type": "order", "es": "¿Hablas inglés?", "answers": ["Da li govoriš engleski?", "Govoriš li engleski?"], "distractors": ["govorim"] }
+      ]
+    },
+    {
+      "id": "l5",
+      "type": "practice",
+      "title": "Práctica: preguntas personales",
+      "exercises": [
+        { "type": "translate", "from": "sr", "text": "Ja sam lekar.", "answers": ["Soy médico.", "Yo soy médico."], "distractors": ["médica", "estoy"] },
+        { "type": "translate", "from": "sr", "text": "Gde živiš?", "answers": ["¿Dónde vives?"], "distractors": ["vivo", "cómo"] },
+        { "type": "translate", "from": "es", "text": "Hablo español.", "answers": ["Govorim španski.", "Ja govorim španski."] },
+        { "type": "translate", "from": "es", "text": "No entiendo.", "answers": ["Ne razumem.", "Ja ne razumem."] },
+        { "type": "translate", "from": "es", "text": "Estudio serbio.", "answers": ["Učim srpski.", "Ja učim srpski.", "Studiram srpski.", "Ja studiram srpski."] },
+        { "type": "listen", "sr": "Koliko imaš godina?", "es": "¿Cuántos años tienes?", "options": ["Koliko imaš godina?", "Koliko imate godina?", "Kako se zoveš?", "Gde živiš?"], "answer": 0 },
+        { "type": "listen", "sr": "Radim kao konobar.", "es": "Trabajo como camarero.", "options": ["Radim kao konobar.", "Radim kao lekar.", "Ja sam konobarica."], "answer": 0 },
+        { "type": "listen", "mode": "type", "sr": "Ne razumem.", "es": "No entiendo." },
+        { "type": "write", "es": "trabajar", "answers": ["raditi"] },
+        { "type": "write", "es": "Vivo en Madrid.", "answers": ["Živim u Madridu.", "Ja živim u Madridu."] }
+      ]
+    },
+    { "id": "test", "type": "test", "title": "Evaluación: Unidad 2" }
+  ]
+}

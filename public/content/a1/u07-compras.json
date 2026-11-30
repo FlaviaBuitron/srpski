@@ -1,0 +1,161 @@
+{
+  "id": "a1-u07",
+  "number": 7,
+  "title": "Compras y dinero",
+  "subtitle": "Tiendas, precios, cantidades, colores y ropa",
+  "icon": "🛍️",
+  "intro": "En Serbia se paga en dinares (dinar). En esta unidad aprenderás a preguntar precios, a pedir cantidades en el mercado (un kilo de…, un litro de…), los colores y la ropa básica, y a pagar con tarjeta o en efectivo. También verás cómo funciona «poder + da» (Mogu li da platim…?).",
+  "goals": [
+    "Preguntar el precio y entender la respuesta",
+    "Pedir cantidades: kilo jabuka, litar mleka",
+    "Usar los colores y describir la ropa",
+    "Usar este / ese (ovaj, taj) y moći + da"
+  ],
+  "grammarRefs": ["genitivo", "demostrativos", "modales"],
+  "vocab": [
+    { "id": "novac", "sr": "novac", "es": "dinero", "g": "m", "cat": "Dinero", "img": "💰", "ex": { "sr": "Nemam novca.", "es": "No tengo dinero." }, "note": "Coloquialmente se dice pare (plural): Nemam para." },
+    { "id": "dinar", "sr": "dinar", "es": "dinar (moneda serbia)", "g": "m", "cat": "Dinero", "ex": { "sr": "Kafa košta dvesta dinara.", "es": "El café cuesta doscientos dinares." } },
+    { "id": "evro", "sr": "evro", "es": "euro", "g": "m", "cat": "Dinero", "img": "💶", "ex": { "sr": "Jedan evro je oko sto sedamnaest dinara.", "es": "Un euro son unos ciento diecisiete dinares." } },
+    { "id": "cena", "sr": "cena", "es": "precio", "g": "f", "cat": "Dinero", "img": "🏷️", "ex": { "sr": "Cena je dobra.", "es": "El precio está bien." } },
+    { "id": "skup", "sr": "skup", "es": "caro", "cat": "Dinero", "ex": { "sr": "Ovo je previše skupo.", "es": "Esto es demasiado caro." } },
+    { "id": "jeftin", "sr": "jeftin", "es": "barato", "cat": "Dinero", "ex": { "sr": "Pijaca je jeftina.", "es": "El mercado es barato." } },
+    { "id": "kartica", "sr": "kartica", "es": "tarjeta", "g": "f", "cat": "Dinero", "img": "💳", "ex": { "sr": "Mogu li da platim karticom?", "es": "¿Puedo pagar con tarjeta?" } },
+    { "id": "gotovina", "sr": "gotovina", "es": "efectivo", "g": "f", "cat": "Dinero", "img": "💵", "ex": { "sr": "Plaćam gotovinom.", "es": "Pago en efectivo." } },
+    { "id": "kilo", "sr": "kilo", "es": "kilo", "g": "m", "cat": "Cantidades", "img": "⚖️", "ex": { "sr": "Kilo jabuka, molim.", "es": "Un kilo de manzanas, por favor." } },
+    { "id": "litar", "sr": "litar", "es": "litro", "g": "m", "cat": "Cantidades", "ex": { "sr": "Litar mleka, molim.", "es": "Un litro de leche, por favor." } },
+    { "id": "flasa", "sr": "flaša", "es": "botella", "g": "f", "cat": "Cantidades", "img": "🍾", "ex": { "sr": "Flaša vode košta sto dinara.", "es": "La botella de agua cuesta cien dinares." } },
+    { "id": "komad", "sr": "komad", "es": "trozo / pieza", "g": "m", "cat": "Cantidades", "ex": { "sr": "Daj mi jedan komad hleba.", "es": "Dame un trozo de pan." } },
+    { "id": "kesa", "sr": "kesa", "es": "bolsa", "g": "f", "cat": "Cantidades", "img": "🛍️", "ex": { "sr": "Treba li vam kesa?", "es": "¿Necesita una bolsa?" } },
+    { "id": "kupiti", "sr": "kupiti", "es": "comprar", "cat": "Verbos", "img": "🛒", "ex": { "sr": "Hoću da kupim poklon.", "es": "Quiero comprar un regalo." } },
+    { "id": "platiti", "sr": "platiti", "es": "pagar", "cat": "Verbos", "ex": { "sr": "Gde mogu da platim?", "es": "¿Dónde puedo pagar?" } },
+    { "id": "kostati", "sr": "koštati", "es": "costar", "cat": "Verbos", "ex": { "sr": "Koliko košta?", "es": "¿Cuánto cuesta?" } },
+    { "id": "majica", "sr": "majica", "es": "camiseta", "g": "f", "cat": "Ropa", "img": "👕", "ex": { "sr": "Ova majica je lepa.", "es": "Esta camiseta es bonita." } },
+    { "id": "pantalone", "sr": "pantalone", "es": "pantalones", "g": "pl", "cat": "Ropa", "img": "👖", "ex": { "sr": "Ove pantalone su skupe.", "es": "Estos pantalones son caros." } },
+    { "id": "haljina", "sr": "haljina", "es": "vestido", "g": "f", "cat": "Ropa", "img": "👗", "ex": { "sr": "Ona nosi crvenu haljinu.", "es": "Ella lleva un vestido rojo." } },
+    { "id": "cipele", "sr": "cipele", "es": "zapatos", "g": "pl", "cat": "Ropa", "img": "👞", "ex": { "sr": "Trebaju mi nove cipele.", "es": "Necesito zapatos nuevos." } },
+    { "id": "jakna", "sr": "jakna", "es": "chaqueta / cazadora", "g": "f", "cat": "Ropa", "img": "🧥", "ex": { "sr": "Uzmi jaknu, hladno je.", "es": "Coge la chaqueta, hace frío." } },
+    { "id": "velicina", "sr": "veličina", "es": "talla / tamaño", "g": "f", "cat": "Ropa", "ex": { "sr": "Koju veličinu nosite?", "es": "¿Qué talla usa?" } },
+    { "id": "boja", "sr": "boja", "es": "color", "g": "f", "cat": "Colores", "img": "🎨", "ex": { "sr": "Koja je tvoja omiljena boja?", "es": "¿Cuál es tu color favorito?" } },
+    { "id": "crven", "sr": "crven", "es": "rojo", "cat": "Colores", "img": "🔴", "ex": { "sr": "Crvena haljina je lepa.", "es": "El vestido rojo es bonito." } },
+    { "id": "plav", "sr": "plav", "es": "azul / rubio", "cat": "Colores", "img": "🔵", "ex": { "sr": "Imam plave oči.", "es": "Tengo los ojos azules." }, "note": "Plav también significa «rubio»: plava kosa." },
+    { "id": "zelen", "sr": "zelen", "es": "verde", "cat": "Colores", "img": "🟢", "ex": { "sr": "Volim zeleni čaj.", "es": "Me gusta el té verde." } },
+    { "id": "zut", "sr": "žut", "es": "amarillo", "cat": "Colores", "img": "🟡", "ex": { "sr": "Žuta majica je jeftina.", "es": "La camiseta amarilla es barata." } },
+    { "id": "beo", "sr": "beo", "es": "blanco", "cat": "Colores", "img": "⚪", "ex": { "sr": "Kuća je bela.", "es": "La casa es blanca." }, "note": "Femenino: bela; neutro: belo." },
+    { "id": "crn", "sr": "crn", "es": "negro", "cat": "Colores", "img": "⚫", "ex": { "sr": "Pijem crnu kafu.", "es": "Tomo café solo." } },
+    { "id": "siv", "sr": "siv", "es": "gris", "cat": "Colores", "ex": { "sr": "Danas je nebo sivo.", "es": "Hoy el cielo está gris." } },
+    { "id": "braon", "sr": "braon", "es": "marrón", "cat": "Colores", "img": "🟤", "ex": { "sr": "Imam braon cipele.", "es": "Tengo unos zapatos marrones." }, "note": "Braon no cambia nunca de forma." },
+    { "id": "narandzast", "sr": "narandžast", "es": "naranja (color)", "cat": "Colores", "img": "🟠", "ex": { "sr": "Ta jakna je narandžasta.", "es": "Esa chaqueta es naranja." } },
+    { "id": "ljubicast", "sr": "ljubičast", "es": "morado / lila", "cat": "Colores", "img": "🟣", "ex": { "sr": "Ljubičasta je moja omiljena boja.", "es": "El morado es mi color favorito." } }
+  ],
+  "expressions": [
+    { "sr": "Koliko košta?", "es": "¿Cuánto cuesta?" },
+    { "sr": "Koliko koštaju?", "es": "¿Cuánto cuestan?" },
+    { "sr": "To je skupo!", "es": "¡Eso es caro!" },
+    { "sr": "Samo gledam, hvala.", "es": "Solo estoy mirando, gracias." },
+    { "sr": "Imate li ovu majicu u plavoj boji?", "es": "¿Tiene esta camiseta en azul?" },
+    { "sr": "Mogu li da probam?", "es": "¿Puedo probármelo?" },
+    { "sr": "Uzeću ovo.", "es": "Me lo llevo." },
+    { "sr": "Mogu li da platim karticom?", "es": "¿Puedo pagar con tarjeta?" },
+    { "sr": "Izvolite kusur.", "es": "Aquí tiene el cambio." }
+  ],
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "En una tienda de ropa",
+      "setting": "Lucía busca una camiseta en una tienda de la calle Knez Mihailova.",
+      "lines": [
+        { "who": "Prodavačica", "sr": "Dobar dan! Izvolite?", "es": "¡Buenos días! ¿Qué desea?" },
+        { "who": "Lucía", "sr": "Dobar dan. Koliko košta ova majica?", "es": "Buenos días. ¿Cuánto cuesta esta camiseta?" },
+        { "who": "Prodavačica", "sr": "Dve hiljade dinara.", "es": "Dos mil dinares." },
+        { "who": "Lucía", "sr": "Imate li je u plavoj boji?", "es": "¿La tiene en azul?" },
+        { "who": "Prodavačica", "sr": "Imamo. Koju veličinu nosite?", "es": "Sí. ¿Qué talla usa?" },
+        { "who": "Lucía", "sr": "Nosim M. Mogu li da probam?", "es": "Uso la M. ¿Puedo probármela?" },
+        { "who": "Prodavačica", "sr": "Naravno. Kabina je tamo.", "es": "Claro. El probador está allí." },
+        { "who": "Lucía", "sr": "Odlična je. Uzeću je! Mogu li da platim karticom?", "es": "Es perfecta. ¡Me la llevo! ¿Puedo pagar con tarjeta?" },
+        { "who": "Prodavačica", "sr": "Može, naravno.", "es": "Sí, claro." }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Cantidades con genitivo",
+      "topic": "genitivo",
+      "blocks": [
+        { "p": "Después de palabras de cantidad (kilo, litar, flaša, komad, malo, mnogo…) el sustantivo va en **genitivo**. En singular: femenino **-a → -e**; masculino y neutro **+ -a**." },
+        { "examples": [ { "sr": "litar **mleka**", "es": "un litro de leche" }, { "sr": "flaša **vode**", "es": "una botella de agua" }, { "sr": "komad **hleba**", "es": "un trozo de pan" }, { "sr": "malo **sira**", "es": "un poco de queso" }, { "sr": "kilo **jabuka**", "es": "un kilo de manzanas (genitivo plural)" } ] }
+      ]
+    },
+    {
+      "title": "Este, ese, aquel",
+      "topic": "demostrativos",
+      "blocks": [
+        { "table": { "head": ["", "Masculino", "Femenino", "Neutro", "Plural (m / f)"], "rows": [["este", "ovaj", "ova", "ovo", "ovi / ove"], ["ese", "taj", "ta", "to", "ti / te"], ["aquel", "onaj", "ona", "ono", "oni / one"]] } },
+        { "examples": [ { "sr": "Koliko košta **ova** majica?", "es": "¿Cuánto cuesta esta camiseta?" }, { "sr": "Koliko koštaju **ove** cipele?", "es": "¿Cuánto cuestan estos zapatos?" } ] },
+        { "tip": "Pantalone y cipele son plurales, por eso el verbo va en plural: koštaju." }
+      ]
+    },
+    {
+      "title": "Poder y querer + da",
+      "topic": "modales",
+      "blocks": [
+        { "p": "En el serbio de Serbia, después de **moći** (poder) y **hteti** (querer) se suele usar **da + presente**, en lugar del infinitivo:" },
+        { "examples": [ { "sr": "Mogu li **da platim** karticom?", "es": "¿Puedo pagar con tarjeta?" }, { "sr": "Hoću **da kupim** poklon.", "es": "Quiero comprar un regalo." } ] },
+        { "table": { "head": ["", "moći (poder)", "hteti (querer)"], "rows": [["ja", "mogu", "hoću"], ["ti", "možeš", "hoćeš"], ["on / ona", "može", "hoće"], ["mi", "možemo", "hoćemo"], ["vi", "možete", "hoćete"], ["oni", "mogu", "hoće"]] } }
+      ]
+    }
+  ],
+  "lessons": [
+    { "id": "l1", "type": "vocab", "title": "Dinero y cantidades", "words": ["novac", "dinar", "evro", "cena", "skup", "jeftin", "kartica", "gotovina", "kilo", "litar", "flasa", "komad", "kesa", "kupiti", "platiti", "kostati"] },
+    { "id": "l2", "type": "vocab", "title": "Ropa y colores", "words": ["majica", "pantalone", "haljina", "cipele", "jakna", "velicina", "boja", "crven", "plav", "zelen", "zut", "beo", "crn", "siv", "braon", "narandzast", "ljubicast"] },
+    {
+      "id": "l3",
+      "type": "expressions",
+      "title": "En la tienda",
+      "dialogue": "d1",
+      "exercises": [
+        { "type": "dialogue", "lines": [ { "who": "Prodavačica", "sr": "Koju veličinu nosite?", "es": "¿Qué talla usa?" }, { "who": "Lucía", "sr": "Nosim M.", "es": "Uso la M." } ], "blank": 1, "options": ["Nosim M.", "Dve hiljade dinara.", "Kabina je tamo."], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Lucía", "sr": "Koliko košta ova majica?", "es": "¿Cuánto cuesta esta camiseta?" }, { "who": "Prodavačica", "sr": "Dve hiljade dinara.", "es": "Dos mil dinares." }, { "who": "Lucía", "sr": "Imate li je u plavoj boji?", "es": "¿La tiene en azul?" } ], "ask": "¿En qué color quiere Lucía la camiseta?", "options": ["Azul", "Roja", "Negra"], "answer": 0 },
+        { "type": "choice", "question": "Una dependienta te ofrece ayuda, pero solo quieres mirar. Dices…", "options": ["Samo gledam, hvala.", "Uzeću ovo.", "To je skupo!"], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "¿Qué significa?", "text": "Uzeću ovo.", "textLang": "sr", "options": ["Me lo llevo.", "¿Puedo probármelo?", "Es muy caro."], "answer": 0 }
+      ]
+    },
+    {
+      "id": "l4",
+      "type": "grammar",
+      "title": "Cantidades, demostrativos y moći",
+      "exercises": [
+        { "type": "fill", "text": "Litar ___, molim.", "es": "Un litro de leche, por favor.", "options": ["mleka", "mleko", "mleku"], "answer": "mleka" },
+        { "type": "fill", "text": "Flaša ___.", "es": "Una botella de agua.", "options": ["vode", "vodu", "voda"], "answer": "vode" },
+        { "type": "fill", "text": "Kilo ___, molim.", "es": "Un kilo de manzanas, por favor.", "options": ["jabuka", "jabuke", "jabuku"], "answer": "jabuka", "explain": "Con cosas que se cuentan se usa el genitivo plural; en jabuka coincide con el nominativo singular." },
+        { "type": "fill", "text": "Koliko ___ ove cipele?", "es": "¿Cuánto cuestan estos zapatos?", "options": ["koštaju", "košta", "koštam"], "answer": "koštaju" },
+        { "type": "fill", "text": "Koliko ___ ova majica?", "es": "¿Cuánto cuesta esta camiseta?", "options": ["košta", "koštaju", "koštaš"], "answer": "košta" },
+        { "type": "fill", "text": "Hoću ___ majicu.", "es": "Quiero una camiseta roja.", "options": ["crvenu", "crvena", "crveni"], "answer": "crvenu", "explain": "El adjetivo también va en acusativo: crvena majica → crvenu majicu." },
+        { "type": "fill", "text": "___ jakna je skupa.", "es": "Esta chaqueta es cara.", "options": ["Ova", "Ovaj", "Ovo"], "answer": "Ova" },
+        { "type": "fill", "text": "___ pantalone su jeftine.", "es": "Estos pantalones son baratos.", "options": ["Ove", "Ova", "Ovaj"], "answer": "Ove" },
+        { "type": "fill", "text": "Kafa košta dvesta ___.", "es": "El café cuesta doscientos dinares.", "answer": "dinara", "question": "Escribe la forma correcta de dinar" },
+        { "type": "choice", "question": "¿Cómo se dice «¿Puedo pagar con tarjeta?»?", "options": ["Mogu li da platim karticom?", "Mogu li platim kartica?", "Da li mogu da platiti karticom?"], "optionsLang": "sr", "answer": 0, "explain": "Moći + da + presente (da platim). El medio de pago va en instrumental: karticom." },
+        { "type": "choice", "question": "¿Cómo se dice «una casa blanca»?", "options": ["bela kuća", "beo kuća", "belo kuća"], "optionsLang": "sr", "answer": 0 },
+        { "type": "order", "es": "¿Cuánto cuesta este pan?", "answers": ["Koliko košta ovaj hleb?"], "distractors": ["koštaju", "ova"] },
+        { "type": "order", "es": "Solo estoy mirando, gracias.", "answers": ["Samo gledam, hvala."], "distractors": ["gledaš", "molim"] }
+      ]
+    },
+    {
+      "id": "l5",
+      "type": "practice",
+      "title": "Práctica: de compras",
+      "exercises": [
+        { "type": "translate", "from": "sr", "text": "To je skupo!", "answers": ["¡Eso es caro!", "¡Es caro!"], "distractors": ["barato", "esto"] },
+        { "type": "translate", "from": "sr", "text": "Imate li ovu majicu u plavoj boji?", "answers": ["¿Tiene esta camiseta en azul?"], "distractors": ["rojo", "esa"] },
+        { "type": "translate", "from": "es", "text": "¿Cuánto cuesta?", "answers": ["Koliko košta?"] },
+        { "type": "translate", "from": "es", "text": "Un litro de leche, por favor.", "answers": ["Litar mleka, molim.", "Jedan litar mleka, molim."] },
+        { "type": "listen", "sr": "Koliko koštaju ove cipele?", "es": "¿Cuánto cuestan estos zapatos?", "options": ["Koliko koštaju ove cipele?", "Koliko košta ova majica?", "Koliko koštaju ove pantalone?"], "answer": 0 },
+        { "type": "listen", "sr": "Plaćam gotovinom.", "es": "Pago en efectivo.", "options": ["Plaćam gotovinom.", "Plaćam karticom.", "Platiću sutra."], "answer": 0 },
+        { "type": "listen", "mode": "type", "sr": "Samo gledam.", "es": "Solo estoy mirando." },
+        { "type": "write", "es": "barato", "answers": ["jeftin"] },
+        { "type": "write", "es": "rojo", "answers": ["crven"] },
+        { "type": "write", "es": "Quiero comprar una chaqueta.", "answers": ["Hoću da kupim jaknu.", "Želim da kupim jaknu.", "Ja hoću da kupim jaknu.", "Ja želim da kupim jaknu."] }
+      ]
+    },
+    { "id": "test", "type": "test", "title": "Evaluación: Unidad 7" }
+  ]
+}

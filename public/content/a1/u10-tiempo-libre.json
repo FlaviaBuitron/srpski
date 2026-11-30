@@ -1,0 +1,150 @@
+{
+  "id": "a1-u10",
+  "number": 10,
+  "title": "Tiempo libre y aficiones",
+  "subtitle": "Deportes, gustos, planes e invitaciones",
+  "icon": "⚽",
+  "intro": "Serbia es un país de deportistas (baloncesto, tenis, waterpolo) y de vida social intensa. En esta unidad aprenderás a hablar de tus aficiones, a invitar a alguien y a aceptar o rechazar un plan. Conocerás el instrumental (sa prijateljem, baviti se sportom) y el futuro (Igraću tenis sutra).",
+  "goals": [
+    "Hablar de deportes y aficiones",
+    "Invitar, aceptar y rechazar planes",
+    "Usar el instrumental con sa y con baviti se",
+    "Hablar de planes con el futuro: radiću, ići ću"
+  ],
+  "grammarRefs": ["instrumental", "futuro", "modales"],
+  "vocab": [
+    { "id": "sport", "sr": "sport", "es": "deporte", "g": "m", "cat": "Deportes", "img": "🏅", "ex": { "sr": "Baviš li se sportom?", "es": "¿Haces deporte?" } },
+    { "id": "fudbal", "sr": "fudbal", "es": "fútbol", "g": "m", "cat": "Deportes", "img": "⚽", "ex": { "sr": "Igram fudbal sa prijateljima.", "es": "Juego al fútbol con amigos." } },
+    { "id": "kosarka", "sr": "košarka", "es": "baloncesto", "g": "f", "cat": "Deportes", "img": "🏀", "ex": { "sr": "Srbija je dobra u košarci.", "es": "Serbia es buena en baloncesto." } },
+    { "id": "tenis", "sr": "tenis", "es": "tenis", "g": "m", "cat": "Deportes", "img": "🎾", "ex": { "sr": "Novak Đoković igra tenis.", "es": "Novak Đoković juega al tenis." } },
+    { "id": "plivanje", "sr": "plivanje", "es": "natación", "g": "n", "cat": "Deportes", "img": "🏊", "ex": { "sr": "Plivanje je zdravo.", "es": "La natación es sana." } },
+    { "id": "trcanje", "sr": "trčanje", "es": "correr (el running)", "g": "n", "cat": "Deportes", "img": "🏃", "ex": { "sr": "Trčanje me opušta.", "es": "Correr me relaja." } },
+    { "id": "setnja", "sr": "šetnja", "es": "paseo", "g": "f", "cat": "Deportes", "ex": { "sr": "Volim duge šetnje pored reke.", "es": "Me gustan los paseos largos junto al río." } },
+    { "id": "teretana", "sr": "teretana", "es": "gimnasio", "g": "f", "cat": "Deportes", "img": "🏋️", "ex": { "sr": "Idem u teretanu tri puta nedeljno.", "es": "Voy al gimnasio tres veces por semana." } },
+    { "id": "muzika", "sr": "muzika", "es": "música", "g": "f", "cat": "Aficiones", "img": "🎵", "ex": { "sr": "Slušam muziku svaki dan.", "es": "Escucho música todos los días." } },
+    { "id": "film", "sr": "film", "es": "película", "g": "m", "cat": "Aficiones", "img": "🎞️", "ex": { "sr": "Gledamo film večeras.", "es": "Esta noche vemos una película." } },
+    { "id": "koncert", "sr": "koncert", "es": "concierto", "g": "m", "cat": "Aficiones", "img": "🎤", "ex": { "sr": "Idemo na koncert u subotu.", "es": "Vamos a un concierto el sábado." } },
+    { "id": "knjiga", "sr": "knjiga", "es": "libro", "g": "f", "cat": "Aficiones", "img": "📕", "ex": { "sr": "Čitam dobru knjigu.", "es": "Estoy leyendo un buen libro." } },
+    { "id": "hobi", "sr": "hobi", "es": "afición / hobby", "g": "m", "cat": "Aficiones", "img": "📷", "ex": { "sr": "Moj hobi je fotografija.", "es": "Mi afición es la fotografía." } },
+    { "id": "slobodno-vreme", "sr": "slobodno vreme", "es": "tiempo libre", "g": "n", "cat": "Aficiones", "ex": { "sr": "Šta radiš u slobodno vreme?", "es": "¿Qué haces en tu tiempo libre?" } },
+    { "id": "igrati", "sr": "igrati", "es": "jugar", "cat": "Verbos", "ex": { "sr": "Igramo košarku petkom.", "es": "Jugamos al baloncesto los viernes." } },
+    { "id": "plivati", "sr": "plivati", "es": "nadar", "cat": "Verbos", "ex": { "sr": "Plivam u bazenu.", "es": "Nado en la piscina." } },
+    { "id": "trcati", "sr": "trčati", "es": "correr", "cat": "Verbos", "ex": { "sr": "Trčim u parku.", "es": "Corro en el parque." } },
+    { "id": "slusati", "sr": "slušati", "es": "escuchar", "cat": "Verbos", "img": "🎧", "ex": { "sr": "Slušaš li srpsku muziku?", "es": "¿Escuchas música serbia?" } },
+    { "id": "pevati", "sr": "pevati", "es": "cantar", "cat": "Verbos", "ex": { "sr": "Ona lepo peva.", "es": "Ella canta bien." } },
+    { "id": "plesati", "sr": "plesati", "es": "bailar", "cat": "Verbos", "img": "💃", "ex": { "sr": "Ne znam da plešem.", "es": "No sé bailar." }, "note": "Presente: plešem, plešeš, pleše…" },
+    { "id": "svirati", "sr": "svirati", "es": "tocar (un instrumento)", "cat": "Verbos", "img": "🎸", "ex": { "sr": "Sviram gitaru.", "es": "Toco la guitarra." } },
+    { "id": "slobodan", "sr": "slobodan", "es": "libre", "cat": "Planes", "ex": { "sr": "Da li si slobodan u petak?", "es": "¿Estás libre el viernes?" }, "note": "Femenino: slobodna." },
+    { "id": "zajedno", "sr": "zajedno", "es": "juntos", "cat": "Planes", "ex": { "sr": "Možemo da večeramo zajedno.", "es": "Podemos cenar juntos." } },
+    { "id": "veceras", "sr": "večeras", "es": "esta noche", "cat": "Planes", "ex": { "sr": "Šta radiš večeras?", "es": "¿Qué haces esta noche?" } }
+  ],
+  "expressions": [
+    { "sr": "Šta radiš u slobodno vreme?", "es": "¿Qué haces en tu tiempo libre?" },
+    { "sr": "Baviš li se sportom?", "es": "¿Haces deporte?" },
+    { "sr": "Hoćeš li da idemo u bioskop?", "es": "¿Quieres que vayamos al cine?" },
+    { "sr": "Hajde da idemo na koncert!", "es": "¡Vamos al concierto!" },
+    { "sr": "Može! / Važi!", "es": "¡Vale!" },
+    { "sr": "Rado!", "es": "¡Con mucho gusto!" },
+    { "sr": "Nažalost, ne mogu.", "es": "Lo siento, no puedo." },
+    { "sr": "Možda drugi put.", "es": "Quizá otro día." },
+    { "sr": "Jedva čekam!", "es": "¡Estoy deseándolo!" }
+  ],
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "Un plan para esta noche",
+      "setting": "Marko llama a Lucía para proponerle un plan.",
+      "lines": [
+        { "who": "Marko", "sr": "Ćao, Lucía! Šta radiš večeras?", "es": "¡Hola, Lucía! ¿Qué haces esta noche?" },
+        { "who": "Lucía", "sr": "Ništa posebno. Zašto?", "es": "Nada especial. ¿Por qué?" },
+        { "who": "Marko", "sr": "Hoćeš li da idemo u bioskop? Igra novi srpski film.", "es": "¿Quieres que vayamos al cine? Ponen una película serbia nueva." },
+        { "who": "Lucía", "sr": "Može! U koliko sati?", "es": "¡Vale! ¿A qué hora?" },
+        { "who": "Marko", "sr": "U osam. A posle možemo da večeramo zajedno.", "es": "A las ocho. Y después podemos cenar juntos." },
+        { "who": "Lucía", "sr": "Važi! Gde ćemo se naći?", "es": "¡Vale! ¿Dónde quedamos?" },
+        { "who": "Marko", "sr": "Ispred bioskopa, u pola osam.", "es": "Delante del cine, a las siete y media." },
+        { "who": "Lucía", "sr": "Odlično, jedva čekam!", "es": "¡Perfecto, estoy deseándolo!" }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "El instrumental: ¿con quién? ¿con qué?",
+      "topic": "instrumental",
+      "blocks": [
+        { "p": "El **instrumental** responde a «¿con quién?» y «¿con qué?». Se usa con **sa** (con), para el medio (autobusom, karticom) y con el verbo **baviti se** (dedicarse a, practicar)." },
+        { "table": { "head": ["", "Nominativo", "Instrumental"], "rows": [["Masculino", "brat, sport", "brat**om**, sport**om**"], ["Masc. (terminación suave)", "prijatelj, muž", "prijatelj**em**, muž**em**"], ["Femenino", "sestra, muzika", "sestr**om**, muzik**om**"], ["Neutro", "pivo", "piv**om**"], ["Plural", "prijatelji", "prijatelj**ima**"]] } },
+        { "examples": [ { "sr": "Igram tenis **sa bratom**.", "es": "Juego al tenis con mi hermano." }, { "sr": "Bavim se **muzikom**.", "es": "Me dedico a la música." } ] }
+      ]
+    },
+    {
+      "title": "Me gusta / sé + da",
+      "topic": "modales",
+      "blocks": [
+        { "p": "Después de **voleti** (gustar), **znati** (saber), **moći** (poder) y **hteti** (querer) se usa **da + presente**:" },
+        { "examples": [ { "sr": "Volim **da plivam**.", "es": "Me gusta nadar." }, { "sr": "Znam **da sviram** gitaru.", "es": "Sé tocar la guitarra." }, { "sr": "Možemo **da večeramo** zajedno.", "es": "Podemos cenar juntos." } ] },
+        { "tip": "También es correcto el infinitivo (Volim plivati), muy común en otras zonas, pero en Serbia lo habitual en la conversación es da + presente." }
+      ]
+    },
+    {
+      "title": "El futuro",
+      "topic": "futuro",
+      "blocks": [
+        { "p": "El futuro se forma con las formas cortas de **hteti** (ću, ćeš, će, ćemo, ćete, će) + infinitivo. Si el verbo va primero, en Serbia se escribe todo junto y se pierde la -ti final:" },
+        { "table": { "head": ["", "Con pronombre", "Sin pronombre"], "rows": [["ja", "ja **ću** raditi", "radi**ću**"], ["ti", "ti **ćeš** raditi", "radi**ćeš**"], ["on / ona", "on **će** raditi", "radi**će**"], ["mi", "mi **ćemo** raditi", "radi**ćemo**"], ["vi", "vi **ćete** raditi", "radi**ćete**"], ["oni", "oni **će** raditi", "radi**će**"]] } },
+        { "examples": [ { "sr": "**Igraću** tenis sutra.", "es": "Jugaré al tenis mañana." }, { "sr": "Sutra **ću** igrati tenis.", "es": "Mañana jugaré al tenis." }, { "sr": "**Ići ću** u bioskop.", "es": "Iré al cine." }, { "sr": "**Neću** raditi u subotu.", "es": "No trabajaré el sábado." } ] },
+        { "tip": "Los verbos en **-ći** (ići, doći) se escriben separados: ići ću. En la conversación también se oye **Ja ću da radim**." }
+      ]
+    }
+  ],
+  "lessons": [
+    { "id": "l1", "type": "vocab", "title": "Deportes y actividades", "words": ["sport", "fudbal", "kosarka", "tenis", "plivanje", "trcanje", "setnja", "teretana", "igrati", "plivati", "trcati"] },
+    { "id": "l2", "type": "vocab", "title": "Aficiones y planes", "words": ["muzika", "film", "koncert", "knjiga", "hobi", "slobodno-vreme", "slusati", "pevati", "plesati", "svirati", "slobodan", "zajedno", "veceras"] },
+    {
+      "id": "l3",
+      "type": "expressions",
+      "title": "Invitar y quedar",
+      "dialogue": "d1",
+      "exercises": [
+        { "type": "dialogue", "lines": [ { "who": "Lucía", "sr": "Važi! Gde ćemo se naći?", "es": "¡Vale! ¿Dónde quedamos?" }, { "who": "Marko", "sr": "Ispred bioskopa, u pola osam.", "es": "Delante del cine, a las siete y media." } ], "ask": "¿Dónde quedan Marko y Lucía?", "options": ["Delante del cine", "En el restaurante", "En casa de Marko"], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Marko", "sr": "Hoćeš li da idemo u bioskop?", "es": "¿Quieres que vayamos al cine?" }, { "who": "Lucía", "sr": "Može! U koliko sati?", "es": "¡Vale! ¿A qué hora?" }, { "who": "Marko", "sr": "U osam.", "es": "A las ocho." } ], "ask": "¿A qué hora empieza la película?", "options": ["A las ocho", "A las siete y media", "A las nueve"], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Stefan", "sr": "Hajde da igramo tenis u subotu!", "es": "¡Vamos a jugar al tenis el sábado!" }, { "who": "Milica", "sr": "Nažalost, ne mogu. Možda drugi put.", "es": "Lo siento, no puedo. Quizá otro día." } ], "blank": 1, "options": ["Nažalost, ne mogu. Možda drugi put.", "Igram tenis sa bratom.", "Jedva čekam koncert."], "answer": 0 },
+        { "type": "choice", "question": "Aceptas una invitación con entusiasmo. Dices…", "options": ["Rado!", "Nažalost, ne mogu.", "Možda drugi put."], "optionsLang": "sr", "answer": 0 }
+      ]
+    },
+    {
+      "id": "l4",
+      "type": "grammar",
+      "title": "Instrumental y futuro",
+      "exercises": [
+        { "type": "fill", "text": "Igram tenis sa ___.", "es": "Juego al tenis con un amigo.", "options": ["prijateljem", "prijatelj", "prijatelja"], "answer": "prijateljem" },
+        { "type": "fill", "text": "Idem u bioskop sa ___.", "es": "Voy al cine con mi hermana.", "options": ["sestrom", "sestru", "sestra"], "answer": "sestrom" },
+        { "type": "fill", "text": "Baviš li se ___?", "es": "¿Haces deporte?", "options": ["sportom", "sport", "sporta"], "answer": "sportom", "explain": "Baviti se (dedicarse a, practicar) va siempre con instrumental." },
+        { "type": "fill", "text": "Volim da ___.", "es": "Me gusta nadar.", "options": ["plivam", "plivaš", "pliva"], "answer": "plivam", "explain": "Después de da, el verbo va en presente y en la misma persona: volim da plivam." },
+        { "type": "fill", "text": "Sutra ___ igrati fudbal.", "es": "Mañana jugaré al fútbol.", "options": ["ću", "ćeš", "će"], "answer": "ću" },
+        { "type": "fill", "text": "Mi ___ gledati film.", "es": "Vamos a ver una película.", "options": ["ćemo", "ćete", "će"], "answer": "ćemo" },
+        { "type": "fill", "text": "Ja ___ ići u Beograd.", "es": "Iré a Belgrado.", "answer": "ću", "question": "Escribe la forma del futuro que falta" },
+        { "type": "choice", "question": "¿Cómo se dice «Trabajaré mañana»?", "options": ["Radiću sutra.", "Radim ću sutra.", "Ću raditi sutra."], "optionsLang": "sr", "answer": 0, "explain": "Ću no puede ir al principio. Si el verbo va primero, se une: radiću." },
+        { "type": "order", "es": "¿Quieres que vayamos al cine?", "answers": ["Hoćeš li da idemo u bioskop?"], "distractors": ["bioskopu", "ideš"] },
+        { "type": "order", "es": "Sé tocar la guitarra.", "answers": ["Znam da sviram gitaru.", "Ja znam da sviram gitaru."], "distractors": ["sviraš", "gitara"] }
+      ]
+    },
+    {
+      "id": "l5",
+      "type": "practice",
+      "title": "Práctica: aficiones y planes",
+      "exercises": [
+        { "type": "translate", "from": "sr", "text": "Šta radiš večeras?", "answers": ["¿Qué haces esta noche?"], "distractors": ["mañana", "hago"] },
+        { "type": "translate", "from": "sr", "text": "Igram fudbal sa prijateljima.", "answers": ["Juego al fútbol con amigos.", "Juego al fútbol con mis amigos.", "Juego fútbol con amigos."], "distractors": ["tenis", "sin"] },
+        { "type": "translate", "from": "es", "text": "Me gusta leer.", "answers": ["Volim da čitam.", "Ja volim da čitam.", "Volim čitati."] },
+        { "type": "translate", "from": "es", "text": "¡Vale!", "answers": ["Važi!", "Može!"] },
+        { "type": "listen", "sr": "Hoćeš li da idemo na koncert?", "es": "¿Quieres que vayamos al concierto?", "options": ["Hoćeš li da idemo na koncert?", "Hoćeš li da idemo u bioskop?", "Hoćeš li da igramo tenis?"], "answer": 0 },
+        { "type": "listen", "sr": "Nažalost, ne mogu.", "es": "Lo siento, no puedo.", "options": ["Nažalost, ne mogu.", "Naravno, mogu.", "Možda sutra."], "answer": 0 },
+        { "type": "listen", "mode": "type", "sr": "Jedva čekam!", "es": "¡Estoy deseándolo!" },
+        { "type": "write", "es": "nadar", "answers": ["plivati"] },
+        { "type": "write", "es": "esta noche", "answers": ["večeras"] },
+        { "type": "write", "es": "Mañana jugaré al tenis.", "answers": ["Sutra ću igrati tenis.", "Igraću tenis sutra.", "Sutra ću da igram tenis."] }
+      ]
+    },
+    { "id": "test", "type": "test", "title": "Evaluación: Unidad 10" }
+  ]
+}

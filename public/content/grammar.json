@@ -1,0 +1,863 @@
+{
+  "groups": [
+    { "id": "fundamentos", "title": "Fundamentos", "difficulty": 1, "label": "Básico" },
+    { "id": "nombres", "title": "Sustantivos, adjetivos y pronombres", "difficulty": 1, "label": "Básico" },
+    { "id": "casos", "title": "Los siete casos", "difficulty": 2, "label": "Esencial" },
+    { "id": "verbos", "title": "Verbos", "difficulty": 2, "label": "Esencial" },
+    { "id": "oraciones", "title": "Construcción de oraciones", "difficulty": 3, "label": "Profundiza" }
+  ],
+  "topics": [
+    {
+      "id": "alfabeto",
+      "group": "fundamentos",
+      "title": "El alfabeto latino serbio",
+      "summary": "30 letras, una letra para cada sonido. Así se lee y se escribe el serbio.",
+      "sections": [
+        {
+          "title": "Las 30 letras",
+          "blocks": [
+            { "p": "El serbio se escribe tal como se pronuncia: **cada letra corresponde siempre al mismo sonido** y se pronuncian todas las letras. Escucha cada ejemplo con el botón de audio." },
+            { "table": { "head": ["Letra", "Ejemplo", "Letra", "Ejemplo", "Letra", "Ejemplo"], "rows": [
+              ["A a", "auto", "B b", "brat", "C c", "cena"],
+              ["Č č", "čaj", "Ć ć", "ćerka", "D d", "dan"],
+              ["Dž dž", "džem", "Đ đ", "đak", "E e", "evro"],
+              ["F f", "film", "G g", "grad", "H h", "hleb"],
+              ["I i", "ime", "J j", "jabuka", "K k", "kafa"],
+              ["L l", "lampa", "Lj lj", "ljubav", "M m", "more"],
+              ["N n", "noć", "Nj nj", "njegov", "O o", "otac"],
+              ["P p", "pivo", "R r", "riba", "S s", "sok"],
+              ["Š š", "škola", "T t", "tata", "U u", "ulica"],
+              ["V v", "voda", "Z z", "zima", "Ž ž", "žena"]
+            ] } },
+            { "tip": "**Dž**, **Lj** y **Nj** son letras únicas, aunque se escriban con dos caracteres. En el orden alfabético van después de D, L y N." }
+          ]
+        },
+        {
+          "title": "Escucha y compara",
+          "blocks": [
+            { "examples": [
+              { "sr": "**č**aj · **ć**erka", "es": "té · hija (č y ć son sonidos distintos)" },
+              { "sr": "**dž**em · **đ**ak", "es": "mermelada · alumno (dž y đ son sonidos distintos)" },
+              { "sr": "**š**kola · **ž**ena", "es": "escuela · mujer" },
+              { "sr": "**lj**ubav · **nj**egov", "es": "amor · su (de él)" },
+              { "sr": "t**r**g · c**r**n · S**r**bija", "es": "plaza · negro · Serbia (la r puede funcionar como vocal)" }
+            ] },
+            { "tip": "Los acentos tonales del serbio no se escriben. Fíjate en el audio y repite en voz alta." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "choice", "question": "¿Cuántas letras tiene el alfabeto latino serbio?", "options": ["30", "27", "33"], "answer": 0 },
+        { "type": "choice", "question": "¿Cuál de estas es una sola letra en serbio?", "options": ["lj", "ch", "sh"], "optionsLang": "es", "answer": 0, "explain": "Dž, lj y nj son letras propias. Ch y sh no existen en serbio: se escriben č y š." },
+        { "type": "listen", "mode": "type", "sr": "čaj", "es": "té" },
+        { "type": "listen", "mode": "type", "sr": "ćerka", "es": "hija" },
+        { "type": "listen", "mode": "type", "sr": "škola", "es": "escuela" },
+        { "type": "listen", "mode": "type", "sr": "žena", "es": "mujer" },
+        { "type": "write", "es": "hija", "answers": ["ćerka"], "hint": "Atención a la primera letra." },
+        { "type": "choice", "question": "¿Qué palabra está bien escrita?", "options": ["Srbija", "Serbija", "Srbia"], "optionsLang": "sr", "answer": 0 }
+      ]
+    },
+    {
+      "id": "pronombres",
+      "group": "nombres",
+      "title": "Pronombres personales",
+      "summary": "Yo, tú, él… y sus formas cortas (me, te, mi, ti…).",
+      "sections": [
+        {
+          "title": "Pronombres sujeto",
+          "blocks": [
+            { "table": { "head": ["", "Singular", "Plural"], "rows": [["1.ª", "ja", "mi"], ["2.ª", "ti", "vi"], ["3.ª", "on (m), ona (f), ono (n)", "oni (m), one (f), ona (n)"]] } },
+            { "p": "Como en español, se suelen omitir: **Govorim srpski** (Hablo serbio). Se usan para dar énfasis o contrastar: **Ja sam iz Španije, a ti?**" },
+            { "tip": "**Vi** es plural y también la forma de cortesía (usted). **Oni** se usa para grupos de hombres o mixtos; **one**, solo de mujeres." }
+          ]
+        },
+        {
+          "title": "Formas cortas: a mí, me, le…",
+          "blocks": [
+            { "p": "Los pronombres cambian según el caso. Lo más útil al principio son las **formas cortas** de dativo (a quién) y acusativo (a quién / qué):" },
+            { "table": { "head": ["", "Dativo (a mí, a ti…)", "Acusativo (me, te…)"], "rows": [["ja", "mi", "me"], ["ti", "ti", "te"], ["on", "mu", "ga"], ["ona", "joj", "je"], ["mi", "nam", "nas"], ["vi", "vam", "vas"], ["oni / one", "im", "ih"]] } },
+            { "examples": [ { "sr": "Sviđa **mi** se.", "es": "Me gusta." }, { "sr": "Kako **ti** je ime?", "es": "¿Cómo te llamas? (lit. ¿cómo es tu nombre?)" }, { "sr": "Volim **te**.", "es": "Te quiero." }, { "sr": "Uzimam **ga**.", "es": "Me lo quedo." } ] },
+            { "tip": "Las formas cortas, como sam o se, van en **segunda posición** de la frase." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "___ sam iz Španije, a ti?", "es": "Yo soy de España, ¿y tú?", "options": ["Ja", "Ti", "On"], "answer": "Ja" },
+        { "type": "fill", "text": "___ su iz Srbije.", "es": "Ellas son de Serbia.", "options": ["One", "Oni", "Ona"], "answer": "One" },
+        { "type": "fill", "text": "Sviđa ___ se Beograd.", "es": "Me gusta Belgrado.", "options": ["mi", "me", "ja"], "answer": "mi" },
+        { "type": "fill", "text": "Volim ___.", "es": "Te quiero.", "options": ["te", "ti", "tebi"], "answer": "te" },
+        { "type": "choice", "question": "¿Cómo se dice «Le gusta (a ella)»?", "options": ["Sviđa joj se.", "Sviđa mu se.", "Sviđa je se."], "optionsLang": "sr", "answer": 0, "explain": "A ella = joj (dativo). A él = mu." },
+        { "type": "choice", "question": "Hablas con tu profesor de forma educada. Usas…", "options": ["Vi", "ti", "oni"], "optionsLang": "sr", "answer": 0 }
+      ]
+    },
+    {
+      "id": "biti",
+      "group": "fundamentos",
+      "title": "El verbo biti (ser / estar)",
+      "summary": "Un solo verbo para «ser» y «estar», con formas cortas, largas y negativas.",
+      "sections": [
+        {
+          "title": "Presente de biti",
+          "blocks": [
+            { "table": { "head": ["", "Corta", "Larga (énfasis, preguntas)", "Negativa"], "rows": [["ja", "sam", "jesam", "nisam"], ["ti", "si", "jesi", "nisi"], ["on / ona / ono", "je", "jeste", "nije"], ["mi", "smo", "jesmo", "nismo"], ["vi", "ste", "jeste", "niste"], ["oni / one / ona", "su", "jesu", "nisu"]] } },
+            { "examples": [ { "sr": "Ja **sam** student.", "es": "Soy estudiante." }, { "sr": "Umorna **sam**.", "es": "Estoy cansada." }, { "sr": "On **nije** ovde.", "es": "Él no está aquí." }, { "sr": "**Jesi li** dobro? — **Jesam**.", "es": "¿Estás bien? —Sí (lo estoy)." } ] },
+            { "tip": "Las formas cortas no pueden empezar una frase: **Student sam** o **Ja sam student**, nunca «Sam student»." }
+          ]
+        },
+        {
+          "title": "Preguntas",
+          "blocks": [
+            { "examples": [ { "sr": "**Da li si** iz Srbije?", "es": "¿Eres de Serbia?" }, { "sr": "**Jesi li** iz Srbije?", "es": "¿Eres de Serbia?" }, { "sr": "**Da li je** ovo tvoj stan?", "es": "¿Es este tu piso?" } ] },
+            { "p": "Para responder «sí» con énfasis se usa la forma larga: **Jesam.** (Sí, lo soy). Para «no»: **Nisam.**" }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Mi ___ iz Meksika.", "es": "Somos de México.", "options": ["smo", "ste", "su"], "answer": "smo" },
+        { "type": "fill", "text": "Ona ___ ovde.", "es": "Ella no está aquí.", "options": ["nije", "nisam", "ne je"], "answer": "nije" },
+        { "type": "fill", "text": "Vi ___ studenti?", "es": "¿Sois estudiantes?", "options": ["ste", "smo", "si"], "answer": "ste" },
+        { "type": "choice", "question": "¿Qué frase es correcta?", "options": ["Umoran sam.", "Sam umoran.", "Umoran jesam sam."], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "—Jesi li Marko? —Sí, lo soy.", "options": ["Jesam.", "Sam.", "Je."], "optionsLang": "sr", "answer": 0, "explain": "Para responder sola, se usa la forma larga: jesam." },
+        { "type": "order", "es": "No somos de Serbia.", "answers": ["Mi nismo iz Srbije.", "Nismo iz Srbije."], "distractors": ["smo", "ne"] },
+        { "type": "fill", "text": "Oni ___ moji prijatelji.", "es": "Ellos son mis amigos.", "answer": "su", "question": "Escribe la forma de biti" }
+      ]
+    },
+    {
+      "id": "genero",
+      "group": "nombres",
+      "title": "El género de los sustantivos",
+      "summary": "Masculino, femenino y neutro: cómo reconocerlos por la terminación.",
+      "sections": [
+        {
+          "title": "Tres géneros",
+          "blocks": [
+            { "table": { "head": ["Género", "Terminación típica", "Ejemplos"], "rows": [["Masculino", "consonante", "grad, stan, brat, telefon"], ["Femenino", "-a", "žena, kuća, kafa, škola"], ["Neutro", "-o, -e", "selo, pivo, more, dete, ime"]] } },
+            { "p": "El género es importante porque de él dependen los adjetivos (**nov stan**, **nova kuća**, **novo selo**), los posesivos y las terminaciones de los casos." }
+          ]
+        },
+        {
+          "title": "Excepciones frecuentes",
+          "blocks": [
+            { "list": ["Masculinos en **-a** que designan hombres: **tata**, **deda**, **komšija**, **turista**.", "Masculinos en **-o** o **-e**: **auto**, **Marko**, **Đorđe**.", "Femeninos en consonante: **noć** (noche), **stvar** (cosa), **ljubav** (amor), **so** (sal), **reč** (palabra).", "Solo plural: **vrata** (puerta, neutro plural), **pantalone** (pantalones), **novine** (periódico)."] }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "choice", "question": "¿Qué género tiene «kuća»?", "options": ["femenino", "masculino", "neutro"], "answer": 0 },
+        { "type": "choice", "question": "¿Qué género tiene «selo»?", "options": ["neutro", "femenino", "masculino"], "answer": 0 },
+        { "type": "choice", "question": "¿Qué género tiene «telefon»?", "options": ["masculino", "neutro", "femenino"], "answer": 0 },
+        { "type": "choice", "question": "¿Qué género tiene «noć» (noche)?", "options": ["femenino", "masculino", "neutro"], "answer": 0, "explain": "Es una excepción: femenino terminado en consonante." },
+        { "type": "choice", "question": "¿Qué género tiene «deda» (abuelo)?", "options": ["masculino", "femenino", "neutro"], "answer": 0 },
+        { "type": "fill", "text": "Ovo je ___ stan.", "es": "Este es un piso nuevo.", "options": ["nov", "nova", "novo"], "answer": "nov" },
+        { "type": "fill", "text": "Ovo je ___ kuća.", "es": "Esta es una casa nueva.", "options": ["nova", "nov", "novo"], "answer": "nova" }
+      ]
+    },
+    {
+      "id": "plural",
+      "group": "nombres",
+      "title": "Sustantivos: el plural",
+      "summary": "Cómo se forma el plural en masculino, femenino y neutro.",
+      "sections": [
+        {
+          "title": "Formación del plural",
+          "blocks": [
+            { "table": { "head": ["Género", "Singular → Plural", "Ejemplos"], "rows": [["Masculino", "+ -i", "student → studenti, prozor → prozori"], ["Masculino (1 sílaba)", "+ -ovi / -evi", "grad → gradovi, sto → stolovi, ključ → ključevi"], ["Femenino", "-a → -e", "žena → žene, soba → sobe"], ["Neutro", "-o / -e → -a", "selo → sela, more → mora"]] } },
+            { "tip": "En masculino, k, g y h cambian delante de -i: **učenik → učenici**, **bubreg → bubrezi**. Algunos plurales son irregulares: **čovek → ljudi** (personas), **dete → deca** (niños), **brat → braća** (hermanos)." }
+          ]
+        },
+        {
+          "title": "Concordancia en plural",
+          "blocks": [
+            { "examples": [ { "sr": "Studenti **su** mlad**i**.", "es": "Los estudiantes son jóvenes." }, { "sr": "Sobe **su** velik**e**.", "es": "Las habitaciones son grandes." }, { "sr": "Sela **su** lep**a**.", "es": "Los pueblos son bonitos." } ] }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "choice", "question": "Plural de «student»:", "options": ["studenti", "studente", "studenta"], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "Plural de «grad»:", "options": ["gradovi", "gradi", "grade"], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "Plural de «žena»:", "options": ["žene", "ženi", "ženovi"], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "Plural de «selo»:", "options": ["sela", "sele", "seli"], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "Plural de «čovek» (persona, hombre):", "options": ["ljudi", "čoveki", "čoveci"], "optionsLang": "sr", "answer": 0 },
+        { "type": "fill", "text": "Sobe su ___.", "es": "Las habitaciones son grandes.", "options": ["velike", "veliki", "velika"], "answer": "velike" },
+        { "type": "write", "es": "las mujeres (plural de žena)", "answers": ["žene"] }
+      ]
+    },
+    {
+      "id": "adjetivos",
+      "group": "nombres",
+      "title": "Adjetivos",
+      "summary": "Concordancia en género y número, y la a que desaparece.",
+      "sections": [
+        {
+          "title": "Concordancia",
+          "blocks": [
+            { "table": { "head": ["", "Masculino", "Femenino", "Neutro"], "rows": [["Singular", "nov stan", "nov**a** kuća", "nov**o** selo"], ["Plural", "nov**i** stanovi", "nov**e** kuće", "nov**a** sela"]] } },
+            { "p": "Muchos adjetivos tienen en masculino una forma larga en **-i** que se usa delante del sustantivo, sobre todo cuando es algo concreto o conocido: **veliki grad**, **novi telefon**." }
+          ]
+        },
+        {
+          "title": "La a móvil",
+          "blocks": [
+            { "p": "Los adjetivos en **-an**, **-ak**, **-ar** pierden la **a** en las demás formas:" },
+            { "examples": [ { "sr": "pamet**a**n → pametna, pametno", "es": "listo" }, { "sr": "niz**a**k → niska, nisko", "es": "bajo" }, { "sr": "dob**a**r → dobra, dobro", "es": "bueno" } ] },
+            { "tip": "Algunos adjetivos de color o de origen extranjero no cambian nunca: **braon**, **roze**, **bež**." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Moja sestra je ___.", "es": "Mi hermana es lista.", "options": ["pametna", "pametan", "pametno"], "answer": "pametna" },
+        { "type": "fill", "text": "Ovo je ___ vino.", "es": "Este es un buen vino.", "options": ["dobro", "dobar", "dobra"], "answer": "dobro" },
+        { "type": "fill", "text": "Beograd je ___ grad.", "es": "Belgrado es una ciudad grande.", "options": ["veliki", "velika", "veliko"], "answer": "veliki" },
+        { "type": "fill", "text": "Cipele su ___.", "es": "Los zapatos son nuevos.", "options": ["nove", "novi", "nova"], "answer": "nove", "explain": "Cipele es femenino plural: nove." },
+        { "type": "write", "es": "una mujer baja (niska / nizak + žena)", "answers": ["niska žena"] },
+        { "type": "choice", "question": "¿Cuál es correcto?", "options": ["braon jakna", "braona jakna", "braonu jakna"], "optionsLang": "sr", "answer": 0, "explain": "Braon es invariable." }
+      ]
+    },
+    {
+      "id": "posesivos",
+      "group": "nombres",
+      "title": "Posesivos",
+      "summary": "Moj, tvoj, njegov, njen… concuerdan con lo poseído.",
+      "sections": [
+        {
+          "title": "Formas",
+          "blocks": [
+            { "table": { "head": ["", "m", "f", "n", "plural (m / f / n)"], "rows": [["mi", "moj", "moja", "moje", "moji / moje / moja"], ["tu", "tvoj", "tvoja", "tvoje", "tvoji / tvoje / tvoja"], ["su (de él)", "njegov", "njegova", "njegovo", "njegovi / njegove / njegova"], ["su (de ella)", "njen", "njena", "njeno", "njeni / njene / njena"], ["nuestro", "naš", "naša", "naše", "naši / naše / naša"], ["vuestro, su (de usted)", "vaš", "vaša", "vaše", "vaši / vaše / vaša"], ["su (de ellos)", "njihov", "njihova", "njihovo", "njihovi / njihove / njihova"]] } },
+            { "examples": [ { "sr": "**Moja** kuća je mala.", "es": "Mi casa es pequeña." }, { "sr": "**Njegova** sestra je lekarka.", "es": "Su hermana (de él) es médica." }, { "sr": "**Njen** brat je visok.", "es": "Su hermano (de ella) es alto." } ] }
+          ]
+        },
+        {
+          "title": "Svoj",
+          "blocks": [
+            { "p": "Cuando el poseedor es el sujeto de la misma frase, se usa **svoj** (svoja, svoje) para todas las personas: **Marko voli svoju sestru** (Marko quiere a su propia hermana). Con «njegovu» se entendería la hermana de otro. Lo practicarás más en A2." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "___ ime je Ana.", "es": "Mi nombre es Ana.", "options": ["Moje", "Moj", "Moja"], "answer": "Moje", "explain": "Ime es neutro: moje ime." },
+        { "type": "fill", "text": "Ovo je ___ stan.", "es": "Este es nuestro piso.", "options": ["naš", "naša", "naše"], "answer": "naš" },
+        { "type": "fill", "text": "Kako se zove ___ majka?", "es": "¿Cómo se llama tu madre?", "options": ["tvoja", "tvoj", "tvoje"], "answer": "tvoja" },
+        { "type": "fill", "text": "Ovo su ___ prijatelji.", "es": "Estos son mis amigos.", "options": ["moji", "moja", "moj"], "answer": "moji" },
+        { "type": "choice", "question": "Hablas del coche de Jelena: «su coche»…", "options": ["njen auto", "njegov auto", "njena auto"], "optionsLang": "sr", "answer": 0, "explain": "De ella → njen; auto es masculino." }
+      ]
+    },
+    {
+      "id": "demostrativos",
+      "group": "nombres",
+      "title": "Demostrativos",
+      "summary": "Ovaj, taj, onaj: este, ese, aquel.",
+      "sections": [
+        {
+          "title": "Formas",
+          "blocks": [
+            { "table": { "head": ["", "m", "f", "n", "plural (m / f / n)"], "rows": [["este", "ovaj", "ova", "ovo", "ovi / ove / ova"], ["ese", "taj", "ta", "to", "ti / te / ta"], ["aquel", "onaj", "ona", "ono", "oni / one / ona"]] } },
+            { "examples": [ { "sr": "**Ovaj** hleb je svež.", "es": "Este pan es fresco." }, { "sr": "**Ta** jakna je skupa.", "es": "Esa chaqueta es cara." }, { "sr": "**Ovo** je moja porodica.", "es": "Esta es mi familia." } ] },
+            { "tip": "**Ovo je…** / **To je…** sirven para presentar cualquier cosa o persona, sin importar el género: Ovo je Marko. To je moja sestra." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "___ majica je lepa.", "es": "Esta camiseta es bonita.", "options": ["Ova", "Ovaj", "Ovo"], "answer": "Ova" },
+        { "type": "fill", "text": "___ hotel je skup.", "es": "Ese hotel es caro.", "options": ["Taj", "Ta", "To"], "answer": "Taj" },
+        { "type": "fill", "text": "___ je moj brat.", "es": "Este es mi hermano.", "options": ["Ovo", "Ovaj", "Ova"], "answer": "Ovo", "explain": "Para presentar se usa ovo je / to je." },
+        { "type": "fill", "text": "Koliko koštaju ___ cipele?", "es": "¿Cuánto cuestan estos zapatos?", "options": ["ove", "ovi", "ova"], "answer": "ove" }
+      ]
+    },
+    {
+      "id": "casos",
+      "group": "casos",
+      "title": "Los siete casos: visión general",
+      "summary": "Qué es un caso, para qué sirve cada uno y cómo reconocerlos.",
+      "sections": [
+        {
+          "title": "¿Qué es un caso?",
+          "blocks": [
+            { "p": "En español, la función de una palabra se marca con preposiciones y con el orden («veo **a** Marko», «el libro **de** Marko»). En serbio, además, **cambia la terminación** del sustantivo. Cada forma se llama **caso**. Hay siete." },
+            { "table": { "head": ["Caso", "Pregunta", "Uso principal", "Ejemplo"], "rows": [["Nominativo", "ko? šta?", "sujeto", "**Marko** radi."], ["Genitivo", "koga? čega?", "de, origen, cantidad, ausencia", "iz **Srbije**, litar **mleka**"], ["Dativo", "kome? čemu?", "a quién (complemento indirecto)", "Pišem **sestri**."], ["Acusativo", "koga? šta?", "complemento directo, dirección", "Volim **kafu**. Idem u **grad**."], ["Vocativo", "—", "llamar a alguien", "**Petre**!"], ["Instrumental", "s kim? čime?", "compañía, medio", "sa **bratom**, **autobusom**"], ["Locativo", "gde? o kome?", "lugar, tema", "u **gradu**, o **filmu**"]] } }
+          ]
+        },
+        {
+          "title": "Cómo estudiarlos",
+          "blocks": [
+            { "list": ["Aprende primero el **acusativo** (complemento directo) y el **locativo** (dónde): son los más frecuentes.", "Asocia cada **preposición** a su caso: iz → genitivo, sa → instrumental, u (dónde) → locativo.", "Memoriza **frases completas** útiles: iz Španije, u Beogradu, sa prijateljem, šolja kafe."] },
+            { "tip": "Consulta la tabla completa de terminaciones en el tema **Declinaciones**." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "choice", "question": "¿Qué caso se usa para el complemento directo (Volim kafu)?", "options": ["acusativo", "dativo", "locativo"], "answer": 0 },
+        { "type": "choice", "question": "¿Qué caso responde a «¿dónde?» (u gradu)?", "options": ["locativo", "acusativo", "genitivo"], "answer": 0 },
+        { "type": "choice", "question": "¿Qué caso va con «sa» (con)?", "options": ["instrumental", "genitivo", "dativo"], "answer": 0 },
+        { "type": "choice", "question": "¿Qué caso va con «iz» (de, origen)?", "options": ["genitivo", "locativo", "nominativo"], "answer": 0 },
+        { "type": "choice", "question": "¿Qué caso se usa para llamar a alguien (Gospodine!)?", "options": ["vocativo", "nominativo", "dativo"], "answer": 0 },
+        { "type": "choice", "question": "¿Qué caso indica a quién se da algo (Dajem poklon sestri)?", "options": ["dativo", "acusativo", "instrumental"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "nominativo",
+      "group": "casos",
+      "title": "Nominativo",
+      "summary": "El caso del sujeto y la forma del diccionario.",
+      "sections": [
+        {
+          "title": "Usos",
+          "blocks": [
+            { "p": "El **nominativo** es la forma básica de la palabra, la que aparece en el diccionario. Se usa para el **sujeto** y para lo que va después de **biti** (ser)." },
+            { "examples": [ { "sr": "**Ana** živi u Beogradu.", "es": "Ana vive en Belgrado." }, { "sr": "**Kafa** je vruća.", "es": "El café está caliente." }, { "sr": "Marko je **student**.", "es": "Marko es estudiante." }, { "sr": "Sviđa mi se **ovaj grad**.", "es": "Me gusta esta ciudad. (lo que gusta es el sujeto)" } ] }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "choice", "question": "¿Cuál es el sujeto en «Kafa je vruća»?", "text": "Kafa je vruća.", "textLang": "sr", "options": ["kafa", "je", "vruća"], "optionsLang": "sr", "answer": 0 },
+        { "type": "fill", "text": "Sviđa mi se ___.", "es": "Me gusta la música.", "options": ["muzika", "muziku", "muzikom"], "answer": "muzika", "explain": "Con sviđati se, lo que gusta es el sujeto: nominativo." },
+        { "type": "fill", "text": "Moja ___ je lekarka.", "es": "Mi hermana es médica.", "options": ["sestra", "sestru", "sestri"], "answer": "sestra" }
+      ]
+    },
+    {
+      "id": "genitivo",
+      "group": "casos",
+      "title": "Genitivo",
+      "summary": "De, desde, sin, cantidad y «no hay». El caso más usado tras el acusativo.",
+      "sections": [
+        {
+          "title": "Terminaciones (singular)",
+          "blocks": [
+            { "table": { "head": ["", "Nominativo", "Genitivo"], "rows": [["Masculino", "grad, brat", "grad**a**, brat**a**"], ["Femenino", "kafa, Srbija", "kaf**e**, Srbij**e**"], ["Neutro", "mleko, more", "mlek**a**, mor**a**"]] } }
+          ]
+        },
+        {
+          "title": "Usos principales",
+          "blocks": [
+            { "examples": [ { "sr": "Ja sam iz **Srbije**.", "es": "Soy de Serbia. (origen: iz, od)" }, { "sr": "Idem do **centra**.", "es": "Voy hasta el centro. (do)" }, { "sr": "Kafa bez **šećera**.", "es": "Café sin azúcar. (bez)" }, { "sr": "Večeras sam kod **Marka**.", "es": "Esta noche estoy en casa de Marko. (kod)" }, { "sr": "šolja **kafe**, litar **mleka**", "es": "una taza de café, un litro de leche (cantidad)" }, { "sr": "Nema **vode**.", "es": "No hay agua. (nema)" }, { "sr": "centar **grada**", "es": "el centro de la ciudad (pertenencia)" } ] },
+            { "tip": "Preposiciones con genitivo: **iz, od, do, bez, kod, pored, blizu, ispred, iza, preko puta, posle, pre, između**." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Ja sam iz ___.", "es": "Soy de Argentina.", "options": ["Argentine", "Argentina", "Argentini"], "answer": "Argentine" },
+        { "type": "fill", "text": "Pijem čaj bez ___.", "es": "Tomo el té sin azúcar.", "options": ["šećera", "šećer", "šećerom"], "answer": "šećera" },
+        { "type": "fill", "text": "Šolja ___, molim.", "es": "Una taza de café, por favor.", "options": ["kafe", "kafu", "kafa"], "answer": "kafe" },
+        { "type": "fill", "text": "Kako da stignem do ___?", "es": "¿Cómo llego al centro?", "options": ["centra", "centar", "centru"], "answer": "centra" },
+        { "type": "fill", "text": "Nema ___.", "es": "No hay leche.", "options": ["mleka", "mleko", "mleku"], "answer": "mleka" },
+        { "type": "write", "es": "de Serbia (iz + Srbija)", "answers": ["iz Srbije"] }
+      ]
+    },
+    {
+      "id": "dativo",
+      "group": "casos",
+      "title": "Dativo",
+      "summary": "A quién: dar, decir, escribir… y expresiones como «me gusta» o «tengo frío».",
+      "sections": [
+        {
+          "title": "Terminaciones (singular)",
+          "blocks": [
+            { "table": { "head": ["", "Nominativo", "Dativo"], "rows": [["Masculino", "brat, prijatelj", "brat**u**, prijatelj**u**"], ["Femenino", "sestra, baka", "sestr**i**, bak**i**"], ["Neutro", "dete", "detet**u**"]] } },
+            { "tip": "Igual que en el locativo, en femenino **k → c**, **g → z**: **Amerika → Americi**, **knjiga → knjizi**. Pero en nombres de personas cariñosos no suele cambiar: **baka → baki**, **seka → seki**." }
+          ]
+        },
+        {
+          "title": "Usos",
+          "blocks": [
+            { "examples": [ { "sr": "Dajem poklon **sestri**.", "es": "Le doy un regalo a mi hermana." }, { "sr": "Pišem poruku **prijatelju**.", "es": "Le escribo un mensaje a un amigo." }, { "sr": "Idem **ka centru**.", "es": "Voy hacia el centro. (ka, prema)" }, { "sr": "Hladno **mi** je.", "es": "Tengo frío. (lit. me es frío)" }, { "sr": "Sviđa **mu** se Beograd.", "es": "A él le gusta Belgrado." } ] }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Dajem poklon ___.", "es": "Le doy un regalo a mi hermano.", "options": ["bratu", "brata", "brat"], "answer": "bratu" },
+        { "type": "fill", "text": "Pišem razglednicu ___.", "es": "Le escribo una postal a mi hermana.", "options": ["sestri", "sestru", "sestre"], "answer": "sestri" },
+        { "type": "fill", "text": "Hladno ___ je.", "es": "Tengo frío.", "options": ["mi", "me", "ja"], "answer": "mi" },
+        { "type": "fill", "text": "Sviđa ___ se ovaj film.", "es": "A ella le gusta esta película.", "options": ["joj", "mu", "je"], "answer": "joj" },
+        { "type": "choice", "question": "¿Qué significa «Kako ti je ime?»?", "text": "Kako ti je ime?", "textLang": "sr", "options": ["¿Cómo te llamas?", "¿Cómo estás?", "¿Dónde vives?"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "acusativo",
+      "group": "casos",
+      "title": "Acusativo",
+      "summary": "Complemento directo, dirección (u / na + adónde) y expresiones de tiempo.",
+      "sections": [
+        {
+          "title": "Terminaciones (singular)",
+          "blocks": [
+            { "table": { "head": ["", "Nominativo", "Acusativo"], "rows": [["Femenino", "kafa, kuća", "kaf**u**, kuć**u**"], ["Masculino (cosa)", "čaj, grad", "čaj, grad (igual)"], ["Masculino (persona, animal)", "brat, pas", "brat**a**, ps**a**"], ["Neutro", "pivo, more", "pivo, more (igual)"]] } },
+            { "tip": "Los femeninos terminados en consonante no cambian, pero sí su adjetivo: laka noć → **Laku noć!** (esta expresión está en acusativo)." }
+          ]
+        },
+        {
+          "title": "Usos",
+          "blocks": [
+            { "examples": [ { "sr": "Pijem **kafu**.", "es": "Bebo café. (complemento directo)" }, { "sr": "Vidim **Marka**.", "es": "Veo a Marko." }, { "sr": "Idem u **školu** / na **pijacu**.", "es": "Voy a la escuela / al mercado. (dirección)" }, { "sr": "u **subotu**, u **ponedeljak**", "es": "el sábado, el lunes (días)" }, { "sr": "Soba za dve **noći**.", "es": "Habitación para dos noches. (za)" } ] }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Jedem ___.", "es": "Como una manzana.", "options": ["jabuku", "jabuka", "jabuci"], "answer": "jabuku" },
+        { "type": "fill", "text": "Čekam ___.", "es": "Espero a mi hermano.", "options": ["brata", "brat", "bratu"], "answer": "brata" },
+        { "type": "fill", "text": "Idem na ___.", "es": "Voy al mercado.", "options": ["pijacu", "pijaci", "pijaca"], "answer": "pijacu" },
+        { "type": "fill", "text": "Vidimo se u ___.", "es": "Nos vemos el sábado.", "options": ["subotu", "suboti", "subota"], "answer": "subotu" },
+        { "type": "fill", "text": "Pijem ___.", "es": "Bebo té.", "options": ["čaj", "čaja", "čaju"], "answer": "čaj" },
+        { "type": "write", "es": "Bebo agua.", "answers": ["Pijem vodu.", "Ja pijem vodu."] }
+      ]
+    },
+    {
+      "id": "vocativo",
+      "group": "casos",
+      "title": "Vocativo",
+      "summary": "La forma que se usa al dirigirse a alguien.",
+      "sections": [
+        {
+          "title": "Formas",
+          "blocks": [
+            { "table": { "head": ["", "Nominativo", "Vocativo"], "rows": [["Masculino", "gospodin, Petar, brat", "gospodin**e**, Petr**e**, brat**e**"], ["Masc. (terminación suave)", "prijatelj, muž", "prijatelj**u**, muž**u**"], ["Femenino", "gospođa, sestra", "gospođ**o**, sestr**o**"], ["Femenino en -ica", "Milica, učiteljica", "Milic**e**, učiteljic**e**"], ["Neutro", "dete", "dete (igual)"]] } },
+            { "tip": "Muchos nombres propios no cambian: **Marko!**, **Ana!**, **Jelena!**. Al principio, céntrate en los títulos: **Dobar dan, gospodine / gospođo!**" }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Izvinite, ___!", "es": "¡Disculpe, señora!", "options": ["gospođo", "gospođa", "gospođu"], "answer": "gospođo" },
+        { "type": "fill", "text": "Hvala, ___!", "es": "¡Gracias, amigo!", "options": ["prijatelju", "prijatelj", "prijatelja"], "answer": "prijatelju" },
+        { "type": "fill", "text": "Zdravo, ___!", "es": "¡Hola, Petar!", "options": ["Petre", "Petar", "Petra"], "answer": "Petre" },
+        { "type": "fill", "text": "Dobro jutro, ___!", "es": "¡Buenos días, Milica!", "options": ["Milice", "Milica", "Milicu"], "answer": "Milice" }
+      ]
+    },
+    {
+      "id": "instrumental",
+      "group": "casos",
+      "title": "Instrumental",
+      "summary": "Con quién y con qué: sa prijateljem, autobusom, karticom.",
+      "sections": [
+        {
+          "title": "Terminaciones",
+          "blocks": [
+            { "table": { "head": ["", "Nominativo", "Instrumental"], "rows": [["Masculino", "brat, autobus", "brat**om**, autobus**om**"], ["Masc. / neutro (terminación suave)", "prijatelj, more", "prijatelj**em**, mor**em**"], ["Femenino", "sestra, kartica", "sestr**om**, kartic**om**"], ["Neutro", "pivo", "piv**om**"], ["Plural (todos)", "prijatelji, sestre", "prijatelj**ima**, sestr**ama**"]] } },
+            { "tip": "Tras consonantes «suaves» (j, lj, nj, č, ć, š, ž, đ, dž, c) la terminación es **-em**: muž**em**, tramvaj**em**, kauč**em**." }
+          ]
+        },
+        {
+          "title": "Usos",
+          "blocks": [
+            { "examples": [ { "sr": "Idem u bioskop **sa sestrom**.", "es": "Voy al cine con mi hermana. (compañía: sa)" }, { "sr": "Kafa **sa mlekom**.", "es": "Café con leche." }, { "sr": "Putujem **vozom**.", "es": "Viajo en tren. (medio)" }, { "sr": "Plaćam **karticom**.", "es": "Pago con tarjeta. (instrumento)" }, { "sr": "Bavim se **sportom**.", "es": "Hago deporte. (baviti se)" }, { "sr": "Mačka je **pod stolom**.", "es": "El gato está debajo de la mesa. (pod)" } ] }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Idem u park sa ___.", "es": "Voy al parque con mi hermano.", "options": ["bratom", "brata", "bratu"], "answer": "bratom" },
+        { "type": "fill", "text": "Plaćam ___.", "es": "Pago en efectivo.", "options": ["gotovinom", "gotovinu", "gotovina"], "answer": "gotovinom" },
+        { "type": "fill", "text": "Idem na posao ___.", "es": "Voy al trabajo en tranvía.", "options": ["tramvajem", "tramvajom", "tramvaj"], "answer": "tramvajem", "explain": "Después de j la terminación es -em." },
+        { "type": "fill", "text": "Ona se bavi ___.", "es": "Ella se dedica a la música.", "options": ["muzikom", "muziku", "muzika"], "answer": "muzikom" },
+        { "type": "write", "es": "café con leche (kafa sa…)", "answers": ["kafa sa mlekom"] }
+      ]
+    },
+    {
+      "id": "locativo",
+      "group": "casos",
+      "title": "Locativo",
+      "summary": "Dónde está algo (u, na) y de qué se habla (o).",
+      "sections": [
+        {
+          "title": "Terminaciones (singular)",
+          "blocks": [
+            { "table": { "head": ["", "Nominativo", "Locativo"], "rows": [["Masculino", "grad, Beograd", "u grad**u**, u Beograd**u**"], ["Neutro", "selo, more", "u sel**u**, na mor**u**"], ["Femenino", "kuća, Srbija", "u kuć**i**, u Srbij**i**"], ["Femenino con k, g", "banka, knjiga", "u ban**ci**, u knji**zi**"]] } },
+            { "p": "El locativo **siempre lleva preposición**: u, na, o, po, pri." }
+          ]
+        },
+        {
+          "title": "Usos",
+          "blocks": [
+            { "examples": [ { "sr": "Živim **u Beogradu**.", "es": "Vivo en Belgrado." }, { "sr": "Knjiga je **na stolu**.", "es": "El libro está en la mesa." }, { "sr": "Pričamo **o filmu**.", "es": "Hablamos de la película. (o = sobre, acerca de)" }, { "sr": "Šetam **po gradu**.", "es": "Paseo por la ciudad. (po)" } ] },
+            { "tip": "Recuerda: **dónde** → locativo (u školi); **adónde** → acusativo (u školu)." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Živim u ___.", "es": "Vivo en España.", "options": ["Španiji", "Španiju", "Španije"], "answer": "Španiji" },
+        { "type": "fill", "text": "Mleko je u ___.", "es": "La leche está en la nevera.", "options": ["frižideru", "frižider", "frižidera"], "answer": "frižideru" },
+        { "type": "fill", "text": "Pričamo o ___.", "es": "Hablamos de la película.", "options": ["filmu", "film", "filmom"], "answer": "filmu" },
+        { "type": "fill", "text": "Radim u ___.", "es": "Trabajo en un banco.", "options": ["banci", "banki", "banku"], "answer": "banci" },
+        { "type": "choice", "question": "¿Cuál es correcto? «Estoy en la escuela»", "options": ["Ja sam u školi.", "Ja sam u školu.", "Ja sam u škola."], "optionsLang": "sr", "answer": 0 },
+        { "type": "write", "es": "en Novi Sad (u + Novi Sad)", "answers": ["u Novom Sadu"], "hint": "El adjetivo también cambia: novi → novom." }
+      ]
+    },
+    {
+      "id": "declinaciones",
+      "group": "casos",
+      "title": "Declinaciones: tablas completas",
+      "summary": "Las terminaciones de los siete casos en singular y plural.",
+      "sections": [
+        {
+          "title": "Singular",
+          "blocks": [
+            { "table": { "head": ["Caso", "grad (m, cosa)", "brat (m, persona)", "žena (f)", "selo (n)"], "rows": [["Nominativo", "grad", "brat", "žena", "selo"], ["Genitivo", "grad**a**", "brat**a**", "žen**e**", "sel**a**"], ["Dativo", "grad**u**", "brat**u**", "žen**i**", "sel**u**"], ["Acusativo", "grad", "brat**a**", "žen**u**", "selo"], ["Vocativo", "grad**e**", "brat**e**", "žen**o**", "selo"], ["Instrumental", "grad**om**", "brat**om**", "žen**om**", "sel**om**"], ["Locativo", "grad**u**", "brat**u**", "žen**i**", "sel**u**"]] } }
+          ]
+        },
+        {
+          "title": "Plural",
+          "blocks": [
+            { "table": { "head": ["Caso", "gradovi (m)", "žene (f)", "sela (n)"], "rows": [["Nominativo", "gradovi", "žene", "sela"], ["Genitivo", "gradov**a**", "žen**a**", "sel**a**"], ["Dativo", "gradov**ima**", "žen**ama**", "sel**ima**"], ["Acusativo", "gradov**e**", "žen**e**", "sel**a**"], ["Vocativo", "gradovi", "žene", "sela"], ["Instrumental", "gradov**ima**", "žen**ama**", "sel**ima**"], ["Locativo", "gradov**ima**", "žen**ama**", "sel**ima**"]] } },
+            { "tip": "Fíjate en los patrones: dativo y locativo singular son iguales; en plural, dativo, instrumental y locativo comparten la misma forma (-ima / -ama)." }
+          ]
+        },
+        {
+          "title": "Adjetivos en los casos más usados",
+          "blocks": [
+            { "table": { "head": ["Caso", "Masculino / neutro", "Femenino"], "rows": [["Nominativo", "novi grad / novo selo", "nova kuća"], ["Genitivo", "nov**og** grada", "nov**e** kuće"], ["Acusativo", "novi grad (cosa) / nov**og** brata (persona)", "nov**u** kuću"], ["Instrumental", "nov**im** gradom", "nov**om** kućom"], ["Locativo", "u nov**om** gradu", "u nov**oj** kući"]] } }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Idem sa ___.", "es": "Voy con mi mujer.", "options": ["ženom", "ženu", "žene"], "answer": "ženom" },
+        { "type": "fill", "text": "Ovo je kuća moje ___.", "es": "Esta es la casa de mi mujer.", "options": ["žene", "ženi", "ženu"], "answer": "žene" },
+        { "type": "fill", "text": "Živim u ___ gradu.", "es": "Vivo en una ciudad nueva.", "options": ["novom", "novoj", "novi"], "answer": "novom" },
+        { "type": "fill", "text": "Ona živi u ___ kući.", "es": "Ella vive en una casa nueva.", "options": ["novoj", "novom", "novu"], "answer": "novoj" },
+        { "type": "choice", "question": "Genitivo plural de «grad» (p. ej. pet ___):", "options": ["gradova", "gradovi", "grada"], "optionsLang": "sr", "answer": 0 }
+      ]
+    },
+    {
+      "id": "preposiciones",
+      "group": "casos",
+      "title": "Preposiciones",
+      "summary": "Cada preposición exige un caso. Aquí tienes las más frecuentes.",
+      "sections": [
+        {
+          "title": "Preposiciones por caso",
+          "blocks": [
+            { "table": { "head": ["Caso", "Preposiciones", "Ejemplo"], "rows": [["Genitivo", "iz, od, do, bez, kod, pored, blizu, ispred, iza, preko puta, posle, pre, između", "pored **banke**, posle **posla**"], ["Dativo", "ka, prema (hacia)", "ka **centru**"], ["Acusativo", "u, na (adónde), za (para), kroz (a través)", "u **grad**, za **tebe**"], ["Instrumental", "sa (con), pod (debajo), nad (encima)", "sa **sestrom**, pod **stolom**"], ["Locativo", "u, na (dónde), o (sobre), po (por)", "u **gradu**, o **filmu**"]] } },
+            { "tip": "**u** y **na** van con locativo si indican dónde y con acusativo si indican adónde: **u parku** (estoy) / **u park** (voy)." }
+          ]
+        },
+        {
+          "title": "Ejemplos útiles",
+          "blocks": [
+            { "examples": [ { "sr": "Hotel je **preko puta** stanice.", "es": "El hotel está enfrente de la estación." }, { "sr": "Radim **od** devet **do** pet.", "es": "Trabajo de nueve a cinco." }, { "sr": "Vidimo se **posle** časa.", "es": "Nos vemos después de clase." }, { "sr": "Poklon je **za** tebe.", "es": "El regalo es para ti." }, { "sr": "Mačka je **pod** krevetom.", "es": "El gato está debajo de la cama." } ] }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Apoteka je pored ___.", "es": "La farmacia está al lado del banco.", "options": ["banke", "banci", "banku"], "answer": "banke" },
+        { "type": "fill", "text": "Poklon je za ___.", "es": "El regalo es para mi madre.", "options": ["mamu", "mami", "mama"], "answer": "mamu" },
+        { "type": "fill", "text": "Mačka je pod ___.", "es": "El gato está debajo de la cama.", "options": ["krevetom", "krevet", "kreveta"], "answer": "krevetom" },
+        { "type": "fill", "text": "Vidimo se posle ___.", "es": "Nos vemos después del trabajo.", "options": ["posla", "posao", "poslu"], "answer": "posla" },
+        { "type": "choice", "question": "¿Qué caso va con «o» (sobre, acerca de)?", "options": ["locativo", "acusativo", "genitivo"], "answer": 0 },
+        { "type": "order", "es": "El hotel está enfrente de la estación.", "answers": ["Hotel je preko puta stanice."], "distractors": ["stanica", "na"] }
+      ]
+    },
+    {
+      "id": "verbos",
+      "group": "verbos",
+      "title": "Verbos y conjugaciones",
+      "summary": "El infinitivo, los tres grupos del presente y los verbos irregulares más útiles.",
+      "sections": [
+        {
+          "title": "El infinitivo",
+          "blocks": [
+            { "p": "Casi todos los infinitivos terminan en **-ti** (raditi, čitati, živeti, piti) y unos pocos en **-ći** (ići, moći, doći). Del infinitivo se forman el futuro y el pasado." },
+            { "p": "Para el **presente**, el infinitivo no siempre basta: lo práctico es aprender cada verbo con su forma de **ja** (yo): čitati → čit**am**, govoriti → govor**im**, pisati → piš**em**." }
+          ]
+        },
+        {
+          "title": "Los tres grupos del presente",
+          "blocks": [
+            { "table": { "head": ["", "-am: čitati", "-im: raditi", "-em: piti"], "rows": [["ja", "čitam", "radim", "pijem"], ["ti", "čitaš", "radiš", "piješ"], ["on / ona", "čita", "radi", "pije"], ["mi", "čitamo", "radimo", "pijemo"], ["vi", "čitate", "radite", "pijete"], ["oni", "čitaju", "rade", "piju"]] } },
+            { "tip": "Las terminaciones de ti, mi y vi son siempre **-š**, **-mo**, **-te**. La forma de oni es la que más varía: -aju, -e, -u." }
+          ]
+        },
+        {
+          "title": "Irregulares imprescindibles",
+          "blocks": [
+            { "table": { "head": ["Infinitivo", "ja", "ti", "on", "mi", "vi", "oni"], "rows": [["biti (ser)", "sam", "si", "je", "smo", "ste", "su"], ["hteti (querer)", "hoću", "hoćeš", "hoće", "hoćemo", "hoćete", "hoće"], ["moći (poder)", "mogu", "možeš", "može", "možemo", "možete", "mogu"], ["ići (ir)", "idem", "ideš", "ide", "idemo", "idete", "idu"], ["jesti (comer)", "jedem", "jedeš", "jede", "jedemo", "jedete", "jedu"], ["pisati (escribir)", "pišem", "pišeš", "piše", "pišemo", "pišete", "pišu"]] } }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Oni ___ knjigu.", "es": "Ellos leen un libro.", "options": ["čitaju", "čitamo", "čita"], "answer": "čitaju" },
+        { "type": "fill", "text": "Ja ___ pismo.", "es": "Escribo una carta.", "options": ["pišem", "pisam", "piše"], "answer": "pišem" },
+        { "type": "fill", "text": "Da li ___ da dođeš?", "es": "¿Puedes venir?", "options": ["možeš", "mogu", "može"], "answer": "možeš" },
+        { "type": "fill", "text": "Mi ___ u grad.", "es": "Vamos a la ciudad.", "options": ["idemo", "idu", "ideš"], "answer": "idemo" },
+        { "type": "fill", "text": "Šta ___? (ti, jesti)", "es": "¿Qué comes?", "options": ["jedeš", "jedem", "jedu"], "answer": "jedeš" },
+        { "type": "write", "es": "ellos quieren (hteti)", "answers": ["oni hoće", "hoće"] }
+      ]
+    },
+    {
+      "id": "presente",
+      "group": "verbos",
+      "title": "El presente",
+      "summary": "Cómo conjugar en presente y los verbos en -ovati (putujem, kupujem).",
+      "sections": [
+        {
+          "title": "Usos del presente",
+          "blocks": [
+            { "p": "El presente serbio equivale al presente español y también a «estar + gerundio»: **Čitam** = leo / estoy leyendo. Se usa con verbos **imperfectivos**." },
+            { "examples": [ { "sr": "Sada **učim** srpski.", "es": "Ahora estoy estudiando serbio." }, { "sr": "Svaki dan **radim**.", "es": "Trabajo todos los días." } ] }
+          ]
+        },
+        {
+          "title": "Verbos en -ovati / -ivati",
+          "blocks": [
+            { "table": { "head": ["", "putovati (viajar)", "kupovati (comprar)"], "rows": [["ja", "put**ujem**", "kup**ujem**"], ["ti", "put**uješ**", "kup**uješ**"], ["on / ona", "put**uje**", "kup**uje**"], ["mi", "put**ujemo**", "kup**ujemo**"], ["vi", "put**ujete**", "kup**ujete**"], ["oni", "put**uju**", "kup**uju**"]] } },
+            { "tip": "Lo mismo con doručkovati → doručkujem, stanovati → stanujem, rezervisati → rezervišem." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Ja često ___.", "es": "Viajo a menudo.", "options": ["putujem", "putovam", "putuje"], "answer": "putujem" },
+        { "type": "fill", "text": "Gde ___ hleb?", "es": "¿Dónde compras el pan?", "options": ["kupuješ", "kupovaš", "kupujem"], "answer": "kupuješ" },
+        { "type": "fill", "text": "Mi ___ srpski.", "es": "Hablamos serbio.", "options": ["govorimo", "govorite", "govore"], "answer": "govorimo" },
+        { "type": "fill", "text": "Oni ___ u Nišu.", "es": "Ellos viven en Niš.", "options": ["žive", "živu", "živiju"], "answer": "žive" },
+        { "type": "write", "es": "desayunamos (doručkovati)", "answers": ["doručkujemo"] }
+      ]
+    },
+    {
+      "id": "negacion-preguntas",
+      "group": "verbos",
+      "title": "Negación y preguntas",
+      "summary": "Ne + verbo, las negaciones especiales y cómo hacer preguntas.",
+      "sections": [
+        {
+          "title": "Negación",
+          "blocks": [
+            { "p": "Se pone **ne** delante del verbo, separado: **ne radim**, **ne razumem**. Tres verbos tienen negación propia, escrita junta:" },
+            { "table": { "head": ["Verbo", "Afirmativo", "Negativo"], "rows": [["biti", "sam, si, je…", "**nisam, nisi, nije…**"], ["imati", "imam, imaš, ima…", "**nemam, nemaš, nema…**"], ["hteti", "hoću, hoćeš, hoće…", "**neću, nećeš, neće…**"]] } },
+            { "tip": "Doble negación obligatoria: **Nikad ne pijem.** **Niko ne zna.** **Ništa ne razumem.**" }
+          ]
+        },
+        {
+          "title": "Preguntas de sí o no",
+          "blocks": [
+            { "examples": [ { "sr": "**Da li** govoriš srpski?", "es": "¿Hablas serbio? (da li + verbo)" }, { "sr": "Govoriš **li** srpski?", "es": "¿Hablas serbio? (verbo + li)" }, { "sr": "**Je li** ovo tvoje?", "es": "¿Esto es tuyo? (coloquial)" } ] },
+            { "p": "Palabras interrogativas: **ko** (quién), **šta** (qué), **gde** (dónde), **kuda** (adónde), **kada** (cuándo), **kako** (cómo), **zašto** (por qué), **koliko** (cuánto), **koji** (cuál)." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Ja ___ vremena.", "es": "No tengo tiempo.", "options": ["nemam", "ne imam", "nisam"], "answer": "nemam" },
+        { "type": "fill", "text": "On ___ ovde.", "es": "Él no está aquí.", "options": ["nije", "ne je", "nema"], "answer": "nije" },
+        { "type": "fill", "text": "Ja ___ da idem.", "es": "No quiero ir.", "options": ["neću", "ne hoću", "nisam"], "answer": "neću" },
+        { "type": "fill", "text": "___ živiš?", "es": "¿Dónde vives?", "options": ["Gde", "Kada", "Ko"], "answer": "Gde" },
+        { "type": "fill", "text": "___ učiš srpski?", "es": "¿Por qué estudias serbio?", "options": ["Zašto", "Kako", "Koliko"], "answer": "Zašto" },
+        { "type": "order", "es": "¿Hablas inglés?", "answers": ["Da li govoriš engleski?", "Govoriš li engleski?"], "distractors": ["ne"] }
+      ]
+    },
+    {
+      "id": "reflexivos",
+      "group": "verbos",
+      "title": "Verbos con se",
+      "summary": "Verbos reflexivos y pronominales: zvati se, tuširati se, sviđati se…",
+      "sections": [
+        {
+          "title": "Se no cambia",
+          "blocks": [
+            { "p": "En español decimos «me, te, se, nos, os, se»; en serbio basta **se** para todas las personas:" },
+            { "examples": [ { "sr": "Ja **se** zovem Ana. Ti **se** zoveš Marko.", "es": "Yo me llamo Ana. Tú te llamas Marko." }, { "sr": "Mi **se** vidimo sutra.", "es": "Nosotros nos vemos mañana." } ] },
+            { "list": ["Algunos verbos frecuentes con se: **zvati se** (llamarse), **buditi se** (despertarse), **tuširati se** (ducharse), **oblačiti se** (vestirse), **odmarati se** (descansar), **baviti se** (dedicarse a), **sviđati se** (gustar), **nalaziti se** (encontrarse, estar situado).", "Algunos llevan se en español pero no en serbio: **ustajati** (levantarse)."] },
+            { "tip": "Se va en segunda posición: **Zovem se Ana** o **Ja se zovem Ana**, nunca «Se zovem Ana»." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Kako ___ zoveš?", "es": "¿Cómo te llamas?", "options": ["se", "si", "te"], "answer": "se" },
+        { "type": "choice", "question": "¿Qué frase es correcta?", "options": ["Tuširam se ujutru.", "Se tuširam ujutru.", "Tuširam ujutru se."], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "¿Cómo se dice «Me levanto a las siete»?", "options": ["Ustajem u sedam.", "Ustajem se u sedam.", "Se ustajem u sedam."], "optionsLang": "sr", "answer": 0, "explain": "Ustajati no lleva se en serbio." },
+        { "type": "fill", "text": "Hotel ___ nalazi u centru.", "es": "El hotel se encuentra en el centro.", "options": ["se", "je", "sam"], "answer": "se" },
+        { "type": "order", "es": "Nos vemos mañana.", "answers": ["Vidimo se sutra.", "Sutra se vidimo."], "distractors": ["smo"] }
+      ]
+    },
+    {
+      "id": "modales",
+      "group": "verbos",
+      "title": "Querer, poder, saber + da",
+      "summary": "La construcción da + presente, típica del serbio de Serbia.",
+      "sections": [
+        {
+          "title": "Da + presente",
+          "blocks": [
+            { "p": "Tras verbos como **hteti** (querer), **moći** (poder), **znati** (saber), **voleti** (gustar), **morati** (tener que), **treba** (hay que) se usa **da + presente**, con el segundo verbo en la misma persona:" },
+            { "examples": [ { "sr": "Hoću **da idem** kući.", "es": "Quiero ir a casa." }, { "sr": "Možeš li **da ponoviš**?", "es": "¿Puedes repetirlo?" }, { "sr": "Znam **da plivam**.", "es": "Sé nadar." }, { "sr": "Moram **da radim**.", "es": "Tengo que trabajar." }, { "sr": "Treba **da kupim** hleb.", "es": "Tengo que comprar pan." } ] },
+            { "tip": "También existe la construcción con infinitivo (Hoću ići), más frecuente en el oeste de los Balcanes. Ambas son correctas, pero en Serbia la conversación prefiere da + presente." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Hoću da ___ kafu.", "es": "Quiero tomar un café.", "options": ["pijem", "piti", "piješ"], "answer": "pijem" },
+        { "type": "fill", "text": "Možeš li da ___?", "es": "¿Puedes repetirlo?", "options": ["ponoviš", "ponovim", "ponoviti"], "answer": "ponoviš" },
+        { "type": "fill", "text": "Moram da ___.", "es": "Tengo que trabajar.", "options": ["radim", "radiš", "rade"], "answer": "radim" },
+        { "type": "fill", "text": "Mi ___ da idemo.", "es": "Podemos ir.", "options": ["možemo", "mogu", "može"], "answer": "možemo" },
+        { "type": "order", "es": "Sé nadar.", "answers": ["Znam da plivam.", "Ja znam da plivam."], "distractors": ["plivaš", "znaš"] }
+      ]
+    },
+    {
+      "id": "verbos-gustar",
+      "group": "verbos",
+      "title": "Expresar gustos",
+      "summary": "Voleti, sviđati se y želeti / želeo bih.",
+      "sections": [
+        {
+          "title": "Voleti y sviđati se",
+          "blocks": [
+            { "table": { "head": ["Estructura", "Ejemplo", "Significado"], "rows": [["voleti + acusativo", "Volim kafu.", "Me gusta el café. (en general)"], ["voleti + da + presente", "Volim da čitam.", "Me gusta leer."], ["sviđati se + dativo", "Sviđa mi se ova kuća.", "Me gusta esta casa."], ["(plural)", "Sviđaju mi se ove cipele.", "Me gustan estos zapatos."]] } },
+            { "tip": "Voleti también significa «querer» a una persona: **Volim te** (Te quiero)." }
+          ]
+        },
+        {
+          "title": "Pedir con cortesía",
+          "blocks": [
+            { "examples": [ { "sr": "**Želeo bih** kafu.", "es": "Querría un café. (hombre)" }, { "sr": "**Želela bih** kafu.", "es": "Querría un café. (mujer)" }, { "sr": "**Da li biste** mi pomogli?", "es": "¿Me ayudaría? (forma muy educada)" } ] }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Sviđaju mi se ove ___.", "es": "Me gustan estas camisetas.", "options": ["majice", "majica", "majicu"], "answer": "majice" },
+        { "type": "fill", "text": "___ mi se ovaj grad.", "es": "Me gusta esta ciudad.", "options": ["Sviđa", "Sviđaju", "Volim"], "answer": "Sviđa" },
+        { "type": "choice", "question": "Un hombre pide educadamente un té:", "options": ["Želeo bih čaj.", "Želela bih čaj.", "Želeo bih čaja se."], "optionsLang": "sr", "answer": 0 },
+        { "type": "write", "es": "Me gusta el pescado. (voleti)", "answers": ["Volim ribu.", "Ja volim ribu."] }
+      ]
+    },
+    {
+      "id": "pasado",
+      "group": "verbos",
+      "title": "El pasado (perfekat)",
+      "summary": "Biti + participio en -l: bio sam, radila je, putovali smo.",
+      "sections": [
+        {
+          "title": "Formación",
+          "blocks": [
+            { "p": "Formas cortas de **biti** + **participio**: infinitivo sin **-ti** + **-o** (m), **-la** (f), **-lo** (n), **-li** (m. pl.), **-le** (f. pl.), **-la** (n. pl.)." },
+            { "table": { "head": ["Infinitivo", "m", "f", "n", "pl. m", "pl. f"], "rows": [["raditi", "radio", "radila", "radilo", "radili", "radile"], ["čitati", "čitao", "čitala", "čitalo", "čitali", "čitale"], ["videti", "video", "videla", "videlo", "videli", "videle"], ["biti", "bio", "bila", "bilo", "bili", "bile"], ["ići", "išao", "išla", "išlo", "išli", "išle"], ["jesti", "jeo", "jela", "jelo", "jeli", "jele"], ["moći", "mogao", "mogla", "moglo", "mogli", "mogle"]] } }
+          ]
+        },
+        {
+          "title": "Uso y orden",
+          "blocks": [
+            { "examples": [ { "sr": "Juče **sam radio**.", "es": "Ayer trabajé. (hombre)" }, { "sr": "**Bila sam** u Beogradu.", "es": "Estuve en Belgrado. (mujer)" }, { "sr": "Oni **su išli** na more.", "es": "Ellos fueron a la playa." }, { "sr": "**Nisam video** taj film.", "es": "No he visto esa película." }, { "sr": "**Da li si jela**?", "es": "¿Has comido? (a una mujer)" } ] },
+            { "tip": "El perfekat cubre el pretérito indefinido y el perfecto del español (trabajé / he trabajado). Con «je» y un verbo con se, el «je» desaparece: **On se obukao** (Él se vistió)." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Juče ___ bila na poslu.", "es": "Ayer estuve en el trabajo. (mujer)", "options": ["sam", "si", "je"], "answer": "sam" },
+        { "type": "fill", "text": "On je ___ knjigu.", "es": "Él leyó un libro.", "options": ["čitao", "čitala", "čitali"], "answer": "čitao" },
+        { "type": "fill", "text": "Mi smo ___ u bioskop.", "es": "Fuimos al cine.", "options": ["išli", "išao", "ići"], "answer": "išli" },
+        { "type": "fill", "text": "Da li si ___ ovaj film?", "es": "¿Has visto esta película? (a una mujer)", "options": ["videla", "video", "videli"], "answer": "videla" },
+        { "type": "choice", "question": "¿Cómo dice un hombre «No he podido»?", "options": ["Nisam mogao.", "Nisam mogla.", "Ne sam mogao."], "optionsLang": "sr", "answer": 0 },
+        { "type": "write", "es": "Ella trabajó. (raditi)", "answers": ["Ona je radila.", "Radila je."] }
+      ]
+    },
+    {
+      "id": "futuro",
+      "group": "verbos",
+      "title": "El futuro (futur I)",
+      "summary": "Ću, ćeš, će… + infinitivo: radiću, ići ću, neću.",
+      "sections": [
+        {
+          "title": "Formación",
+          "blocks": [
+            { "table": { "head": ["", "Con pronombre", "Verbo primero", "Negativo"], "rows": [["ja", "ja ću raditi", "radiću", "neću raditi"], ["ti", "ti ćeš raditi", "radićeš", "nećeš raditi"], ["on / ona", "on će raditi", "radiće", "neće raditi"], ["mi", "mi ćemo raditi", "radićemo", "nećemo raditi"], ["vi", "vi ćete raditi", "radićete", "nećete raditi"], ["oni", "oni će raditi", "radiće", "neće raditi"]] } },
+            { "list": ["Si el verbo va primero, se escribe junto y sin **-ti**: **čitaću**, **putovaćemo**.", "Los verbos en **-ći** se escriben separados: **ići ću**, **doći ćeš**.", "Pregunta: **Da li ćeš** doći? / **Hoćeš li** doći?", "En el habla de Serbia también se usa **ću + da + presente**: Ja ću da radim."] }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Sutra ___ putovati.", "es": "Mañana viajaré.", "options": ["ću", "ćeš", "će"], "answer": "ću" },
+        { "type": "fill", "text": "Oni ___ doći u subotu.", "es": "Ellos vendrán el sábado.", "options": ["će", "ćemo", "ćete"], "answer": "će" },
+        { "type": "fill", "text": "Ja ___ raditi u nedelju.", "es": "No trabajaré el domingo.", "options": ["neću", "ne ću", "nisam"], "answer": "neću" },
+        { "type": "choice", "question": "¿Cómo se escribe «leeré» con el verbo delante?", "options": ["čitaću", "čitati ću", "ću čitati"], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "¿Cómo se escribe «iré» con el verbo delante?", "options": ["ići ću", "ićiću", "iću"], "optionsLang": "sr", "answer": 0, "explain": "Los infinitivos en -ći se escriben separados de ću." },
+        { "type": "write", "es": "Viajaremos. (putovati, verbo primero)", "answers": ["Putovaćemo."] }
+      ]
+    },
+    {
+      "id": "aspecto",
+      "group": "verbos",
+      "title": "El aspecto verbal",
+      "summary": "Imperfectivo y perfectivo: la gran particularidad de los verbos serbios.",
+      "sections": [
+        {
+          "title": "Dos verbos para cada acción",
+          "blocks": [
+            { "p": "Casi todos los verbos serbios forman **parejas**. El **imperfectivo** ve la acción como proceso, repetición o costumbre. El **perfectivo** la ve como un todo terminado, con resultado." },
+            { "table": { "head": ["Imperfectivo", "Perfectivo", "Cómo se forma", "Significado"], "rows": [["pisati", "napisati", "prefijo", "escribir"], ["čitati", "pročitati", "prefijo", "leer"], ["piti", "popiti", "prefijo", "beber"], ["kupovati", "kupiti", "cambio de sufijo", "comprar"], ["plaćati", "platiti", "cambio de sufijo", "pagar"], ["dolaziti", "doći", "verbos distintos", "venir, llegar"]] } }
+          ]
+        },
+        {
+          "title": "¿Cuándo usar cada uno?",
+          "blocks": [
+            { "examples": [ { "sr": "Sada **pišem** pismo.", "es": "Ahora estoy escribiendo una carta. (proceso)" }, { "sr": "Svaki dan **pijem** kafu.", "es": "Todos los días tomo café. (costumbre)" }, { "sr": "Juče sam **napisala** pismo.", "es": "Ayer escribí (terminé) la carta. (resultado)" }, { "sr": "Hoću da **popijem** kafu.", "es": "Quiero tomarme un café. (una vez, completo)" } ] },
+            { "tip": "El presente de un verbo perfectivo **no expresa lo que pasa ahora**: aparece sobre todo después de **da** (hoću da kupim) y de **ako**, **kad** (ako dođeš…)." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "choice", "question": "«Ahora estoy leyendo un libro»:", "options": ["Sada čitam knjigu.", "Sada pročitam knjigu.", "Sada sam pročitao knjigu."], "optionsLang": "sr", "answer": 0, "explain": "Acción en curso → imperfectivo (čitati)." },
+        { "type": "choice", "question": "«Ayer leí (entero) el libro» (mujer):", "options": ["Juče sam pročitala knjigu.", "Juče čitam knjigu.", "Juče sam pročitati knjigu."], "optionsLang": "sr", "answer": 0, "explain": "Acción terminada con resultado → perfectivo (pročitati)." },
+        { "type": "choice", "question": "«Todos los días compro pan»:", "options": ["Svaki dan kupujem hleb.", "Svaki dan kupiti hleb.", "Svaki dan sam kupila hleb."], "optionsLang": "sr", "answer": 0 },
+        { "type": "choice", "question": "¿Cuál es el perfectivo de «pisati»?", "options": ["napisati", "pisivati", "ispisivati"], "optionsLang": "sr", "answer": 0 },
+        { "type": "fill", "text": "Hoću da ___ kartu.", "es": "Quiero comprar un billete.", "options": ["kupim", "kupiti", "kupio"], "answer": "kupim" }
+      ]
+    },
+    {
+      "id": "numeros",
+      "group": "oraciones",
+      "title": "Números y sustantivos",
+      "summary": "Contar en serbio y la forma del sustantivo después de cada número.",
+      "sections": [
+        {
+          "title": "Los números",
+          "blocks": [
+            { "table": { "head": ["", "", "", ""], "rows": [["1 jedan", "11 jedanaest", "21 dvadeset jedan", "100 sto"], ["2 dva / dve", "12 dvanaest", "30 trideset", "200 dvesta"], ["3 tri", "13 trinaest", "40 četrdeset", "300 trista"], ["4 četiri", "14 četrnaest", "50 pedeset", "400 četiristo"], ["5 pet", "15 petnaest", "60 šezdeset", "500 petsto"], ["6 šest", "16 šesnaest", "70 sedamdeset", "1000 hiljada"], ["7 sedam", "17 sedamnaest", "80 osamdeset", "2000 dve hiljade"], ["8 osam", "18 osamnaest", "90 devedeset", "5000 pet hiljada"], ["9 devet", "19 devetnaest", "", ""], ["10 deset", "20 dvadeset", "", ""]] } },
+            { "tip": "Jedan concuerda con el sustantivo (jedan grad, jedna kuća, jedno selo). Dva es para masculino y neutro; **dve** para femenino." }
+          ]
+        },
+        {
+          "title": "La regla 1 / 2-4 / 5+",
+          "blocks": [
+            { "table": { "head": ["Número (última cifra)", "Forma del sustantivo", "Ejemplos"], "rows": [["1", "nominativo singular", "jedan dinar, jedna kafa"], ["2, 3, 4", "genitivo singular", "dva dinara, tri kafe, četiri sata"], ["5–20, 0", "genitivo plural", "pet dinara, deset kafa, dvanaest sati"]] } },
+            { "tip": "Cuenta la última cifra: 22 → dvadeset dva **dinara**; 25 → dvadeset pet **dinara**; 21 → dvadeset jedan **dinar**. Pero del 11 al 14 siempre como 5+: jedanaest **sati**." }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "fill", "text": "Imam dve ___.", "es": "Tengo dos hermanas.", "options": ["sestre", "sestara", "sestra"], "answer": "sestre" },
+        { "type": "fill", "text": "To košta pet ___.", "es": "Eso cuesta cinco euros.", "options": ["evra", "evro", "evri"], "answer": "evra" },
+        { "type": "fill", "text": "Sada je četiri ___.", "es": "Son las cuatro.", "options": ["sata", "sati", "sat"], "answer": "sata" },
+        { "type": "fill", "text": "Imam trideset ___.", "es": "Tengo treinta años.", "options": ["godina", "godine", "godinu"], "answer": "godina" },
+        { "type": "write", "es": "cuarenta y cinco (45)", "answers": ["četrdeset pet"] },
+        { "type": "write", "es": "doscientos (200)", "answers": ["dvesta", "dvesto"] }
+      ]
+    },
+    {
+      "id": "orden",
+      "group": "oraciones",
+      "title": "Orden de las palabras y clíticos",
+      "summary": "Orden flexible, palabras átonas en segunda posición y cómo unir frases.",
+      "sections": [
+        {
+          "title": "Un orden bastante libre",
+          "blocks": [
+            { "p": "Gracias a los casos, el orden de las palabras es más libre que en español. El orden neutro es **sujeto – verbo – complemento**: **Marko voli kafu**. Cambiar el orden sirve para destacar algo: **Kafu voli Marko** (es café lo que le gusta)." }
+          ]
+        },
+        {
+          "title": "Los clíticos: siempre en segunda posición",
+          "blocks": [
+            { "p": "Los **clíticos** son palabras cortas sin acento: **sam, si, je, smo, ste, su** · **ću, ćeš, će…** · **mi, ti, mu, joj…** · **me, te, ga, je…** · **se** · **li**. Van **detrás del primer elemento** de la frase, nunca al principio." },
+            { "examples": [ { "sr": "Ja **sam** iz Španije. / Iz Španije **sam**.", "es": "Soy de España." }, { "sr": "Kako **se** zoveš?", "es": "¿Cómo te llamas?" }, { "sr": "Sviđa **li ti se**?", "es": "¿Te gusta?" }, { "sr": "Moj brat **je** student.", "es": "Mi hermano es estudiante. (el primer elemento puede tener varias palabras)" } ] },
+            { "tip": "Si hay varios clíticos juntos, el orden es: **li → sam/si/ću… → mi/ti (dativo) → me/te (acusativo) → se → je**." }
+          ]
+        },
+        {
+          "title": "Unir frases",
+          "blocks": [
+            { "table": { "head": ["Conector", "Significado", "Ejemplo"], "rows": [["i", "y", "Ana **i** Marko"], ["a", "y (contraste)", "Ja sam ovde, **a** on je tamo."], ["ali", "pero", "Skupo je, **ali** lepo."], ["ili", "o", "Kafa **ili** čaj?"], ["zato što / jer", "porque", "Učim **zato što** volim jezike."], ["kad", "cuando", "**Kad** imam vremena, čitam."], ["ako", "si", "**Ako** hoćeš, idemo."], ["da", "que", "Mislim **da** je dobro."]] } }
+          ]
+        }
+      ],
+      "exercises": [
+        { "type": "choice", "question": "¿Qué frase es correcta?", "options": ["Iz Španije sam.", "Sam iz Španije.", "Iz sam Španije."], "optionsLang": "sr", "answer": 0 },
+        { "type": "order", "es": "¿Te gusta? (sviđati se)", "answers": ["Sviđa li ti se?", "Da li ti se sviđa?"], "distractors": ["mi"] },
+        { "type": "order", "es": "Mi hermano es estudiante.", "answers": ["Moj brat je student."], "distractors": ["sam", "moja"] },
+        { "type": "fill", "text": "Mislim ___ je dobro.", "es": "Creo que está bien.", "options": ["da", "ako", "ili"], "answer": "da" },
+        { "type": "fill", "text": "Ja sam ovde, ___ on je tamo.", "es": "Yo estoy aquí y él, allí.", "options": ["a", "ili", "ako"], "answer": "a" },
+        { "type": "order", "es": "Cuando tengo tiempo, leo.", "answers": ["Kad imam vremena, čitam.", "Kad imam vremena čitam."], "distractors": ["ako", "čitaš"] }
+      ]
+    }
+  ]
+}

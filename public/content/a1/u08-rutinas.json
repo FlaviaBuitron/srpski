@@ -1,0 +1,151 @@
+{
+  "id": "a1-u08",
+  "number": 8,
+  "title": "Rutinas y vida cotidiana",
+  "subtitle": "Tu día, horarios, frecuencia y verbos con se",
+  "icon": "⏰",
+  "intro": "¿A qué hora te levantas? ¿Qué haces después del trabajo? En esta unidad aprenderás a contar tu día a día. Verás los verbos reflexivos con se (budim se, tuširam se), dónde se coloca esa pequeña palabra en la frase, los adverbios de frecuencia y la doble negación (Nikad ne pijem kafu).",
+  "goals": [
+    "Describir tu rutina diaria",
+    "Decir con qué frecuencia haces algo",
+    "Usar los verbos reflexivos y colocar se correctamente",
+    "Construir frases negativas con nikad, ništa y niko"
+  ],
+  "grammarRefs": ["reflexivos", "orden", "presente"],
+  "vocab": [
+    { "id": "buditi-se", "sr": "buditi se", "es": "despertarse", "cat": "Rutina", "img": "⏰", "ex": { "sr": "Budim se u sedam.", "es": "Me despierto a las siete." } },
+    { "id": "ustajati", "sr": "ustajati", "es": "levantarse", "cat": "Rutina", "img": "🛏️", "ex": { "sr": "Ustajem u pola osam.", "es": "Me levanto a las siete y media." }, "note": "Presente: ustajem, ustaješ, ustaje… (sin se)." },
+    { "id": "tusirati-se", "sr": "tuširati se", "es": "ducharse", "cat": "Rutina", "img": "🚿", "ex": { "sr": "Tuširam se ujutru.", "es": "Me ducho por la mañana." } },
+    { "id": "prati-zube", "sr": "prati zube", "es": "lavarse los dientes", "cat": "Rutina", "img": "🪥", "ex": { "sr": "Perem zube posle doručka.", "es": "Me lavo los dientes después del desayuno." }, "note": "Presente de prati: perem, pereš, pere…" },
+    { "id": "oblaciti-se", "sr": "oblačiti se", "es": "vestirse", "cat": "Rutina", "img": "👔", "ex": { "sr": "Brzo se oblačim.", "es": "Me visto rápido." } },
+    { "id": "doruckovati", "sr": "doručkovati", "es": "desayunar", "cat": "Rutina", "img": "🥐", "ex": { "sr": "Doručkujem kod kuće.", "es": "Desayuno en casa." }, "note": "Presente: doručkujem, doručkuješ, doručkuje…" },
+    { "id": "ici-na-posao", "sr": "ići na posao", "es": "ir al trabajo", "cat": "Rutina", "img": "🏢", "ex": { "sr": "Idem na posao u osam.", "es": "Voy al trabajo a las ocho." } },
+    { "id": "rucati", "sr": "ručati", "es": "comer (al mediodía)", "cat": "Rutina", "ex": { "sr": "Ručam u dva.", "es": "Como a las dos." } },
+    { "id": "vracati-se", "sr": "vraćati se kući", "es": "volver a casa", "cat": "Rutina", "img": "🏠", "ex": { "sr": "Vraćam se kući u pet.", "es": "Vuelvo a casa a las cinco." } },
+    { "id": "kuvati", "sr": "kuvati", "es": "cocinar", "cat": "Rutina", "img": "🍳", "ex": { "sr": "Uveče kuvam večeru.", "es": "Por la noche preparo la cena." } },
+    { "id": "odmarati-se", "sr": "odmarati se", "es": "descansar", "cat": "Rutina", "img": "🛋️", "ex": { "sr": "Posle posla se odmaram.", "es": "Después del trabajo descanso." } },
+    { "id": "gledati-tv", "sr": "gledati televiziju", "es": "ver la tele", "cat": "Rutina", "img": "📺", "ex": { "sr": "Ponekad gledam televiziju.", "es": "A veces veo la tele." } },
+    { "id": "citati", "sr": "čitati", "es": "leer", "cat": "Rutina", "img": "📖", "ex": { "sr": "Volim da čitam pre spavanja.", "es": "Me gusta leer antes de dormir." } },
+    { "id": "spavati", "sr": "spavati", "es": "dormir", "cat": "Rutina", "img": "😴", "ex": { "sr": "Spavam osam sati.", "es": "Duermo ocho horas." } },
+    { "id": "ici-na-spavanje", "sr": "ići na spavanje", "es": "irse a dormir", "cat": "Rutina", "img": "🌙", "ex": { "sr": "Idem na spavanje u jedanaest.", "es": "Me voy a dormir a las once." } },
+    { "id": "ujutru", "sr": "ujutru", "es": "por la mañana", "cat": "Momentos del día", "img": "🌄", "ex": { "sr": "Ujutru pijem kafu.", "es": "Por la mañana tomo café." } },
+    { "id": "popodne", "sr": "popodne", "es": "por la tarde", "cat": "Momentos del día", "ex": { "sr": "Popodne učim srpski.", "es": "Por la tarde estudio serbio." } },
+    { "id": "uvece", "sr": "uveče", "es": "por la noche", "cat": "Momentos del día", "img": "🌃", "ex": { "sr": "Uveče gledam film.", "es": "Por la noche veo una película." } },
+    { "id": "rano", "sr": "rano", "es": "temprano", "cat": "Momentos del día", "ex": { "sr": "Ustajem rano.", "es": "Me levanto temprano." } },
+    { "id": "kasno", "sr": "kasno", "es": "tarde", "cat": "Momentos del día", "ex": { "sr": "Kasno ležem.", "es": "Me acuesto tarde." } },
+    { "id": "uvek", "sr": "uvek", "es": "siempre", "cat": "Frecuencia", "ex": { "sr": "Uvek doručkujem.", "es": "Siempre desayuno." } },
+    { "id": "obicno", "sr": "obično", "es": "normalmente", "cat": "Frecuencia", "ex": { "sr": "Obično ustajem rano.", "es": "Normalmente me levanto temprano." } },
+    { "id": "cesto", "sr": "često", "es": "a menudo", "cat": "Frecuencia", "ex": { "sr": "Često idem u teretanu.", "es": "Voy a menudo al gimnasio." } },
+    { "id": "ponekad", "sr": "ponekad", "es": "a veces", "cat": "Frecuencia", "ex": { "sr": "Ponekad kuvam.", "es": "A veces cocino." } },
+    { "id": "retko", "sr": "retko", "es": "rara vez", "cat": "Frecuencia", "ex": { "sr": "Retko gledam televiziju.", "es": "Rara vez veo la tele." } },
+    { "id": "nikad", "sr": "nikad", "es": "nunca", "cat": "Frecuencia", "ex": { "sr": "Nikad ne pijem rakiju.", "es": "Nunca bebo rakia." }, "alt": ["nikada"], "note": "Como en español, exige ne delante del verbo: nikad ne…" }
+  ],
+  "expressions": [
+    { "sr": "Kako izgleda tvoj dan?", "es": "¿Cómo es tu día?" },
+    { "sr": "Radim od devet do pet.", "es": "Trabajo de nueve a cinco." },
+    { "sr": "Svaki dan učim srpski.", "es": "Estudio serbio todos los días." },
+    { "sr": "Vikendom spavam dugo.", "es": "Los fines de semana duermo hasta tarde." },
+    { "sr": "Nemam vremena.", "es": "No tengo tiempo." },
+    { "sr": "Umorna sam.", "es": "Estoy cansada.", "note": "Un hombre dice: Umoran sam." },
+    { "sr": "Uvek kasnim.", "es": "Siempre llego tarde." },
+    { "sr": "Laku noć, idem na spavanje.", "es": "Buenas noches, me voy a dormir." }
+  ],
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "¿Cómo es tu día?",
+      "setting": "Stefan y Jelena hablan de sus rutinas.",
+      "lines": [
+        { "who": "Stefan", "sr": "Jelena, kako izgleda tvoj dan?", "es": "Jelena, ¿cómo es tu día?" },
+        { "who": "Jelena", "sr": "Budim se u šest i tuširam se. Onda doručkujem i pijem kafu.", "es": "Me despierto a las seis y me ducho. Luego desayuno y tomo café." },
+        { "who": "Stefan", "sr": "U šest? Rano! Kada ideš na posao?", "es": "¿A las seis? ¡Qué pronto! ¿Cuándo vas al trabajo?" },
+        { "who": "Jelena", "sr": "U sedam. Radim od osam do četiri.", "es": "A las siete. Trabajo de ocho a cuatro." },
+        { "who": "Stefan", "sr": "A posle posla?", "es": "¿Y después del trabajo?" },
+        { "who": "Jelena", "sr": "Obično idem u teretanu, a uveče kuvam i čitam. A ti?", "es": "Normalmente voy al gimnasio, y por la noche cocino y leo. ¿Y tú?" },
+        { "who": "Stefan", "sr": "Ja ustajem kasno i nikad ne doručkujem!", "es": "Yo me levanto tarde y nunca desayuno." },
+        { "who": "Jelena", "sr": "Nikad? To nije zdravo!", "es": "¿Nunca? ¡Eso no es sano!" }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Verbos con se",
+      "topic": "reflexivos",
+      "blocks": [
+        { "p": "Muchos verbos de rutina llevan **se**, igual que en español llevan «me, te, se…». Pero en serbio **se** no cambia con la persona:" },
+        { "table": { "head": ["", "tuširati se (ducharse)"], "rows": [["ja", "tuširam **se**"], ["ti", "tuširaš **se**"], ["on / ona", "tušira **se**"], ["mi", "tuširamo **se**"], ["vi", "tuširate **se**"], ["oni", "tuširaju **se**"]] } },
+        { "tip": "Algunos verbos llevan se en serbio y no en español, y al revés: **ustajem** (me levanto) no lleva se; **zovem se** (me llamo) sí." }
+      ]
+    },
+    {
+      "title": "¿Dónde va se? La segunda posición",
+      "topic": "orden",
+      "blocks": [
+        { "p": "**se** (igual que sam, si, je… y los pronombres cortos) es una palabra átona: **nunca va al principio** de la frase y se coloca en **segunda posición**, después del primer elemento." },
+        { "examples": [ { "sr": "Budim **se** u sedam.", "es": "Me despierto a las siete." }, { "sr": "Ja **se** budim u sedam.", "es": "Yo me despierto a las siete." }, { "sr": "Ujutru **se** tuširam.", "es": "Por la mañana me ducho." }, { "sr": "Posle posla **se** odmaram.", "es": "Después del trabajo descanso." } ] },
+        { "tip": "Incorrecto: «Se budim u sedam». El orden de las demás palabras es bastante libre, pero se siempre va segunda." }
+      ]
+    },
+    {
+      "title": "Verbos en -ovati y la doble negación",
+      "topic": "presente",
+      "blocks": [
+        { "p": "Los verbos en **-ovati** / **-ivati** forman el presente en **-ujem**: doručkovati → doručk**ujem**, putovati → put**ujem**, kupovati → kup**ujem**." },
+        { "p": "Con **nikad** (nunca), **ništa** (nada) y **niko** (nadie), el verbo lleva siempre **ne**, como en español:" },
+        { "examples": [ { "sr": "**Nikad ne** pijem kafu.", "es": "Nunca tomo café." }, { "sr": "**Ništa ne** radim.", "es": "No hago nada." }, { "sr": "**Niko ne** zna.", "es": "Nadie lo sabe." } ] }
+      ]
+    }
+  ],
+  "lessons": [
+    { "id": "l1", "type": "vocab", "title": "Mi rutina", "words": ["buditi-se", "ustajati", "tusirati-se", "prati-zube", "oblaciti-se", "doruckovati", "ici-na-posao", "rucati", "vracati-se", "kuvati", "odmarati-se", "gledati-tv", "citati", "spavati", "ici-na-spavanje"] },
+    { "id": "l2", "type": "vocab", "title": "Momentos del día y frecuencia", "words": ["ujutru", "popodne", "uvece", "rano", "kasno", "uvek", "obicno", "cesto", "ponekad", "retko", "nikad"] },
+    {
+      "id": "l3",
+      "type": "expressions",
+      "title": "Contar tu día",
+      "dialogue": "d1",
+      "exercises": [
+        { "type": "dialogue", "lines": [ { "who": "Stefan", "sr": "A posle posla?", "es": "¿Y después del trabajo?" }, { "who": "Jelena", "sr": "Obično idem u teretanu, a uveče kuvam i čitam.", "es": "Normalmente voy al gimnasio, y por la noche cocino y leo." } ], "ask": "¿Qué hace Jelena normalmente después del trabajo?", "options": ["Va al gimnasio", "Duerme", "Va al cine"], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Stefan", "sr": "Ja ustajem kasno i nikad ne doručkujem!", "es": "Yo me levanto tarde y nunca desayuno." }, { "who": "Jelena", "sr": "Nikad? To nije zdravo!", "es": "¿Nunca? ¡Eso no es sano!" } ], "ask": "¿Desayuna Stefan?", "options": ["No, nunca", "Sí, siempre", "A veces"], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Ana", "sr": "Kako izgleda tvoj dan?", "es": "¿Cómo es tu día?" }, { "who": "Nikola", "sr": "Radim od devet do pet, a uveče se odmaram.", "es": "Trabajo de nueve a cinco y por la noche descanso." } ], "blank": 1, "options": ["Radim od devet do pet, a uveče se odmaram.", "Zovem se Nikola.", "Dve kafe, molim."], "answer": 0 },
+        { "type": "choice", "question": "Eres un hombre y estás cansado. Dices…", "options": ["Umoran sam.", "Umorna sam.", "Nemam vremena."], "optionsLang": "sr", "answer": 0 }
+      ]
+    },
+    {
+      "id": "l4",
+      "type": "grammar",
+      "title": "Verbos con se y frases negativas",
+      "exercises": [
+        { "type": "fill", "text": "Ja ___ budim u sedam.", "es": "Me despierto a las siete.", "options": ["se", "sam", "si"], "answer": "se" },
+        { "type": "choice", "question": "¿Qué frase es correcta?", "options": ["Budim se rano.", "Se budim rano.", "Budim rano se."], "optionsLang": "sr", "answer": 0, "explain": "Se va en segunda posición: nunca al principio de la frase." },
+        { "type": "fill", "text": "Nikad ___ pijem kafu.", "es": "Nunca tomo café.", "options": ["ne", "nisam", "se"], "answer": "ne", "explain": "Con nikad el verbo necesita ne, como en español «no… nunca»." },
+        { "type": "fill", "text": "Ja ___ kod kuće.", "es": "Desayuno en casa.", "options": ["doručkujem", "doručkovam", "doručkuje"], "answer": "doručkujem" },
+        { "type": "fill", "text": "Mi ___ u dva.", "es": "Comemos a las dos.", "options": ["ručamo", "ručam", "ručaju"], "answer": "ručamo" },
+        { "type": "fill", "text": "Oni ___ kasno.", "es": "Ellos se levantan tarde.", "options": ["ustaju", "ustajem", "ustaje"], "answer": "ustaju" },
+        { "type": "fill", "text": "Ona se ___ kući u pet.", "es": "Ella vuelve a casa a las cinco.", "options": ["vraća", "vraćam", "vraćaju"], "answer": "vraća" },
+        { "type": "fill", "text": "Radim ___ devet do pet.", "es": "Trabajo de nueve a cinco.", "answer": "od", "question": "Escribe la palabra que falta" },
+        { "type": "choice", "question": "¿Cómo se dice «No hago nada»?", "options": ["Ništa ne radim.", "Ništa radim.", "Ne radim nešto."], "optionsLang": "sr", "answer": 0, "explain": "Ništa (nada) va acompañado de ne delante del verbo." },
+        { "type": "order", "es": "Me ducho por la mañana.", "answers": ["Tuširam se ujutru.", "Ujutru se tuširam.", "Ja se tuširam ujutru."], "distractors": ["sam"] },
+        { "type": "order", "es": "Normalmente me levanto temprano.", "answers": ["Obično ustajem rano.", "Ja obično ustajem rano.", "Obično rano ustajem."], "distractors": ["kasno", "ustaješ"] }
+      ]
+    },
+    {
+      "id": "l5",
+      "type": "practice",
+      "title": "Práctica: mi día a día",
+      "exercises": [
+        { "type": "translate", "from": "sr", "text": "Uvek doručkujem kod kuće.", "answers": ["Siempre desayuno en casa."], "distractors": ["nunca", "ceno"] },
+        { "type": "translate", "from": "sr", "text": "Nemam vremena.", "answers": ["No tengo tiempo."], "distractors": ["tienes", "hora"] },
+        { "type": "translate", "from": "es", "text": "Me levanto a las siete.", "answers": ["Ustajem u sedam.", "Ja ustajem u sedam.", "Ustajem u sedam sati.", "Ja ustajem u sedam sati."] },
+        { "type": "translate", "from": "es", "text": "Estoy cansado.", "answers": ["Umoran sam.", "Ja sam umoran."] },
+        { "type": "listen", "sr": "Budim se u šest.", "es": "Me despierto a las seis.", "options": ["Budim se u šest.", "Budim se u sedam.", "Tuširam se u šest."], "answer": 0 },
+        { "type": "listen", "sr": "Ponekad gledam televiziju.", "es": "A veces veo la tele.", "options": ["Ponekad gledam televiziju.", "Nikad ne gledam televiziju.", "Ponekad čitam knjigu."], "answer": 0 },
+        { "type": "listen", "mode": "type", "sr": "Idem na spavanje.", "es": "Me voy a dormir." },
+        { "type": "write", "es": "a veces", "answers": ["ponekad"] },
+        { "type": "write", "es": "por la noche", "answers": ["uveče"] },
+        { "type": "write", "es": "Nunca veo la tele.", "answers": ["Nikad ne gledam televiziju.", "Nikada ne gledam televiziju.", "Ja nikad ne gledam televiziju."] }
+      ]
+    },
+    { "id": "test", "type": "test", "title": "Evaluación: Unidad 8" }
+  ]
+}

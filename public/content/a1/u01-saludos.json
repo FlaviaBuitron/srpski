@@ -1,0 +1,171 @@
+{
+  "id": "a1-u01",
+  "number": 1,
+  "title": "Saludos y presentaciones",
+  "subtitle": "Saludar, presentarte y decir de dónde eres",
+  "icon": "👋",
+  "intro": "En serbio se saluda de forma distinta según el momento del día y la confianza con la otra persona. En esta unidad aprenderás a saludar y despedirte, a presentarte, a preguntar el nombre y el origen, y el verbo más importante: biti (ser/estar).",
+  "goals": [
+    "Saludar y despedirte en situaciones formales e informales",
+    "Presentarte y preguntar el nombre",
+    "Decir de dónde eres y tu nacionalidad",
+    "Usar los pronombres personales y el presente del verbo biti"
+  ],
+  "grammarRefs": ["alfabeto", "pronombres", "biti"],
+  "vocab": [
+    { "id": "zdravo", "sr": "zdravo", "es": "hola / adiós", "cat": "Saludos", "img": "👋", "ex": { "sr": "Zdravo, Ana! Kako si?", "es": "¡Hola, Ana! ¿Qué tal?" }, "note": "Sirve para saludar y para despedirse, con amigos y en situaciones neutras." },
+    { "id": "cao", "sr": "ćao", "es": "hola / chao (informal)", "cat": "Saludos", "ex": { "sr": "Ćao, vidimo se sutra!", "es": "¡Chao, nos vemos mañana!" } },
+    { "id": "dobro-jutro", "sr": "dobro jutro", "es": "buenos días (por la mañana)", "cat": "Saludos", "img": "🌅", "ex": { "sr": "Dobro jutro, mama!", "es": "¡Buenos días, mamá!" } },
+    { "id": "dobar-dan", "sr": "dobar dan", "es": "buenos días / buenas tardes", "cat": "Saludos", "img": "☀️", "ex": { "sr": "Dobar dan, gospodine!", "es": "¡Buenos días, señor!" }, "note": "Es el saludo formal más habitual durante el día." },
+    { "id": "dobro-vece", "sr": "dobro veče", "es": "buenas tardes / buenas noches (al llegar)", "cat": "Saludos", "img": "🌆", "ex": { "sr": "Dobro veče, kako ste?", "es": "Buenas noches, ¿cómo está usted?" } },
+    { "id": "laku-noc", "sr": "laku noć", "es": "buenas noches (al despedirse)", "cat": "Saludos", "img": "🌙", "ex": { "sr": "Laku noć, vidimo se sutra!", "es": "¡Buenas noches, nos vemos mañana!" } },
+    { "id": "dovidjenja", "sr": "doviđenja", "es": "adiós (formal)", "cat": "Saludos", "ex": { "sr": "Hvala i doviđenja!", "es": "¡Gracias y adiós!" } },
+    { "id": "hvala", "sr": "hvala", "es": "gracias", "cat": "Cortesía", "img": "🙏", "ex": { "sr": "Hvala lepo!", "es": "¡Muchas gracias!" } },
+    { "id": "molim", "sr": "molim", "es": "por favor / de nada / ¿perdón?", "cat": "Cortesía", "ex": { "sr": "Jednu kafu, molim.", "es": "Un café, por favor." } },
+    { "id": "izvinite", "sr": "izvinite", "es": "perdone / disculpe", "cat": "Cortesía", "ex": { "sr": "Izvinite, gde je hotel?", "es": "Perdone, ¿dónde está el hotel?" } },
+    { "id": "da", "sr": "da", "es": "sí", "cat": "Cortesía", "img": "👍", "ex": { "sr": "Da, ja sam Marko.", "es": "Sí, yo soy Marko." } },
+    { "id": "ne", "sr": "ne", "es": "no", "cat": "Cortesía", "img": "👎", "ex": { "sr": "Ne, nisam iz Srbije.", "es": "No, no soy de Serbia." } },
+    { "id": "ime", "sr": "ime", "es": "nombre", "g": "n", "cat": "Personas", "ex": { "sr": "Moje ime je Ana.", "es": "Mi nombre es Ana." } },
+    { "id": "prijatelj", "sr": "prijatelj", "es": "amigo", "g": "m", "cat": "Personas", "img": "🧑", "ex": { "sr": "Marko je moj prijatelj.", "es": "Marko es mi amigo." } },
+    { "id": "prijateljica", "sr": "prijateljica", "es": "amiga", "g": "f", "cat": "Personas", "img": "👩", "ex": { "sr": "Ana je moja prijateljica.", "es": "Ana es mi amiga." } },
+    { "id": "gospodin", "sr": "gospodin", "es": "señor", "g": "m", "cat": "Personas", "img": "👨‍💼", "ex": { "sr": "Gospodin Petrović je iz Beograda.", "es": "El señor Petrović es de Belgrado." } },
+    { "id": "gospodja", "sr": "gospođa", "es": "señora", "g": "f", "cat": "Personas", "img": "👩‍💼", "ex": { "sr": "Dobar dan, gospođo Petrović!", "es": "¡Buenos días, señora Petrović!" } },
+    { "id": "spanija", "sr": "Španija", "es": "España", "g": "f", "cat": "Países", "ex": { "sr": "Ja sam iz Španije.", "es": "Soy de España." } },
+    { "id": "srbija", "sr": "Srbija", "es": "Serbia", "g": "f", "cat": "Países", "ex": { "sr": "Beograd je u Srbiji.", "es": "Belgrado está en Serbia." } },
+    { "id": "meksiko", "sr": "Meksiko", "es": "México", "g": "m", "cat": "Países", "ex": { "sr": "Karlos je iz Meksika.", "es": "Carlos es de México." } },
+    { "id": "argentina", "sr": "Argentina", "es": "Argentina", "g": "f", "cat": "Países", "ex": { "sr": "Ona je iz Argentine.", "es": "Ella es de Argentina." } },
+    { "id": "spanac", "sr": "Španac", "es": "español (hombre)", "g": "m", "cat": "Nacionalidades", "ex": { "sr": "Pablo je Španac.", "es": "Pablo es español." } },
+    { "id": "spankinja", "sr": "Špankinja", "es": "española (mujer)", "g": "f", "cat": "Nacionalidades", "ex": { "sr": "Lucía je Špankinja.", "es": "Lucía es española." } },
+    { "id": "srbin", "sr": "Srbin", "es": "serbio (hombre)", "g": "m", "cat": "Nacionalidades", "ex": { "sr": "Marko je Srbin.", "es": "Marko es serbio." } },
+    { "id": "srpkinja", "sr": "Srpkinja", "es": "serbia (mujer)", "g": "f", "cat": "Nacionalidades", "ex": { "sr": "Jelena je Srpkinja.", "es": "Jelena es serbia." } }
+  ],
+  "expressions": [
+    { "sr": "Kako se zoveš?", "es": "¿Cómo te llamas?", "note": "Forma informal (ti). Literalmente: «¿Cómo te llamas?» con el verbo zvati se." },
+    { "sr": "Zovem se Lucía.", "es": "Me llamo Lucía." },
+    { "sr": "Kako se zovete?", "es": "¿Cómo se llama usted? / ¿Cómo os llamáis?", "note": "Forma de cortesía (Vi) o plural." },
+    { "sr": "Drago mi je.", "es": "Encantado / encantada.", "note": "Es igual para hombres y mujeres." },
+    { "sr": "Kako si?", "es": "¿Qué tal? / ¿Cómo estás?" },
+    { "sr": "Kako ste?", "es": "¿Cómo está usted? / ¿Cómo estáis?" },
+    { "sr": "Dobro sam, hvala. A ti?", "es": "Estoy bien, gracias. ¿Y tú?" },
+    { "sr": "Odakle si?", "es": "¿De dónde eres?" },
+    { "sr": "Ja sam iz Španije.", "es": "Soy de España.", "note": "Después de iz («de», origen) el nombre del país cambia: Španija → iz Španije." },
+    { "sr": "Nema na čemu.", "es": "De nada." },
+    { "sr": "Vidimo se!", "es": "¡Nos vemos!" }
+  ],
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "En una cafetería de Belgrado",
+      "setting": "Lucía, una estudiante española, conoce a Marko.",
+      "lines": [
+        { "who": "Marko", "sr": "Zdravo! Ja sam Marko. Kako se zoveš?", "es": "¡Hola! Soy Marko. ¿Cómo te llamas?" },
+        { "who": "Lucía", "sr": "Zdravo, Marko! Zovem se Lucía.", "es": "¡Hola, Marko! Me llamo Lucía." },
+        { "who": "Marko", "sr": "Drago mi je. Odakle si?", "es": "Encantado. ¿De dónde eres?" },
+        { "who": "Lucía", "sr": "Ja sam iz Španije, iz Madrida. A ti?", "es": "Soy de España, de Madrid. ¿Y tú?" },
+        { "who": "Marko", "sr": "Ja sam iz Beograda.", "es": "Yo soy de Belgrado." },
+        { "who": "Lucía", "sr": "Drago mi je, Marko. Vidimo se!", "es": "Encantada, Marko. ¡Nos vemos!" }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Pronombres personales",
+      "topic": "pronombres",
+      "blocks": [
+        { "p": "Como en español, el pronombre se omite a menudo porque el verbo ya indica la persona: **Zovem se Ana** = «Me llamo Ana»." },
+        { "table": { "head": ["", "Singular", "Plural"], "rows": [["1.ª", "**ja** (yo)", "**mi** (nosotros/as)"], ["2.ª", "**ti** (tú)", "**vi** (vosotros/as, usted)"], ["3.ª", "**on** (él), **ona** (ella), **ono** (neutro)", "**oni** (ellos), **one** (ellas), **ona** (neutro)"]] } },
+        { "tip": "**Vi** es también la forma de cortesía (usted). Por escrito, en cartas y mensajes formales, se escribe con mayúscula: **Kako ste Vi?**" }
+      ]
+    },
+    {
+      "title": "El verbo biti (ser / estar)",
+      "topic": "biti",
+      "blocks": [
+        { "p": "En serbio un solo verbo, **biti**, equivale a «ser» y a «estar». En presente se usan sobre todo las formas cortas:" },
+        { "table": { "head": ["", "Afirmativa", "Negativa"], "rows": [["ja", "**sam**", "**nisam**"], ["ti", "**si**", "**nisi**"], ["on / ona / ono", "**je**", "**nije**"], ["mi", "**smo**", "**nismo**"], ["vi", "**ste**", "**niste**"], ["oni / one / ona", "**su**", "**nisu**"]] } },
+        { "examples": [ { "sr": "Ja **sam** Marko.", "es": "Yo soy Marko." }, { "sr": "Ona **je** iz Srbije.", "es": "Ella es de Serbia." }, { "sr": "Mi **nismo** iz Meksika.", "es": "No somos de México." }, { "sr": "Dobro **sam**.", "es": "Estoy bien." } ] },
+        { "tip": "Las formas cortas (sam, si, je…) no pueden ir al principio de la frase: se dice **Student sam** o **Ja sam student**, pero nunca «Sam student»." }
+      ]
+    },
+    {
+      "title": "Preguntas con biti y el origen",
+      "topic": "biti",
+      "blocks": [
+        { "p": "Para preguntar se usa **da li** + verbo, o el verbo largo + **li**:" },
+        { "examples": [ { "sr": "**Da li si** iz Španije?", "es": "¿Eres de España?" }, { "sr": "**Jesi li** iz Španije?", "es": "¿Eres de España?" } ] },
+        { "p": "Para decir el origen se usa **iz** («de»), y el nombre cambia de forma (caso genitivo): **Srbija → iz Srbije**, **Španija → iz Španije**, **Beograd → iz Beograda**, **Meksiko → iz Meksika**." }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "l1",
+      "type": "vocab",
+      "title": "Saludos y cortesía",
+      "words": ["zdravo", "dobro-jutro", "dobar-dan", "dobro-vece", "laku-noc", "dovidjenja", "hvala", "molim", "izvinite", "da", "ne", "cao"],
+      "exercises": [
+        { "type": "choice", "question": "¿Qué dices al despedirte por la noche?", "options": ["Laku noć!", "Dobro veče!", "Dobro jutro!"], "optionsLang": "sr", "answer": 0, "explain": "Dobro veče se usa al llegar; laku noć, al despedirse o antes de dormir." },
+        { "type": "choice", "question": "«Molim» puede significar…", "text": "molim", "textLang": "sr", "options": ["por favor / de nada", "gracias", "adiós"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "l2",
+      "type": "vocab",
+      "title": "Personas, países y nacionalidades",
+      "words": ["ime", "prijatelj", "prijateljica", "gospodin", "gospodja", "spanija", "srbija", "meksiko", "argentina", "spanac", "spankinja", "srbin", "srpkinja"],
+      "exercises": [
+        { "type": "choice", "question": "Lucía es una mujer de España. Ella es…", "options": ["Špankinja", "Španac", "Srpkinja"], "optionsLang": "sr", "answer": 0, "explain": "Španac es un hombre español; Špankinja, una mujer española." },
+        { "type": "fill", "text": "Marko je ___.", "es": "Marko es serbio.", "options": ["Srbin", "Srpkinja", "Srbija"], "answer": "Srbin" }
+      ]
+    },
+    {
+      "id": "l3",
+      "type": "expressions",
+      "title": "Presentarse",
+      "dialogue": "d1",
+      "exercises": [
+        { "type": "dialogue", "lines": [ { "who": "Marko", "sr": "Zdravo! Kako se zoveš?", "es": "¡Hola! ¿Cómo te llamas?" }, { "who": "Lucía", "sr": "Zovem se Lucía.", "es": "Me llamo Lucía." } ], "blank": 1, "options": ["Zovem se Lucía.", "Ja sam iz Španije.", "Dobro sam, hvala."], "answer": 0 },
+        { "type": "choice", "question": "¿Qué significa?", "text": "Drago mi je.", "textLang": "sr", "options": ["Encantado/a.", "De nada.", "Hasta luego."], "answer": 0 },
+        { "type": "choice", "question": "Alguien te dice «Hvala!». ¿Qué respondes?", "options": ["Nema na čemu.", "Izvinite.", "Laku noć."], "optionsLang": "sr", "answer": 0 },
+        { "type": "fill", "text": "Kako se ___?", "es": "¿Cómo te llamas?", "options": ["zoveš", "si", "sam"], "answer": "zoveš" },
+        { "type": "dialogue", "lines": [ { "who": "Ana", "sr": "Dobar dan! Kako ste?", "es": "¡Buenos días! ¿Cómo está usted?" }, { "who": "Nikola", "sr": "Dobro, hvala. A vi?", "es": "Bien, gracias. ¿Y usted?" }, { "who": "Ana", "sr": "I ja sam dobro, hvala.", "es": "Yo también estoy bien, gracias." } ], "blank": 1, "options": ["Dobro, hvala. A vi?", "Zovem se Nikola.", "Laku noć!"], "answer": 0 },
+        { "type": "dialogue", "lines": [ { "who": "Marko", "sr": "Odakle si?", "es": "¿De dónde eres?" }, { "who": "Lucía", "sr": "Ja sam iz Španije, iz Madrida. A ti?", "es": "Soy de España, de Madrid. ¿Y tú?" }, { "who": "Marko", "sr": "Ja sam iz Beograda.", "es": "Yo soy de Belgrado." } ], "ask": "¿De dónde es Marko?", "options": ["De Belgrado", "De Madrid", "De Novi Sad"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "l4",
+      "type": "grammar",
+      "title": "Pronombres y el verbo biti",
+      "exercises": [
+        { "type": "fill", "text": "Ja ___ Marko.", "es": "Yo soy Marko.", "options": ["sam", "si", "je"], "answer": "sam" },
+        { "type": "fill", "text": "Ti ___ iz Španije?", "es": "¿Tú eres de España?", "options": ["si", "smo", "su"], "answer": "si" },
+        { "type": "fill", "text": "Ona ___ iz Srbije.", "es": "Ella es de Serbia.", "options": ["je", "sam", "ste"], "answer": "je" },
+        { "type": "fill", "text": "Mi ___ prijatelji.", "es": "Somos amigos.", "options": ["smo", "ste", "su"], "answer": "smo" },
+        { "type": "fill", "text": "Vi ___ iz Meksika?", "es": "¿Ustedes son de México?", "options": ["ste", "si", "je"], "answer": "ste" },
+        { "type": "fill", "text": "Oni ___ iz Argentine.", "es": "Ellos son de Argentina.", "options": ["su", "smo", "je"], "answer": "su" },
+        { "type": "choice", "question": "¿Cuál es la forma negativa de «Ja sam student»?", "options": ["Ja nisam student.", "Ja ne sam student.", "Ja nije student."], "optionsLang": "sr", "answer": 0, "explain": "La negación de biti es una sola palabra: nisam, nisi, nije, nismo, niste, nisu." },
+        { "type": "choice", "question": "¿Qué pronombre usas para hablar de forma educada con un desconocido?", "options": ["Vi", "ti", "on"], "optionsLang": "sr", "answer": 0, "explain": "Vi es la forma de cortesía (usted) y también el plural (vosotros)." },
+        { "type": "order", "es": "No soy de Serbia.", "answers": ["Ja nisam iz Srbije.", "Nisam iz Srbije."], "distractors": ["sam", "ne"] },
+        { "type": "order", "es": "¿Eres de España?", "answers": ["Da li si iz Španije?", "Jesi li iz Španije?"], "distractors": ["je"] }
+      ]
+    },
+    {
+      "id": "l5",
+      "type": "practice",
+      "title": "Práctica: escuchar, traducir y escribir",
+      "exercises": [
+        { "type": "translate", "from": "sr", "text": "Kako se zoveš?", "answers": ["¿Cómo te llamas?"], "distractors": ["eres", "dónde"] },
+        { "type": "translate", "from": "sr", "text": "Ja sam iz Srbije.", "answers": ["Yo soy de Serbia.", "Soy de Serbia."], "distractors": ["España", "estoy"] },
+        { "type": "translate", "from": "es", "text": "Me llamo Ana.", "answers": ["Zovem se Ana.", "Ja se zovem Ana."] },
+        { "type": "translate", "from": "es", "text": "Encantado.", "answers": ["Drago mi je."] },
+        { "type": "translate", "from": "es", "text": "Buenas noches (al despedirte).", "answers": ["Laku noć."] },
+        { "type": "listen", "sr": "Dobar dan, kako ste?", "es": "Buenos días, ¿cómo está usted?", "options": ["Dobar dan, kako ste?", "Dobro jutro, kako si?", "Dobro veče, kako ste?", "Dobar dan, kako si?"], "answer": 0 },
+        { "type": "listen", "sr": "Odakle ste?", "es": "¿De dónde es usted?", "options": ["Odakle ste?", "Odakle si?", "Kako ste?"], "answer": 0 },
+        { "type": "listen", "mode": "type", "sr": "Hvala, dobro sam.", "es": "Gracias, estoy bien." },
+        { "type": "write", "es": "perdone / disculpe", "answers": ["izvinite"] },
+        { "type": "write", "es": "Soy de España.", "answers": ["Ja sam iz Španije.", "Iz Španije sam."] }
+      ]
+    },
+    { "id": "test", "type": "test", "title": "Evaluación: Unidad 1" }
+  ]
+}
