@@ -3,6 +3,7 @@ import { useProgress, wordStatus } from '../hooks/useProgress.jsx';
 import { useVoices } from '../hooks/useVoices.js';
 import { formatMinutes, levelStats, streak, unitStats } from '../utils/progressCalc.js';
 import { speakTest } from '../services/speech.js';
+import { TEST_PHRASE } from '../utils/spokenTexts.js';
 import { useState } from 'react';
 
 export default function ProgressPage() {
@@ -18,7 +19,8 @@ export default function ProgressPage() {
   const unitsDone = Object.values(progress.units).filter((u) => u.testPassed).length;
   const days = Object.keys(s.days).length;
   const a1 = content.index.levels.find((l) => l.id === 'a1');
-  const voiceList = voices.serbian.length ? voices.serbian : progress.settings.allowFallbackVoice ? voices.fallback : [];
+  // Con audios grabados no hace falta elegir voz del navegador.
+  const voiceList = voices.recorded ? [] : voices.serbian.length ? voices.serbian : progress.settings.allowFallbackVoice ? voices.fallback : [];
 
   const last14 = [...Array(14)].map((_, i) => {
     const d = new Date();
@@ -94,7 +96,9 @@ export default function ProgressPage() {
 
           <div className="field">
             <span>Audio</span>
-            {!voices.supported ? (
+            {voices.recorded ? (
+              <p className="small green">Audio en serbio incluido en la web.</p>
+            ) : !voices.supported ? (
               <p className="notice">Tu navegador no admite síntesis de voz. El audio no está disponible.</p>
             ) : voices.serbian.length ? (
               <p className="small green">Voz serbia disponible ({voices.serbian.length}).</p>
@@ -137,12 +141,16 @@ export default function ProgressPage() {
                   </small>
                 </label>
               )}
+            </>
+          )}
+          {(voices.recorded || voiceList.length > 0) && (
+            <>
               <label className="field">
                 <span>Velocidad: {progress.settings.rate.toFixed(2)}</span>
                 <input type="range" min="0.5" max="1.2" step="0.05" value={progress.settings.rate} onChange={(e) => updateSettings({ rate: Number(e.target.value) })} />
               </label>
-              <button type="button" className="btn btn-outline btn-sm" onClick={() => speakTest('Dobar dan! Kako ste? Ja učim srpski. Čaša, ćevapi, šuma, žaba, đak, džem, ljubav, njegov.', progress.settings, setTestStatus)}>
-                Probar voz
+              <button type="button" className="btn btn-outline btn-sm" onClick={() => speakTest(TEST_PHRASE, progress.settings, setTestStatus)}>
+                {voices.recorded ? 'Probar audio' : 'Probar voz'}
               </button>
               {testStatus && <p className="small muted" role="status">{testStatus}</p>}
             </>

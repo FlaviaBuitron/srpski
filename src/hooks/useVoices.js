@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
+import { hasRecordedAudio } from '../services/audio.js';
 import { fallbackVoices, onVoicesChanged, pickVoice, serbianVoices, speechSupported } from '../services/speech.js';
 import { useProgress } from './useProgress.jsx';
 
-/** Estado del audio: si hay voz serbia, alternativa o ninguna. */
+/** Estado del audio: grabado, voz serbia del navegador, alternativa o ninguno. */
 export function useVoices() {
   const { progress } = useProgress();
   const [, setTick] = useState(0);
@@ -18,7 +19,8 @@ export function useVoices() {
     serbian: serbianVoices(),
     fallback: fallbackVoices(),
     voice,
-    available: !!voice,
+    recorded: hasRecordedAudio(),
+    available: hasRecordedAudio() || !!voice,
     settings: progress.settings,
   };
 }

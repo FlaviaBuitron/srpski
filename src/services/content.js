@@ -1,3 +1,5 @@
+import { loadAudioManifest } from './audio.js';
+
 // Carga el contenido educativo desde /public/content (JSON).
 // Al estar fuera del código, se puede añadir o editar una unidad sin recompilar.
 const base = import.meta.env.BASE_URL || './';
@@ -9,6 +11,7 @@ async function getJSON(path) {
 }
 
 export async function loadAllContent() {
+  const audio = loadAudioManifest();
   const index = await getJSON('index.json');
   const grammar = await getJSON('grammar.json');
   const units = {};
@@ -22,6 +25,7 @@ export async function loadAllContent() {
       units[u.id] = u;
     });
   }
+  await audio;
   return { index, grammar, units };
 }
 

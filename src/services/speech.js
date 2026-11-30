@@ -1,4 +1,7 @@
-// Audio con la API SpeechSynthesis del navegador. Busca una voz serbia (sr / sr-Latn-RS).
+// Audio: primero los archivos grabados (audio.js). Si falta alguno, la API SpeechSynthesis
+// del navegador con una voz serbia (sr / sr-Latn-RS).
+import { audioUrl, playFiles, stopAudio } from './audio.js';
+
 const FALLBACK_LANGS = ['hr', 'bs', 'sh'];
 
 let voicesCache = [];
@@ -97,36 +100,60 @@ function utterance(text, voice, rate, settings) {
   return u;
 }
 
-// El audio es complementario: cualquier fallo se ignora para no interrumpir la lección.
-export function speak(text, settings = {}, { rate } = {}) {
-  if (!speechSupported() || !text) return false;
-  const voice = pickVoice(settings);
-  if (!voice) return false;
+function stopSynthesis() {
   try {
-    window.speechSynthesis.cancel();
-    window.speechSynthesis.speak(utterance(text, voice, rate ?? settings.rate ?? 0.85, settings));
-    return true;
+    if (speechSupported()) window.speechSynthesis.cancel();
   } catch {
-    return false;
+    /* ignorar */
   }
 }
 
-/** Reproduce varias frases seguidas (diálogos). */
-export function speakSequence(texts, settings = {}) {
+// El audio es complementario: cualquier fallo se ignora para no interrumpir la lección.
+function synthesize(texts, settings, rate) {
   if (!speechSupported()) return false;
   const voice = pickVoice(settings);
   if (!voice) return false;
   try {
+    stopAudio();
     window.speechSynthesis.cancel();
-    texts.forEach((t) => window.speechSynthesis.speak(utterance(t, voice, settings.rate ?? 0.85, settings)));
+    texts.forEach((t) => window.speechSynthesis.speak(utterance(t, voice, rate, settings)));
     return true;
   } catch {
     return false;
   }
 }
 
+const speechRate = (settings, rate) => rate ?? settings.rate ?? 0.85;
+
+export function speak(text, settings = {}, { rate } = {}) {
+  if (!text) return false;
+  const r = speechRate(settings, rate);
+  const url = audioUrl(text);
+  if (!url) return synthesize([text], settings, r);
+  stopSynthesis();
+  playFiles([url], r, () => synthesize([text], settings, r));
+  return true;
+}
+
+/** Reproduce varias frases seguidas (diálogos). */
+export function speakSequence(texts, settings = {}) {
+  const r = speechRate(settings);
+  const urls = texts.map(audioUrl);
+  const found = urls.filter(Boolean);
+  // Si falta alguna frase, mejor todo el diálogo con la misma voz del navegador.
+  if (found.length < texts.length && synthesize(texts, settings, r)) return true;
+  if (!found.length) return false;
+  stopSynthesis();
+  playFiles(found, r, (i) => synthesize(texts.slice(i), settings, r));
+  return true;
+}
+
 /** Prueba de voz con diagnóstico visible: informa de qué pasa en cada fase. */
 export function speakTest(text, settings = {}, onStatus = () => {}) {
+  if (audioUrl(text)) {
+    speak(text, settings);
+    return onStatus('Reproduciendo el audio de prueba. Si no oyes nada, sube el volumen.');
+  }
   if (!speechSupported()) return onStatus('Este navegador no admite síntesis de voz.');
   const voice = pickVoice(settings);
   if (!voice) return onStatus('No hay ninguna voz serbia seleccionable en este navegador.');
@@ -139,7 +166,7 @@ export function speakTest(text, settings = {}, onStatus = () => {}) {
       started = true;
       onStatus(`Reproduciendo con «${voice.name}».`);
     };
-    u.onend = () => onStatus(`Listo. Si no has oído nada, revisa el volumen de Windows y de Edge.`);
+    u.onend = () => onStatus(`Listo. Si no has oído nada, revisa el volumen.`);
     u.onerror = (e) => onStatus(`Error de la voz: ${e.error || 'desconocido'}. Prueba otra voz o el otro modo de lectura.`);
     window.speechSynthesis.speak(u);
     setTimeout(() => {
@@ -151,9 +178,6 @@ export function speakTest(text, settings = {}, onStatus = () => {}) {
 }
 
 export function stopSpeech() {
-  try {
-    if (speechSupported()) window.speechSynthesis.cancel();
-  } catch {
-    /* ignorar */
-  }
+  stopAudio();
+  stopSynthesis();
 }
