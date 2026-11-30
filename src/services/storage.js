@@ -13,18 +13,22 @@ export function emptyProgress() {
   };
 }
 
+/** Completa los campos que falten en un progreso guardado. */
+export function normalizeProgress(data) {
+  const base = emptyProgress();
+  return {
+    ...base,
+    ...data,
+    settings: { ...base.settings, ...(data.settings || {}) },
+    stats: { ...base.stats, ...(data.stats || {}) },
+  };
+}
+
 export function loadProgress() {
   try {
     const raw = localStorage.getItem(KEY);
     if (!raw) return emptyProgress();
-    const data = JSON.parse(raw);
-    const base = emptyProgress();
-    return {
-      ...base,
-      ...data,
-      settings: { ...base.settings, ...(data.settings || {}) },
-      stats: { ...base.stats, ...(data.stats || {}) },
-    };
+    return normalizeProgress(JSON.parse(raw));
   } catch {
     return emptyProgress();
   }

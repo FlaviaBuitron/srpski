@@ -195,3 +195,4 @@
   .vocab-table th:nth-child(4), .vocab-table td:nth-child(4), .vocab-table th:nth-child(5), .vocab-table td:nth-child(5) { display: none; }
 }
 .audio-note { margin-bottom: 1.2rem; }
+.backup-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 0.6rem; }

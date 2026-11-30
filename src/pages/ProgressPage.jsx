@@ -2,6 +2,7 @@ import { useContent } from '../hooks/useContent.jsx';
 import { useProgress, wordStatus } from '../hooks/useProgress.jsx';
 import { useVoices } from '../hooks/useVoices.js';
 import { formatMinutes, levelStats, streak, unitStats } from '../utils/progressCalc.js';
+import BackupSection from '../components/BackupSection.jsx';
 import { speakTest } from '../services/speech.js';
 import { TEST_PHRASE } from '../utils/spokenTexts.js';
 import { useState } from 'react';
@@ -155,6 +156,8 @@ export default function ProgressPage() {
               {testStatus && <p className="small muted" role="status">{testStatus}</p>}
             </>
           )}
+
+          <BackupSection />
 
           <h2 className="mt">Reiniciar</h2>
           <p className="small muted">Borra lecciones, estadísticas y repasos de este navegador. Tus preferencias se conservan.</p>

@@ -1,5 +1,6 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { clearProgress, emptyProgress, loadProgress, saveProgress } from '../services/storage.js';
+import { mergeImported } from '../utils/backup.js';
 import { LEARNED_BOX, isDue, schedule, today } from '../services/srs.js';
 
 const ProgressContext = createContext(null);
@@ -100,6 +101,7 @@ export function ProgressProvider({ children }) {
 
   const setLastLesson = useCallback((key) => update((p) => ({ ...p, lastLesson: key })), [update]);
   const updateSettings = useCallback((patch) => update((p) => ({ ...p, settings: { ...p.settings, ...patch } })), [update]);
+  const importProgress = useCallback((imported) => setProgress((p) => mergeImported(p, imported)), []);
   const resetProgress = useCallback(() => {
     clearProgress();
     setProgress((p) => ({ ...emptyProgress(), settings: p.settings }));
@@ -124,6 +126,7 @@ export function ProgressProvider({ children }) {
     setLastLesson,
     updateSettings,
     resetProgress,
+    importProgress,
   };
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
 }
