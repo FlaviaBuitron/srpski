@@ -1,6 +1,6 @@
 # Srpski · Aprende serbio desde español
 
-Plataforma personal para aprender serbio (alfabeto latino) desde español. Funciona en el navegador, sin servidor ni registro: el progreso se guarda en `localStorage`.
+Plataforma personal para aprender serbio (alfabeto latino) desde español. Funciona en el navegador, sin registro: el progreso se guarda en `localStorage`.
 
 ## Cómo usarla
 
@@ -31,7 +31,7 @@ src/
 
 1. Copia un archivo de `public/content/a1/` y cambia `id`, `number`, textos, `vocab`, `lessons`…
 2. Añade su ruta a `units` en `public/content/index.json`.
-3. Recarga la página. No hace falta recompilar (en la versión compilada, edita `dist/content/`).
+3. Ejecuta `npm run audio` para crear los audios nuevos y recarga la página.
 
 Para activar un nivel nuevo (A2, B1, B2), cambia su `status` a `"available"` y añade `units`.
 
@@ -53,4 +53,22 @@ En los datos, la opción correcta puede ir en cualquier posición: la app baraja
 Las respuestas escritas ignoran mayúsculas y puntuación, pero exigen č, ć, š, ž, đ.
 
 ## Audio
-Usa la API SpeechSynthesis del navegador con una voz serbia (`sr`). Microsoft Edge incluye voces serbias en línea; Chrome normalmente no. Sin voz serbia, la app lo indica y los ejercicios de audio muestran el texto.
+La web incluye un MP3 por cada texto en serbio (`public/audio/`), generado con la voz de Microsoft `sr-RS-SophieNeural` mediante [`edge-tts`](https://github.com/rany2/edge-tts), una herramienta no oficial. Si falta un audio, se usa la voz serbia del navegador, si la hay.
+
+Después de añadir o cambiar contenido (necesita [`uv`](https://docs.astral.sh/uv/) e internet):
+
+```bash
+npm run audio                                      # crea los audios que falten
+npm run audio -- --voice=sr-RS-NicholasNeural      # cambia a la voz masculina
+npm run audio -- --samples                         # muestras de las dos voces en muestras-voz/
+npm test                                           # comprueba que no falta ninguno
+```
+
+## Pasar el progreso a otro dispositivo
+En «Mi progreso», pulsa **Exportar**, lleva el archivo al otro dispositivo y pulsa **Importar** allí. Sustituye el progreso de ese dispositivo.
+
+## Publicación
+Cada subida a la rama `main` ejecuta las pruebas, compila y publica la web en GitHub Pages (`.github/workflows/deploy.yml`).
+
+## En el iPhone
+Abre la dirección en Safari → Compartir → **Añadir a pantalla de inicio** → deja activado **Abrir como app web** → **Añadir**.
